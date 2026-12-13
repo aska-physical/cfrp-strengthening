@@ -1,0 +1,19 @@
+The repository NOTICE covers ACI Committees 440, 318 and 562 and the
+Simpson Strong-Tie CSS example. This companion uses the equations as
+implemented on main and the existing numeric fixtures. The ACI and
+publisher texts and figures remain with their copyright holders.
+
+The interval method follows R. Krawczyk, Newton-Algorithmen zur Bestimmung
+von Nullstellen mit Fehlerschranken, Computing 4 (1969), 187–201, and
+R. E. Moore's contraction test. See S. M. Rump's historical account
+https://www.tuhh.de/ti3/rump/Research_Rump/topics.shtml
+and the operator in G. Alefeld (1983)
+https://na.math.kit.edu/alefeld/download/1983_A_quadratically_convergent_Krawczyk_like_algorithm.pdf
+No third-party code or data added. The perturbations, trial sections,
+reserve scenario and finite catalogue here are synthetic. Repository
+licences apply to the new code and notes.
+
+For context on the conditional fire reserve see ACI Committee 440,
+ACI PRC-440.10-21, Fire Resistance of FRP-Strengthened Concrete Members,
+https://www.concrete.org/store/productdetail.aspx?ItemID=4401021
+Copyright ACI. No text, figures or tables reproduced.
