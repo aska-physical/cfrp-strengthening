@@ -1,0 +1,14 @@
+Row-Lipschitz Exact-Q Krawczyk Flexure Certification Study
+Copyright (c) 2026 Contributors to aska-physical/cfrp-strengthening
+
+Licensed under the repository license (see repository LICENSE).
+
+Method attribution:
+- The exact rational row-Lipschitz Krawczyk contraction test
+  (alpha_i, kappa_i < 1, rho_i < r with constant Hessian bounds w_k, q_k)
+  adapts the independent exact-Q certification operator from
+  Foundation-0/rigid-realizations (verify_l2288_independent.py) onto a
+  4-variable quadratic lift of ACI 440.2R-17 Chapter 10 rectangular RC
+  flexure (singly and doubly reinforced sections).
+- Section 01 parameters match the Track 1 worked example in this repository
+  (tracks/track-1/input.json).
