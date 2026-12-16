@@ -13,8 +13,8 @@ Checks:
        ISO C11 (-O1 -g -fsanitize=address,undefined).
   4. Cross-check of singly-reinforced smooth sections against locked src/flexure440.py,
      and precision-cliff divergence check on section 12.
-  5. 26 non-tautological semantic mutations (12 API-level mathematical invariants +
-     14 end-to-end certificate corruptions rejected by BOTH Python and C11 --verify).
+  5. 27 non-tautological semantic mutations (12 API-level mathematical invariants +
+     15 end-to-end certificate corruptions rejected by BOTH Python and C11 --verify).
 """
 from __future__ import annotations
 

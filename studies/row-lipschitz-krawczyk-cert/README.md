@@ -4,7 +4,7 @@ Floating-point root finders usually land near the right neutral-axis depth for a
 
 This study lifts ACI 440.2R-17 rectangular section equilibrium (singly and doubly reinforced, with arbitrary compression steel $A'_s$ at depth $d'$) into a four-variable dimensionless system whose governing equations are exact quadratics on every smooth material regime. Because every equation is at most quadratic, its Hessian is constant across the whole regime. That lets us transfer the exact rational row-Lipschitz Krawczyk contraction test from `Foundation-0/rigid-realizations` directly onto concrete flexure, using zero floating-point arithmetic in both a Python certifier (`krawczyk_cert.py`) and an independent ISO C11 oracle (`certify.c`).
 
-## Mathematical Formulation (PROVEN for the ACI 440.2R-17 Chapter 10 model)
+## Mathematical Formulation (VERIFIED for the ACI 440.2R-17 Chapter 10 model)
 
 Let $c$ be the neutral-axis depth, $d_f$ the FRP depth, $\varepsilon_{cu} = 0.003$ the ultimate concrete compression strain, $\varepsilon'_c = 1.7 f'_c / E_c$ the parabolic stress-block reference strain, $P_0 = \varepsilon'_c / \varepsilon_{cu}$, and $F_{\mathrm{ref}} = b f'_c d_f$. Introducing the four dimensionless state variables
 
@@ -107,4 +107,4 @@ make verify
 
 ## Scope and Engineering Limits
 
-A green check proves that the Python and ISO C11 implementations agree byte for byte on the exact rational solutions and Krawczyk contraction bounds of the ACI 440.2R-17 Chapter 10 rectangular-section equations for these 12 sections and 65 quadratic null systems. It does not validate the ACI 440.2R-17 empirical debonding formula against physical beam tests, cover T-beams or shear/anchorage failure modes, or certify any constructed member for field service.
+A green check proves that the Python and ISO C11 implementations agree byte for byte on the exact rational solutions and Krawczyk contraction bounds of the ACI 440.2R-17 Chapter 10 rectangular-section equations for these 12 sections and 65 quadratic null systems. The heading above says VERIFIED rather than PROVEN: the operator and its constants are derived here, but the per-regime branch validity and the `w_k`/`q_k` bounds are not discharged in a separate proof. The locked `src/flexure440.py` cross-check covers singly-reinforced tension-steel Track 1 data only, so sections 04-06 (compression-steel regimes), 11 and 12 have no independent reference; their results rest on this study's exact Python certifier and the C11 oracle. It does not validate the ACI 440.2R-17 empirical debonding formula against physical beam tests, cover T-beams or shear/anchorage failure modes, or certify any constructed member for field service.

@@ -3,12 +3,30 @@ Copyright (c) 2026 Contributors to aska-physical/cfrp-strengthening
 
 Licensed under the repository license (see repository LICENSE).
 
+The repository NOTICE covers ACI Committees 440, 318 and 562 and the
+Simpson Strong-Tie CSS example. This study uses those equations as
+implemented on main and the existing numeric fixtures. The ACI and
+publisher texts and figures remain with their copyright holders.
+
 Method attribution:
 - The exact rational row-Lipschitz Krawczyk contraction test
   (alpha_i, kappa_i < 1, rho_i < r with constant Hessian bounds w_k, q_k)
-  adapts the independent exact-Q certification operator from
-  Foundation-0/rigid-realizations (verify_l2288_independent.py) onto a
-  4-variable quadratic lift of ACI 440.2R-17 Chapter 10 rectangular RC
-  flexure (singly and doubly reinforced sections).
+  adapts the exact-Q certification operator from
+  Foundation-0/rigid-realizations (Apache License 2.0,
+  rigid_realizations_l880_pr_bundle/scripts/verify_l2288_independent.py)
+  onto a 4-variable quadratic lift of ACI 440.2R-17 Chapter 10 rectangular
+  RC flexure (singly and doubly reinforced sections). The Python and C11
+  implementations here are an independent exact-rational re-implementation;
+  no upstream source code is copied.
+- The interval method follows R. Krawczyk, Newton-Algorithmen zur
+  Bestimmung von Nullstellen mit Fehlerschranken, Computing 4 (1969),
+  187-201, and R. E. Moore's contraction test. See S. M. Rump's historical
+  account https://www.tuhh.de/ti3/rump/Research_Rump/topics.shtml and the
+  operator in G. Alefeld (1983)
+  https://na.math.kit.edu/alefeld/download/1983_A_quadratically_convergent_Krawczyk_like_algorithm.pdf
 - Section 01 parameters match the Track 1 worked example in this repository
   (tracks/track-1/input.json).
+
+No third-party code or data is added beyond the cited method. The
+perturbations, trial sections and null systems here are synthetic.
+Repository licences apply to the new code and notes.

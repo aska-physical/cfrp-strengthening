@@ -2,7 +2,7 @@
 
 Discovered automatically by `make verify` (`python3 -m unittest discover -s tests -v`).
 Runs the exact-Q row-Lipschitz Krawczyk parity, static hygiene, locked-checker
-cross-check, and 26-mutant semantic verification suite under isolated -I -O -B mode
+cross-check, and 27-mutant semantic verification suite under isolated -I -O -B mode
 and checks studies/row-lipschitz-krawczyk-cert/SHA256SUMS.
 """
 from __future__ import annotations

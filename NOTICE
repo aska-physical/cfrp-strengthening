@@ -82,6 +82,13 @@ ACI 562-16. This repo deliberately follows the 2017 and 2016 editions,
 because the Track 1 worked example uses them. The differences between those
 editions and the later ones have not been reviewed yet.
 
+## studies/row-lipschitz-krawczyk-cert
+
+This directory carries its own NOTICE. It adapts the exact-Q Krawczyk
+operator from Foundation-0/rigid-realizations (Apache-2.0) and uses the ACI
+equations already listed above. See
+studies/row-lipschitz-krawczyk-cert/NOTICE.
+
 ## Rule for new sources
 
 Add every new dataset, file, or example here before code that uses it lands.
