@@ -11,6 +11,7 @@
     "access_right": "open",
     "keywords": [
         "aci-440",
+        "aska-physical",
         "carbon-fiber",
         "cfrp",
         "cfrp-strengthening",
@@ -21,7 +22,7 @@
     ],
     "related_identifiers": [
         {
-            "identifier": "https://github.com/Foundation-0/cfrp-strengthening",
+            "identifier": "https://github.com/aska-physical/cfrp-strengthening",
             "relation": "isSupplementTo",
             "scheme": "url",
             "resource_type": "software"
