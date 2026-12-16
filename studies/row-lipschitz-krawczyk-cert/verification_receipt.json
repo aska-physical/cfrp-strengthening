@@ -1,0 +1,57 @@
+{
+  "schema_version": "cfrp-row-lipschitz-krawczyk-receipt-v1",
+  "study_path": "studies/row-lipschitz-krawczyk-cert",
+  "certificate_file": "certificate.txt",
+  "certificate_sha256": "54ba660e2cc9b2a44f0739c1299d599ed120f22598f61f147d2022d59017c695",
+  "certificate_bytes": 27059,
+  "certificate_lines": 130,
+  "five_way_parity": {
+    "python_-I_-B": "54ba660e2cc9b2a44f0739c1299d599ed120f22598f61f147d2022d59017c695",
+    "python_-I_-O_-B": "54ba660e2cc9b2a44f0739c1299d599ed120f22598f61f147d2022d59017c695",
+    "python_-I_-B_-W_error": "54ba660e2cc9b2a44f0739c1299d599ed120f22598f61f147d2022d59017c695",
+    "c11_O3_wall_wextra_werror_pedantic": "54ba660e2cc9b2a44f0739c1299d599ed120f22598f61f147d2022d59017c695",
+    "c11_asan_ubsan": "54ba660e2cc9b2a44f0739c1299d599ed120f22598f61f147d2022d59017c695",
+    "stderr_bytes_all_modes": 0,
+    "exact_match": true
+  },
+  "static_hygiene": {
+    "python_bare_asserts": 0,
+    "python_float_literals_or_calls": 0,
+    "c11_float_double_math_h_malloc": 0
+  },
+  "structural_suite": {
+    "total_sections": 12,
+    "certified_smooth": 9,
+    "kink_straddling": 3,
+    "smooth_kappa_max_range": [
+      "4.60e-14",
+      "2.01e-13"
+    ],
+    "kink_clarke_q": {
+      "09_exact_kink_debond_crush": "8.146828157943548",
+      "10_exact_kink_tension_yield": "3.350574712643764",
+      "11_exact_kink_comp_steel_yield": "1.398210290827810"
+    },
+    "precision_cliff_12": {
+      "exact_ductility": "transition",
+      "exact_es_strictly_below_0_005": true,
+      "float64_locked_phi_reported": 0.9
+    }
+  },
+  "matched_null_suite": {
+    "total_systems": 65,
+    "positive_well_conditioned_certified": 50,
+    "positive_root_contained": 50,
+    "negative_inflated_radius_rejected": 5,
+    "negative_ill_conditioned_rejected": 5,
+    "negative_displaced_center_rejected": 5
+  },
+  "semantic_mutations": {
+    "total": 27,
+    "killed_under_minus_O": 27,
+    "kill_rate_pct": 100,
+    "api_level_mutants": 12,
+    "certificate_tamper_mutants_python_and_c11": 15
+  },
+  "verdict": "PASS"
+}
