@@ -1,0 +1,18 @@
+This companion study uses synthetic sections. See the repository NOTICE for
+ACI 440.2R-17 and ACI 318-14. The SI block follows ACI 318M-14 Table
+22.2.2.4.3. The following sources provided equation cross-checks.
+
+- SI compatibility, Whitney depth, IC limit and moment equation, section
+  2.3 of Revista IBRACON de Estruturas e Materiais 15 (2022), e15204.
+  https://doi.org/10.1590/S1983-41952022000200004
+- Steel strain cutoffs, reduction transition, FRP reduction and SI bond
+  equation, Connor Petrie, Dalhousie University (2022), Appendix B.3,
+  Table B2. Copyright Connor Petrie.
+  https://dalspaceb.library.dal.ca/server/api/core/bitstreams/b082d097-c717-474c-95c5-1bc7c8d2347b/content#page=185
+- Long-bond energy limit, Engineering Structures 118 (2016), 108–124,
+  Eq. 1 and discussion of the rigid-substrate assumption.
+  https://doi.org/10.1016/j.engstruct.2016.03.024
+
+Only the mathematical relations are used. No datasets, source code,
+tables, figures or excerpts have been imported. Rights remain with the
+respective authors and publishers.
