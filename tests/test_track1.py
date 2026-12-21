@@ -585,6 +585,47 @@ class Equilibria(unittest.TestCase):
         self.assertIn("c = 9.46 in", str(ctx.exception))
 
 
+class UnsafeInputsFromIssue8(unittest.TestCase):
+    """Whole-beam cases the first checker passed with exit code 0.
+
+    The beams are the issue #8 reproductions. Expected values are checker
+    outputs, not printed values.
+    """
+
+    def test_weak_concrete_fails(self):
+        out = flexure440.run(variant(**{
+            "beam.b_in": 18, "concrete.fc_ksi": 2.0, "concrete.Ec_ksi": 2549.1,
+            "steel.As_in2": 1.5, "frp.tf_in": 0.04, "frp.wf_in": 16,
+            "loads.wDL_kipft": 0.6, "loads.wLL_new_kipft": 0.8,
+            "service_moment_kipft": 109.375, "ebi": 0.00068}))
+        self.assertEqual([n for n, ok in verdicts(out).items() if not ok], [SUBSTRATE])
+
+    def test_sustained_live_load_fails_the_strengthening_limit(self):
+        out = flexure440.run(variant(**{
+            "beam.b_in": 16, "steel.As_in2": 1.5, "frp.plies": 3, "span_ft": 20,
+            "loads.wDL_kipft": 1.2, "loads.wLL_new_kipft": 2.4,
+            "loads.live_load_sustained": True,
+            "service_moment_kipft": 180, "ebi": 0.000864}))
+        failed = [c for c in out["checks"] if not c[3]]
+        self.assertEqual(len(failed), 1)
+        self.assertTrue(failed[0][0].startswith("Strengthening limit"))
+        self.assertAlmostEqual(failed[0][1], 156.42, delta=0.01)
+        self.assertAlmostEqual(failed[0][2], 186.00, delta=0.01)
+
+    def test_strip_wider_than_the_beam_is_refused(self):
+        with self.assertRaisesRegex(flexure440.InputError, "frp.wf_in"):
+            flexure440.run(variant(**{
+                "loads.wLL_new_kipft": 1.795, "service_moment_kipft": 355.08,
+                "frp.wf_in": 16}))
+
+    def test_thickness_typed_in_mm_is_caught_only_by_concrete_stress(self):
+        # 2.03 mm entered as 2.03 in. No input check sees it.
+        out = flexure440.run(variant(**{
+            "loads.wLL_new_kipft": 1.795, "service_moment_kipft": 355.08,
+            "frp.tf_in": 2.03}))
+        self.assertEqual([n for n, ok in verdicts(out).items() if not ok], [FC_SERVICE])
+
+
 class CommandLine(unittest.TestCase):
     """Exit 0 every check passes, 1 a check fails, 2 the run could not finish."""
 
