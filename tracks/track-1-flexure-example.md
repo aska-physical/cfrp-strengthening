@@ -25,6 +25,7 @@ Beam and concrete:
   125 k-ft live.
 - Span L = 25 ft. Loads: dead wDL = 2.75 k/ft, existing live 1.00 k/ft,
   new live wLL = 1.60 k/ft.
+- Support condition: simple span under uniform load. Fiber: carbon.
 
 Steel:
 
@@ -84,25 +85,23 @@ Section 5.5.2 as the same combination when S = 0. The 1.2D + 0.5L +
 0.2S form is a different case: the extraordinary-event combination,
 ACI 562-16 Section 5.5.3 (ACI 562-13 Eq. 5.5.1). Section 5.5.2.1 of the
 provisional text raises the live load factor to 1.0 for sustained live
-load. The checker does not model that (see #8).
+load. The checker applies it when the input marks the live load as
+sustained; this example does not.
 
 ## Open obligations
 
-- Service concrete stress, ACI 440.2R-17 Section 10.2.8, is not
-  checked, and the Track 1 beam fails it. By hand from the checker's
-  cracked section, fc,s is about 3.38 ksi against the limit
-  0.60 f'c = 2.40 ksi. Add the check in a checker pull request, issue #4
-  item 1. Also confirm on the publisher copy whether the example checks
-  fc,s. The parts of the example read so far do not print it.
+- Service concrete stress, ACI 440.2R-17 Section 10.2.8, is checked, and
+  the Track 1 beam fails it: fc,s = 3.38 ksi against 0.60 f'c = 2.40 ksi.
+  Confirm on the publisher copy whether the example checks fc,s. The
+  parts of the example read so far do not print it.
 - Extract the final converged neutral axis depth, the nominal moment Mn,
   and the design moment phi Mn printed in the example, from the publisher
   copy, and confirm the checker outputs below against them.
 - Confirm the exposure statement behind CE = 0.85 on the publisher copy.
-- Checker wording, for a future checker pull request: the checker's
-  printed output lists the debonding strain beside its own cap as a pass
-  or fail check. It is a definition with a cap, not a check. The result
-  replay and the unit tests treat it that way already. The checker is
-  hash locked, so this fix does not ride in a result pull request.
+- Checker wording, done in the issue #4 checker pull request: the
+  checker's printed output now names the debonding strain line as the
+  definition it is, prints strains at four decimals, and sends its JSON
+  to stdout with the check lines on stderr.
 - Page-level citations for the inputs and results above, checked against
   the publisher copy. The values above were recorded from the example
   text. Any value the publisher copy does not confirm gets corrected
@@ -111,7 +110,7 @@ load. The checker does not model that (see #8).
 ## Checker
 
 src/flexure440.py, standard library only.
-sha256: 77583629134777eb507a39cc6cb47b8297d1b5d3336f2bbea66345179a81d872
+sha256: 540a848908c92dc08a2bc2553518146b836772a22f85a6f24908f1483b363639
 
 Run it:
 
@@ -120,7 +119,7 @@ python3 src/flexure440.py tracks/track-1/input.json
 make verify
 ```
 
-Checker output on the example inputs, 2026-10-25. Six tests pass
+Checker output on the example inputs, 2026-10-26. Forty-four tests pass
 (tests/test_track1.py). The test file compares ten checker values with
 the printed values in expected.json, and every one matches inside the
 tolerance in expected.json. Each tolerance is half the precision the
@@ -145,6 +144,39 @@ Result recorded 2026-10-25 in results/track-1-flexure/. The result
 stands on the matched printed values alone. The strengthened phi Mn
 stays labelled checker output there until the publisher copy confirms
 it.
+
+Checker revision, 2026-10-25, for issue #4. The checker changed, and
+its hash above is the new lock. What changed: the service concrete
+stress check of Section 10.2.8 is in, and this beam fails it (3.38 ksi
+against a limit of 2.40 ksi). The existing strength no longer assumes
+the steel yields. The crushing mode uses the Whitney block. The solver
+refuses an unbalanced section instead of reporting one. FRP strain is
+clamped at zero. Mu includes the 1.4 dead load combination. The
+support condition and the fiber type are inputs, and the creep rupture
+stress is taken at the sustained moment when one is given. The printed
+values this track is tested against did not change. The result in
+results/track-1-flexure/ was regenerated against the revision below on
+2026-12-21, with the failing service concrete check recorded in it.
+
+Checker revision, 2026-10-26, audit fixes on top of the issue #4
+checker. The hash above now locks this revision. What changed:
+the service concrete stress limit is 0.60 f'c, the ACI 440.2R-17 value
+(0.45 f'c was the 2008 edition), and this beam still fails it, 3.38 ksi
+against 2.40 ksi. A substrate check, f'c >= 2500 psi (Section 1.2.1.4),
+is in; pull-off strength is checked when the input gives one, and the
+substrate condition is always listed as NOT CHECKED. The strengthening
+limit uses a live load factor of 1.0 when the input marks the live load
+as sustained. Input is validated before any calculation, and the exit
+code is 0 when every check passes, 1 when a check fails, and 2 when
+the calculation could not run. The solver keeps every force
+equilibrium and uses the lowest phi Mn when there is more than one;
+on this beam there is one. The FRP stress, not its strain, is now
+clamped at zero, so the steel strain stays on the section's strain
+profile; clamping the strain overstated phi Mn by up to about 11% where
+the FRP would be in compression. The support condition must be exactly
+a simple span under uniform load, and the JSON on stdout now carries
+every check verdict and an overall all_pass. The printed values this
+track is tested against did not change.
 
 ## Failed attempts
 

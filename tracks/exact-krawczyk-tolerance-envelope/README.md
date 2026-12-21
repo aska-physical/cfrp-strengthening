@@ -196,9 +196,14 @@ are confined to this directory.
 ## Engineering limits
 
 **KNOWN from the [audit](../../docs/audit.md) and [track notes](../track-1-flexure-example.md).**
-The checker uses a parabolic block even for crushing, a yielding
-Whitney calculation for the existing beam, and the single 1.2D + 1.6L
-combination. This companion screens for existing yield. The FRP limit
+This companion was written against the first Track 1 checker. It keeps
+that checker's parabolic block even for crushing, a yielding Whitney
+calculation for the existing beam, and the single 1.2D + 1.6L
+combination. The current checker uses the Whitney block in crushing, a
+strain-compatible existing section, and 1.4D as well. In crushing, this
+model therefore gives a higher strength than the checker, and the tests
+assert that. Every strength quoted here is in the debonding mode, where
+the two agree. This companion screens for existing yield. The FRP limit
 cannot exceed 0.9 times the design rupture strain, so an independent
 rupture branch is unreachable. The service screens use 0.80 fy,
 0.55 ffu at full service and the track's 0.60 f'c assumption

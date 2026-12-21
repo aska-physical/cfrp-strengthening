@@ -9,9 +9,17 @@ Run from anywhere:
         verify commitment/SHA256SUMS against commitment/ROOT, and check
         the ten printed values from the worked example.
     python3 results/track-1-flexure/verify.py --write
-        Regenerate certificate.json, but only if the result passes.
-        A failing result is never certified: the run prints the failures
-        and exits non-zero without writing.
+        Regenerate certificate.json, but only if the replay passes.
+        Otherwise the run prints the failures and exits non-zero
+        without writing.
+
+Two verdicts, kept apart. RESULT says whether the numbers replay.
+DESIGN says whether the beam meets every limit the checker applies. The
+Track 1 beam does not: it exceeds the service concrete stress limit.
+That failure is listed in EXPECTED_FAILING_CHECKS and recorded in the
+certificate. The replay fails if any other check fails, and it also
+fails if a listed check starts to pass, so the recorded failure cannot
+drop out unnoticed.
 
 Checker lock: the checker hash recorded in the unique `## Checker` section
 of tracks/track-1-flexure-example.md is the lock. If src/flexure440.py
@@ -50,6 +58,11 @@ CHECKER = os.path.join(ROOT, "src", "flexure440.py")
 TRACK = os.path.join(ROOT, "tracks", "track-1-flexure-example.md")
 COMMITMENT_SUMS = os.path.join(ROOT, "commitment", "SHA256SUMS")
 COMMITMENT_ROOT = os.path.join(ROOT, "commitment", "ROOT")
+
+# Checks this beam is known to fail, by the checker's own check name.
+EXPECTED_FAILING_CHECKS = (
+    "Service concrete stress, fc,s <= 0.60 f'c (ACI 440.2R-17 10.2.8)",
+)
 
 MAX_FILE_BYTES = 1_048_576
 MAX_INT_DIGITS = 100
@@ -281,6 +294,7 @@ def build(when):
             "section_ffe_ksi": round(strict_finite(st["ffe_ksi"], "section_ffe_ksi"), 1),
             "section_fs_ksi": round(strict_finite(st["fs_ksi"], "section_fs_ksi"), 1),
             "section_mode": st["mode"],
+            "service_fc_ksi": round(strict_finite(out["service"]["fc_service_ksi"], "service_fc_ksi"), 2),
             "service_ff_ksi": round(strict_finite(out["service"]["ff_service_ksi"], "service_ff_ksi"), 1),
             "service_fs_ksi": round(strict_finite(out["service"]["fs_service_ksi"], "service_fs_ksi"), 1),
             "service_k": round(strict_finite(out["service"]["k"], "service_k"), 4),
@@ -315,6 +329,8 @@ def build(when):
         "source": inp["source"],
         "values": values,
         "checks_pass": checks,
+        "design_verdict": "PASS" if all(checks.values()) else "FAIL",
+        "expected_failing_checks": list(EXPECTED_FAILING_CHECKS),
         "printed_match": printed,
     }
 
@@ -332,8 +348,13 @@ def failures(cert):
             bad.append(f"printed {key}: checker {row['checker']} "
                        f"vs printed {row['printed']} (tol {row['tol']})")
     for name, passed in cert["checks_pass"].items():
-        if not passed:
+        if not passed and name not in EXPECTED_FAILING_CHECKS:
             bad.append(f"check failed: {name}")
+    for name in EXPECTED_FAILING_CHECKS:
+        if name not in cert["checks_pass"]:
+            bad.append(f"expected failing check is missing: {name}")
+        elif cert["checks_pass"][name]:
+            bad.append(f"check expected to fail now passes: {name}")
     return bad
 
 
@@ -363,7 +384,9 @@ def _verify_saved_certificate():
         print(f"{'PASS' if row['match'] else 'FAIL'}  printed {key}: "
               f"checker {row['checker']} vs printed {row['printed']} (tol {row['tol']})")
     for name, passed in fresh["checks_pass"].items():
-        print(f"{'PASS' if passed else 'FAIL'}  check {name}")
+        known = "  (expected, recorded in the certificate)" if not passed and name in EXPECTED_FAILING_CHECKS else ""
+        print(f"{'PASS' if passed else 'FAIL'}  check {name}{known}")
+    print(f"DESIGN: {fresh['design_verdict']}")
     print("RESULT: PASS" if ok else "RESULT: FAIL")
     return 0 if ok else 1
 

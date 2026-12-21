@@ -16,10 +16,16 @@ Strengthening Concrete Structures. American Concrete Institute, Committee 440,
   is copyrighted by ACI and is not freely reusable. Buy or license it from
   ACI for the full method.
 - Numbers from the guide, such as a material factor, are facts of the method.
-  Each is to be cited to its section. That is not done yet: the checker's
-  constants and checks carry no section, equation, or table number, and only
-  the check-level sources in the Track 1 PROOF.md are cited. Open, see
-  #12.
+  Each is to be cited to its section. The checker now names the section for
+  its service, creep rupture and substrate limits. Its other constants still
+  carry no section, equation, or table number. Open, see #12.
+- The service concrete stress limit of Section 10.2.8 is 0.60 f'c in the
+  2017 edition. The 2008 edition had 0.45 f'c. The factor is taken from
+  published material, not the guide text: ACI webinar slides,
+  "Investigating the Effects of U-Wrap Anchored Doubly Strengthened RC
+  Beams with CFRP Sheets" (Al Shboul and Rasheed, ACI, 2023), state the
+  0.6 f'c limit of ACI 440.2R-17, and the Sika CarboDur user manual for
+  ACI PRC-440.2-23, Section 2.2.1, gives Eq. (10.2.8b), fc,s <= 0.60 f'c.
 
 ## ACI 318-14
 
@@ -30,8 +36,7 @@ Institute, Committee 318.
   ACI 440.2R-17 points to (the Whitney stress block for the existing,
   unstrengthened section, beta1, minimum steel, and the strength reduction
   factor), and the load combinations of Table 5.3.1 for the design demand.
-  The checker uses only the 1.2D + 1.6L form from that table and does not
-  check 1.4D yet (issue #4 item 7).
+  The checker uses the larger of 1.2D + 1.6L and 1.4D from that table.
 - Edition: the checker's ACI 318 rules match ACI 318-14. Later editions
   supersede it. The ACI 318-19 form of the strength reduction factor
   differs, which would change the existing-section phi only; the
@@ -51,9 +56,9 @@ Concrete Structures. American Concrete Institute, Committee 562, 2016.
   1.1D + 0.75L
   (concrete.org/portals/0/files/pdf/webinars/ws_2017_0417_Alkhrdaji_DSREARS.pdf).
   The published code has not been read here. With no snow load, either
-  form contains the same combination as ACI 440.2R-17 Eq. (9.2). Section 5.5.2.1, which
-  raises the live load factor to 1.0 for sustained live load, is not modelled
-  yet (see #8). The 2013 edition, ACI 562-13, is named only to
+  form contains the same combination as ACI 440.2R-17 Eq. (9.2). Section 5.5.2.1
+  raises the live load factor to 1.0 for sustained live load. The checker
+  applies it when the input marks the live load as sustained. The 2013 edition, ACI 562-13, is named only to
   place the 1.2D + 0.5L + Ak + 0.2S combination, its Eq. (5.5.1).
 - What we do not take: the text of the code. It is copyrighted by ACI.
   Cited, not copied. ACI has published a provisional text of the 2016

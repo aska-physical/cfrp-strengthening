@@ -1,20 +1,26 @@
 {
   "checker": {
     "path": "src/flexure440.py",
-    "sha256": "77583629134777eb507a39cc6cb47b8297d1b5d3336f2bbea66345179a81d872"
+    "sha256": "540a848908c92dc08a2bc2553518146b836772a22f85a6f24908f1483b363639"
   },
   "checks_pass": {
     "Debonding cap applied, efd = min(formula, 0.9 efu)": true,
     "Design strength, phiMn >= Mu": true,
     "Minimum steel, As >= As,min": true,
-    "Service FRP stress, ff,s <= 0.55 ffu": true,
+    "Service FRP creep rupture stress, ff,s <= factor ffu": true,
+    "Service concrete stress, fc,s <= 0.60 f'c (ACI 440.2R-17 10.2.8)": false,
     "Service steel stress, fs,s <= 0.80 fy": true,
-    "Strengthening limit, phiMn existing >= 1.1DL + 0.75LL moment": true
+    "Strengthening limit, phiMn existing >= 1.1DL + 0.75LL moment": true,
+    "Substrate strength, f'c >= 2500 psi (ACI 440.2R-17 1.2.1.4)": true
   },
-  "date": "2026-10-25",
+  "date": "2026-12-21",
+  "design_verdict": "FAIL",
+  "expected_failing_checks": [
+    "Service concrete stress, fc,s <= 0.60 f'c (ACI 440.2R-17 10.2.8)"
+  ],
   "input": {
     "path": "tracks/track-1/input.json",
-    "sha256": "b13b30e25b15065857ff9f12d9b7b93cdf962cbe216afa9aaf5772e75c83e144"
+    "sha256": "b369da005dace6dcd6a24bc6b848d92e2aa634c32820d15460ad142cb8e5f3c8"
   },
   "printed_match": {
     "As_min_in2": {
@@ -96,6 +102,7 @@
     "section_ffe_ksi": 69.9,
     "section_fs_ksi": 60.0,
     "section_mode": "FRP debonding controls",
+    "service_fc_ksi": 3.38,
     "service_ff_ksi": 8.6,
     "service_fs_ksi": 46.1,
     "service_k": 0.3708,
