@@ -155,8 +155,8 @@ clamped at zero. Mu includes the 1.4 dead load combination. The
 support condition and the fiber type are inputs, and the creep rupture
 stress is taken at the sustained moment when one is given. The printed
 values this track is tested against did not change. The result in
-results/track-1-flexure/ still belongs to the old checker until a
-result pull request regenerates its certificate against this one.
+results/track-1-flexure/ was regenerated against the revision below on
+2026-12-21, with the failing service concrete check recorded in it.
 
 Checker revision, 2026-10-26, audit fixes on top of the issue #4
 checker. The hash above now locks this revision. What changed:

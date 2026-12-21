@@ -12,6 +12,7 @@ import datetime
 import hashlib
 import importlib.util
 import io
+import json
 import os
 import shutil
 import subprocess
@@ -24,6 +25,9 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 VERIFY_PATH = ROOT / "results" / "track-1-flexure" / "verify.py"
+_CERT_BYTES = (ROOT / "results" / "track-1-flexure" / "certificate.json").read_bytes()
+CERT_DATE = json.dumps(json.loads(_CERT_BYTES)["date"])
+CERT_SHA256 = hashlib.sha256(_CERT_BYTES).hexdigest()
 
 
 def _req(cond: bool, msg: str) -> None:
@@ -91,12 +95,12 @@ class Track1VerifyZoneBTests(unittest.TestCase):
                 ("non_string_int", "20261025"),
                 ("valid_iso_but_forged_date", '"2099-01-01"'),
             ):
-                cert_path.write_text(orig_text.replace('"2026-10-25"', bad_date, 1), encoding="utf-8")
+                cert_path.write_text(orig_text.replace(CERT_DATE, bad_date, 1), encoding="utf-8")
                 rc, out = _run_vmod(vmod, [], CERT=str(cert_path))
                 _req(rc == 1 and "RESULT: FAIL" in out, f"{label}: rc={rc} out={out}")
 
             # --write MUST NOT echo an unverified/forged valid ISO date (DeepSeek Finding C)
-            cert_path.write_text(orig_text.replace('"2026-10-25"', '"2099-01-01"', 1), encoding="utf-8")
+            cert_path.write_text(orig_text.replace(CERT_DATE, '"2099-01-01"', 1), encoding="utf-8")
             rc_w, out_w = _run_vmod(vmod, ["--write"], CERT=str(cert_path))
             _req(rc_w == 0, f"--write on forged date failed: {rc_w} {out_w}")
             written_text = cert_path.read_text(encoding="utf-8")
@@ -104,14 +108,15 @@ class Track1VerifyZoneBTests(unittest.TestCase):
             _req(f'"{datetime.date.today().isoformat()}"' in written_text, "--write did not stamp today's ISO date")
 
             # Tampering commitment/SHA256SUMS to match forged cert is caught by commitment/ROOT!
-            forged_bytes = orig_text.replace('"2026-10-25"', '"2099-01-01"', 1).encode("utf-8")
+            forged_bytes = orig_text.replace(CERT_DATE, '"2099-01-01"', 1).encode("utf-8")
             cert_path.write_bytes(forged_bytes)
             forged_sha = hashlib.sha256(forged_bytes).hexdigest()
             orig_sums = (ROOT / "commitment" / "SHA256SUMS").read_text(encoding="utf-8")
+            _req(orig_sums.count(CERT_SHA256) == 1, "committed certificate digest is not listed once")
             fake_sums = base / "SHA256SUMS"
             fake_sums.write_text(
                 orig_sums.replace(
-                    "6d827c5911e7e8e270d4fa31533913d73097324e2018016a2994a706a3416055",
+                    CERT_SHA256,
                     forged_sha,
                 ),
                 encoding="utf-8",
@@ -133,7 +138,7 @@ class Track1VerifyZoneBTests(unittest.TestCase):
             work = Path(td).resolve() / "repo"
             shutil.copytree(ROOT, work, ignore=shutil.ignore_patterns(".git", "__pycache__"))
             (work / "results" / "track-1-flexure" / "certificate.json").write_text(
-                orig_text.replace('"2026-10-25"', '"9999-99-99"', 1), encoding="utf-8"
+                orig_text.replace(CERT_DATE, '"9999-99-99"', 1), encoding="utf-8"
             )
             proc = subprocess.run(
                 [sys.executable, "-I", "-O", "-B", "results/track-1-flexure/verify.py"],
@@ -152,6 +157,27 @@ class Track1VerifyZoneBTests(unittest.TestCase):
                 pass
             else:
                 raise AssertionError(f"validate_iso_date({bad!r}) did not reject")
+
+    def test_design_failure_is_recorded_and_cannot_change_silently(self) -> None:
+        vmod = _load_verify_module()
+        cert = vmod.build("2026-12-21")
+        [name] = vmod.EXPECTED_FAILING_CHECKS
+        failed = [k for k, ok in cert["checks_pass"].items() if not ok]
+        _req(failed == [name] and cert["design_verdict"] == "FAIL", f"unexpected design verdict: {failed}")
+        _req(vmod.failures(cert) == [], f"expected failure was not accepted: {vmod.failures(cert)}")
+
+        cert["checks_pass"][name] = True
+        _req(any("now passes" in line for line in vmod.failures(cert)), "a vanished failure was accepted")
+        del cert["checks_pass"][name]
+        _req(any("is missing" in line for line in vmod.failures(cert)), "a missing check was accepted")
+
+        cert = vmod.build("2026-12-21")
+        other = next(k for k, ok in cert["checks_pass"].items() if ok)
+        cert["checks_pass"][other] = False
+        _req(vmod.failures(cert) == [f"check failed: {other}"], "a second failing check was accepted")
+
+        rc, out = _run_vmod(vmod, [])
+        _req(rc == 0 and "DESIGN: FAIL" in out and "RESULT: PASS" in out, f"verdicts not separate: {rc} {out}")
 
     def test_03_zoneb_certificate_bypasses_and_crashes_rejected_cleanly(self) -> None:
         vmod = _load_verify_module()

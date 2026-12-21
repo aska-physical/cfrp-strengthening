@@ -45,9 +45,37 @@ def locked(p):
         path.write_text(encode(doc), encoding="utf-8")
         cmd = [sys.executable, "-I", "-B", str(HERE.parents[1] / "src/flexure440.py"), str(path)]
         run = subprocess.run(cmd, capture_output=True, text=True, check=False)
-        if run.returncode not in (0, 1) or run.stderr:
+        # Exit 0 and 1 both carry a result: 1 means that a design check failed.
+        # The check lines go to stderr, the JSON to stdout.
+        if run.returncode not in (0, 1) or "Traceback" in run.stderr:
             raise ValueError(run.stderr)
-        return json.loads(run.stdout[run.stdout.index("{"):], parse_float=Q)
+        return json.loads(run.stdout, parse_float=Q)
+
+
+def verdicts(reference):
+    """Pass or fail by the start of each check name, which must be unambiguous."""
+    found = {}
+    for key, start in (("steel area", "Minimum steel"), ("existing load", "Strengthening limit"),
+                       ("design", "Design strength"), ("steel service", "Service steel stress"),
+                       ("concrete service", "Service concrete stress"),
+                       ("FRP service", "Service FRP creep rupture")):
+        [row] = [c for c in reference["checks"] if c["name"].startswith(start)]
+        found[key] = row["pass"]
+    return found
+
+
+def counterparts(p, r):
+    """This model's value for every number the checker reports."""
+    v = dict(r.values)
+    v.update({
+        "existing.fs_ksi": p["fy"], "strengthening_limit.live_load_factor": I("3/4"),
+        "service.ff_service_full_moment_ksi": v["service.ff_service_ksi"],
+        "service.ff_moment_used_kipft": p["service"],
+        "service_limits.fs_service_ksi": v["service_limits.fs_limit_ksi"],
+        "service_limits.ff_service_ksi": v["service_limits.ff_limit_ksi"],
+        "service_limits.fc_service_ksi": Q(3, 5) * p["fc"],
+    })
+    return v
 
 
 def numbers(node, prefix=""):
@@ -70,19 +98,27 @@ class Companion(unittest.TestCase):
                 self.assertIn(mode, reference["section"]["mode"])
                 self.assertEqual(capped, r.values["efd"] == r.values["cap"])
                 self.assertTrue(r.proof.contracts)
+                crushing, ours = mode == "crushing", counterparts(p, r)
                 for name, value in numbers(reference):
-                    err = r.values[name] - value
+                    # The checker uses the Whitney block in crushing; this model keeps
+                    # the parabolic one, so only the strengthened section may differ.
+                    if crushing and name.startswith(("section.", "Mn_kipft", "phi")):
+                        continue
+                    err = ours[name] - value
                     self.assertLess(max(abs(err.lo), abs(err.hi)), Q(1, 10**11), name)
-                keys = ["steel area", "existing load", "design", "steel service", "FRP service"]
-                self.assertEqual([r.margins[k].lo >= 0 for k in keys],
-                                 [row[-1] for i, row in enumerate(reference["checks"]) if i != 1])
+                self.assertEqual({k: r.margins[k].lo >= 0 for k in verdicts(reference)},
+                                 verdicts(reference))
                 self.assertEqual(r.ductility == "tension", reference["phi"] == FULL)
+                if crushing:
+                    self.assertEqual(reference["section"]["alpha1"], Q("0.85"))
+                    self.assertGreater(r.values["phiMn_kipft"].lo, reference["phiMn_kipft"])
 
     def test_binary64_false_pass(self):
         box = precision_case()
         for e in (box["ebi"].lo, box["ebi"].mid, box["ebi"].hi):
             ref = locked(change(box, ebi=e))
-            self.assertTrue(all(row[-1] for row in ref["checks"]))
+            passed = verdicts(ref)
+            self.assertTrue(all(ok for k, ok in passed.items() if k != "concrete service"), passed)
             self.assertEqual(ref["phi"], FULL)
             self.assertGreaterEqual(ref["section"]["es"], TENSION)
             self.assertTrue(ref["design_pass"])
