@@ -14,7 +14,7 @@ soffit? Yes, in one of these ways, in this order:**
    (KNOWN). UK rule CD 371 bars bonding to any hollow profile without
    rigorous analysis or tests (KNOWN).
 2. **Follow the curve and anchor along the whole length.** ACI allows it and gives no
-   spacing. In one test, fiber spikes every 500 mm (20 in) brought the strength
+   spacing. In one test, on a three-ply wet-laid sheet, glass-fiber spikes every 500 mm (20 in) brought the strength
    back (KNOWN: Eshwar and others 2003). One beam is thin evidence.
 3. **If neither is possible, do not bond there.** A small average pull is no reason to rely on glue alone.
 

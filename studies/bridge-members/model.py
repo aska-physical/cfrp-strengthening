@@ -150,6 +150,9 @@ def example(d):
     phi_y = gd.example_section(0, 0).yield_curvature()
     return {"inputs": gd.EXAMPLE, "demand_kipft": dem, "undamaged": base,
             "curve": rows, "four_cut_moment_by_plies_kipft": ply,
+            "design_moment_kipft": {"unit": "kip ft with ACI 440.2R-17 factors; row = strands cut 0 to 4, column = layers 0 to 4",
+                                    "debond_limited": [[gd.example_case(c, n)["design_M_kipft"] for n in range(5)] for c in range(5)],
+                                    "held_down": [[gd.example_case(c, n, True)["design_M_kipft"] for n in range(5)] for c in range(5)]},
             "undamaged_curvature_ductility": base["curvature_per_m"] / (phi_y * 1000),
             "proposed_test_4_cut_3_plies": {
                 "debond_limited": gd.example_case(4, 3), "held_down": gd.example_case(4, 3, True)},
@@ -388,12 +391,12 @@ def report(r):
         s = r["carbon_gain"][k]
         print("  gain from carbon, %-18s n=%d mean %.2f sd %.2f range %.2f to %.2f" % (
             k, s["n"], s["mean"], s["sd"], s["min"], s["max"]))
-    print("Strands cut, plies to full strength, held-down plies, plies to factored load, bare margins (one | several)")
+    print("Strands cut, plies to full strength, held-down plies, plies to design load, same held down, bare margins (one | several)")
     for c in r["example_girder"]["curve"]:
         def p(z):
             return "none" if z is None else str(z["plies"])
-        print("  %d  %5s %5s %5s   %.2f  %.2f" % (c["cut"], p(c["to_full_strength"]), p(c["to_full_strength_held_down"]),
-                                           p(c["to_factored_load"]), c["bare_margin_one_girder"],
+        print("  %d  %5s %5s %5s %5s   %.2f  %.2f" % (c["cut"], p(c["to_full_strength"]), p(c["to_full_strength_held_down"]),
+                                           p(c["to_factored_load"]), p(c["to_factored_load_held_down"]), c["bare_margin_one_girder"],
                                            c["bare_margin_several_girders"]))
     print("Empa plate, K range:", ["%.0f" % x["delta_K"] for x in r["empa_plate"]["runs"]])
     print("Patched plates, global model over local:", ["%.2f" % x["ratio"] for x in r["wang_patches"]])

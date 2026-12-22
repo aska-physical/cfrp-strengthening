@@ -173,6 +173,30 @@ class SectionModel(unittest.TestCase):
         x = CERT["example_girder"]["demand_kipft"]
         self.assertAlmostEqual(x["bare_check_1.1D_1.0L"], 1.1 * x["dead"] + x["live"], places=3)
 
+    def test_aci_factor(self):
+        for e, k in ((0.005, 0.65), (0.010, 0.65), (0.0115, 0.775), (0.013, 0.90), (0.03, 0.90)):
+            self.assertAlmostEqual(gd.aci_phi(e), k, places=12)
+
+    def test_design_strength_splits_the_moment(self):
+        """Strand and carbon parts, added up separately, give the whole moment."""
+        sec = gd.example_section(4, 2)
+        st = sec.capacity(True)
+        k, design = gd.design_strength_nmm(sec, st)
+        carbon = (st["M_nmm"] - design / k) / 0.15
+        c, phi = st["c_mm"], st["phi_per_mm"]
+        parts = [(y, gd.concrete_stress_mpa(phi * (y - (sec.h - c)), fc) * da) for y, da, fc in sec.sl]
+        center = sum(y * f for y, f in parts) / sum(f for _, f in parts)
+        strands = sum(ar * gd.strand_stress_mpa(e, sec.law) * (center - y) for (y, ar), e in zip(sec.strands, st["strand"]))
+        self.assertAlmostEqual((strands + carbon) / st["M_nmm"], 1, places=6)
+        self.assertGreater(carbon, 0)
+
+    def test_second_loose_layer_lowers_design_strength(self):
+        for cut in range(5):
+            one, two = (gd.example_case(cut, n)["design_M_kipft"] for n in (1, 2))
+            self.assertLess(two, one)
+            one, two = (gd.example_case(cut, n, True)["design_M_kipft"] for n in (1, 2))
+            self.assertGreater(two, one)
+
     def test_example_trends(self):
         c = CERT["example_girder"]["curve"]
         bare = [r["bare"]["M_kipft"] for r in c]
@@ -402,9 +426,9 @@ def readme_strings(c):
 
         def duct(z):
             return "n/a" if z is None else "%.0f%%" % (100 * z["curvature_per_m"] / phi0)
-        out.append("| %d (%.0f%%) | %.0f (%.0f) | %.2f | %.2f | %s | %s | %s | %s | %s | %s |" % (
+        out.append("| %d (%.0f%%) | %.0f (%.0f) | %.2f | %.2f | %s | %s | %s | %s | %s | %s | %s |" % (
             r["cut"], r["loss_percent"], r["bare"]["M_kipft"] * 1.355818, r["bare"]["M_kipft"], r["bare_margin_one_girder"],
-            r["bare_margin_several_girders"], p(r["to_factored_load"]), p(f), cs(f), duct(f), p(h), duct(h)))
+            r["bare_margin_several_girders"], p(r["to_factored_load"]), p(r["to_factored_load_held_down"]), p(f), cs(f), duct(f), p(h), duct(h)))
     for r in c["empa_plate"]["runs"]:
         out.append("| %d | %.0f | %.0f | %.0f | %s |" % (
             r["range_MPa"], r["delta_K_without_carbon"], r["delta_K"], r["delta_K_CNR_closure"],

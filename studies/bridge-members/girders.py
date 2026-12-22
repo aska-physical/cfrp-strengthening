@@ -16,7 +16,8 @@ comparison is a check against known results, not a forecast:
   5. The deck and the girder act as one section from zero load.
   6. Carbon is linear to rupture. It starts at zero stress while the soffit
      already has a strain (usually compression) from prestress and dead load.
-  7. No strength reduction factor of any kind.
+  7. No strength reduction factor of any kind, except in design_strength_nmm,
+     which is used only for the made-up example.
 No constant in this file was fitted to a test result. One was corrected after
 the first run: the first slope of the PCI formula, from 28,000 ksi (as printed
 in ElSafty et al. 2014) to 28,500 ksi, because a continuity test failed. Choices that move
@@ -349,12 +350,34 @@ def example_section(cut, plies, x=EXAMPLE):
                    x["strand_rupture_strain"], carbon=carbon, m_self_nmm=m_dead, layers=160)
 
 
+def aci_phi(strand_strain):
+    """ACI 440.2R-17 strength factor for a section with bonded strands: 0.65 up
+    to a strand strain of 0.010, 0.90 from 0.013, and a straight line between."""
+    return min(0.90, max(0.65, 0.65 + 0.25 * (strand_strain - 0.010) / 0.003))
+
+
+def design_strength_nmm(sec, st):
+    """phi (M_strands + 0.85 M_carbon). Each part is force times its distance
+    to the center of the concrete compression. Returns phi and the moment."""
+    c, phi = st["c_mm"], st["phi_per_mm"]
+    force = lever = 0.0
+    for y, da, fc in sec.sl:
+        s = concrete_stress_mpa(phi * (y - (sec.h - c)), fc) * da
+        force, lever = force + s, lever + s * y
+    center = lever / force
+    carbon = sum(ea * e * (center - y) for (y, ea, *_), e in zip(sec.carbon, st["carbon"]))
+    k = aci_phi(max(st["strand"]))
+    return k, k * (st["M_nmm"] - 0.15 * carbon)
+
+
 def example_case(cut, plies, held_down=False):
     """held_down=True drops the debonding limit: carbon works to rupture. The
     tests that reached crushing or rupture had wraps; two that had wraps did not."""
     sec = example_section(cut, plies)
     st = sec.capacity(not held_down)
+    k, design = design_strength_nmm(sec, st)
     return {"cut": cut, "plies": plies, "M_kipft": st["M_nmm"] / KIPFT, "mode": st["mode"],
+            "aci_phi": k, "design_M_kipft": design / KIPFT,
             "carbon_strain": st["carbon"][0] if st["carbon"] else None,
             "limit_strain": sec.carbon[0][3] if sec.carbon else None,
             "strand_strain": max(st["strand"]), "top_strain": st["eps_top"],
@@ -368,22 +391,24 @@ def example_curve(max_cut=8, max_plies=12):
     rows = []
     for cut in range(0, max_cut + 1):
         bare = example_case(cut, 0)
-        full = need = held = None
+        full = need = held = need_held = None
         for n in range(0, max_plies + 1):
             c = bare if n == 0 else example_case(cut, n)
-            if need is None and 0.9 * c["M_kipft"] >= dem["strength_I"]:
+            if need is None and c["design_M_kipft"] >= dem["strength_I"]:
                 need = c
             if full is None and c["M_kipft"] >= base["M_kipft"]:
                 full = c
-            if held is None:
+            if held is None or need_held is None:
                 k = bare if n == 0 else example_case(cut, n, True)
-                if k["M_kipft"] >= base["M_kipft"]:
+                if held is None and k["M_kipft"] >= base["M_kipft"]:
                     held = k
-            if full and need and held:
+                if need_held is None and k["design_M_kipft"] >= dem["strength_I"]:
+                    need_held = k
+            if full and need and held and need_held:
                 break
         rows.append({"cut": cut, "loss_percent": 100 * cut / 16, "bare": bare,
                      "to_full_strength": full, "to_factored_load": need,
-                     "to_full_strength_held_down": held,
+                     "to_full_strength_held_down": held, "to_factored_load_held_down": need_held,
                      "bare_margin_one_girder": 0.9 * bare["M_kipft"] / dem["bare_check_1.1D_0.75L"],
                      "bare_margin_several_girders": 0.9 * bare["M_kipft"] / dem["bare_check_1.1D_1.0L"]})
     return base, dem, rows
