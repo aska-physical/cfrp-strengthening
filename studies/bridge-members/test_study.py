@@ -197,6 +197,14 @@ class SectionModel(unittest.TestCase):
             one, two = (gd.example_case(cut, n, True)["design_M_kipft"] for n in (1, 2))
             self.assertGreater(two, one)
 
+    def test_outdoor_factor_is_applied(self):
+        """Two held layers over four cut strands pass only without ACI's 0.85."""
+        need = gd.example_demand_kipft()["strength_I"]
+        sec = gd.example_section(4, 2)
+        self.assertGreater(gd.design_strength_nmm(sec, sec.capacity(False))[1] / gd.KIPFT, need)
+        self.assertLess(gd.example_case(4, 2, True)["design_M_kipft"], need)
+        self.assertGreater(gd.example_case(4, 3, True)["design_M_kipft"], need)
+
     def test_example_trends(self):
         c = CERT["example_girder"]["curve"]
         bare = [r["bare"]["M_kipft"] for r in c]

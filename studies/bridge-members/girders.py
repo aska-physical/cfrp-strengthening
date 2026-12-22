@@ -370,12 +370,23 @@ def design_strength_nmm(sec, st):
     return k, k * (st["M_nmm"] - 0.15 * carbon)
 
 
+C_E = 0.85   # ACI 440.2R environmental factor, carbon and epoxy outdoors; cuts the maker's rupture strain
+
+
+def example_design(cut, plies, held_down=False):
+    """Factor phi and design strength, N mm, with the outdoor rupture strain."""
+    x = dict(EXAMPLE)
+    x["carbon"] = dict(x["carbon"], rupture_strain=C_E * x["carbon"]["rupture_strain"])
+    sec = example_section(cut, plies, x)
+    return design_strength_nmm(sec, sec.capacity(not held_down))
+
+
 def example_case(cut, plies, held_down=False):
     """held_down=True drops the debonding limit: carbon works to rupture. The
     tests that reached crushing or rupture had wraps; two that had wraps did not."""
     sec = example_section(cut, plies)
     st = sec.capacity(not held_down)
-    k, design = design_strength_nmm(sec, st)
+    k, design = example_design(cut, plies, held_down)
     return {"cut": cut, "plies": plies, "M_kipft": st["M_nmm"] / KIPFT, "mode": st["mode"],
             "aci_phi": k, "design_M_kipft": design / KIPFT,
             "carbon_strain": st["carbon"][0] if st["carbon"] else None,

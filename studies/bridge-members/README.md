@@ -4,7 +4,7 @@
 
 ## The answer
 
-1. **Truck-hit prestressed girders.** Bonded carbon can bring back the bending strength lost with a few cut strands. How many depends on the girder, the sheet and how the sheet is held. In our example girder the soft wet-layup sheet makes up for one of 16 strands within three layers. Its strength then climbs slowly, because each added layer lets go at a lower strain. Once ACI's strength factors are applied, a second layer that can let go makes the design strength go **down**, because the girder fails before its strands have stretched much. Held down until it breaks, the same carbon passes. The simple formula gets total strength about right and the part added by the carbon only within a wide band.
+1. **Truck-hit prestressed girders.** Bonded carbon can bring back the bending strength lost with a few cut strands. How many depends on the girder, the sheet and how the sheet is held. In our example girder the soft wet-layup sheet makes up for one of 16 strands within three layers. Its strength then climbs slowly, because each added layer lets go at a lower strain. Once ACI's strength factors are applied, a second layer that can let go makes the design strength go **down**, because the girder fails before its strands have stretched much. Held down until it breaks, three layers would pass with four strands cut. The simple formula gets total strength about right and the part added by the carbon only within a wide band.
 2. **Cracked steel.** Carbon plates that were clamped and tensioned, with no glue at the crack, stopped a fatigue crack in one published plate test. The force needed on a real flange is large, but it has a ceiling that does not depend on crack length.
 3. **Carbon glued to steel.** Cold makes the glue brittle, and cold plus load that puts the plated face in compression is the bad pairing. A stiffer plate cuts live stress more and stresses its own end more. Bare carbon must not touch steel.
 
@@ -83,7 +83,7 @@ AASHTO: NC State. PS: half-scale, ElSafty and others. CAIT: Virginia Tech. G: Mi
 One made-up example: AASHTO Type II girder, 15.24 m (50 ft) span, 1.83 m (6 ft) spacing, 190 mm (7.5 in) deck, girder concrete 34 MPa (5 ksi), 16 strands of 1/2 in 270 ksi, wet layup 406 mm (16 in) wide, 1.0 mm (0.04 in) per layer. Strands are cut from the bottom row.
 
 - *Bare margin* = 0.9 times strength with no carbon, over 1.1 dead + 0.75 live (Florida: one girder repaired in a span with at least four similar ones) or 1.1 dead + 1.0 live (Florida: several girders repaired). The 0.9 is our choice. **Below 1.00, do not use carbon alone.**
-- *Design load* = 1.25 times dead plus 1.75 times live, against the design strength: phi times (strand part + 0.85 times carbon part). Phi follows ACI 440.2R-17 for bonded strands: 0.65 up to a strand strain of 0.010, 0.90 from 0.013. Florida and AASHTO have their own rules, not worked here. An earlier version of this table used a flat 0.9 and no 0.85, which was too kind to every repaired row.
+- *Design load* = 1.25 times dead plus 1.75 times live, against the design strength: phi times (strand part + 0.85 times carbon part). Phi follows ACI 440.2R-17 for bonded strands: 0.65 up to a strand strain of 0.010, 0.90 from 0.013. The carbon's rupture strain is cut by ACI's outdoor factor, 0.85. Florida and AASHTO have their own rules, not worked here. An earlier version of this table used a flat 0.9 and neither 0.85, which was too kind to every repaired row.
 - *Bend left* = curvature at failure as a share of the undamaged girder.
 
 | Strands cut | Bare strength, kN m (kip-ft) | Bare margin, one girder | Bare margin, several | Layers for design load, debonding limit | Layers for design load, perfect hold-down | Layers for full strength, debonding limit | Carbon strain | Bend left | Layers for full strength, perfect hold-down | Bend left |
@@ -92,18 +92,18 @@ One made-up example: AASHTO Type II girder, 15.24 m (50 ft) span, 1.83 m (6 ft) 
 | 1 (6%) | 2342 (1727) | 1.77 | 1.51 | 0 | 0 | 1 | 0.0077 | 26% | 1 | 33% |
 | 2 (12%) | 2159 (1592) | 1.63 | 1.39 | none up to 12 | 1 | 4 | 0.0039 | 13% | 2 | 33% |
 | 3 (19%) | 1975 (1457) | 1.49 | 1.27 | none up to 12 | 2 | 11 | 0.0023 | 8% | 2 | 33% |
-| 4 (25%) | 1791 (1321) | 1.36 | 1.15 | none up to 12 | 2 | none up to 12 | n/a | n/a | 2 | 33% |
+| 4 (25%) | 1791 (1321) | 1.36 | 1.15 | none up to 12 | 3 | none up to 12 | n/a | n/a | 2 | 33% |
 | 5 (31%) | 1606 (1185) | 1.22 | 1.03 | none up to 12 | 3 | none up to 12 | n/a | n/a | 3 | 34% |
-| 6 (38%) | 1420 (1048) | 1.07 | 0.91 | none up to 12 | 3 | none up to 12 | n/a | n/a | 3 | 34% |
+| 6 (38%) | 1420 (1048) | 1.07 | 0.91 | none up to 12 | 4 | none up to 12 | n/a | n/a | 3 | 34% |
 | 7 (44%) | 1234 (910) | 0.93 | 0.79 | none up to 12 | 4 | none up to 12 | n/a | n/a | 4 | 34% |
-| 8 (50%) | 1048 (773) | 0.79 | 0.67 | none up to 12 | 4 | none up to 12 | n/a | n/a | 4 | 34% |
+| 8 (50%) | 1048 (773) | 0.79 | 0.67 | none up to 12 | 5 | none up to 12 | n/a | n/a | 4 | 34% |
 
-- **Three layers is Florida's cap for wet layup, except at anchorages (KNOWN).** Within it, this example regains full strength for one cut strand. With ACI's factors, no number of layers brings back the design load once two strands are cut. One layer over two cut strands comes within 2 percent.
+- **Three layers is Florida's cap for wet layup, except at anchorages (KNOWN).** Within it, this example regains full strength for one cut strand. With ACI's factors, no number of layers brings back the design load once two strands are cut. One layer over two cut strands comes within about 2 percent.
 - With four strands cut, the first layer adds 230 kN m (170 kip-ft). The next eleven together add 405 kN m (299 kip-ft).
-- **A second layer can hurt.** Design strength with four strands cut, in kN m (kip-ft), for 0, 1, 2 and 3 layers: 1612 (1189), 1765 (1302), 1457 (1075), 1350 (996) if the carbon lets go at the ACI strain, and 1612 (1189), 1870 (1379), 2184 (1611), 2497 (1841) if it works to rupture. The design load is 2107 (1554). Real strength does not fall with the second layer; the warning before failure does, and the code charges for that. The stiffer Missouri sheet with stronger concrete shows the same drop.
+- **A second layer can hurt.** Design strength with four strands cut, in kN m (kip-ft), for 0, 1, 2 and 3 layers: 1612 (1189), 1751 (1292), 1457 (1075), 1350 (996) if the carbon lets go at the ACI strain, and 1612 (1189), 1809 (1334), 2075 (1531), 2341 (1726) if it works to rupture. The design load is 2107 (1554). Real strength does not fall with the second layer; the warning before failure does, and the code charges for that. The stiffer Missouri sheet with stronger concrete shows the same drop.
 - "Perfect hold-down" is an upper bound. Some wrapped test girders did break their carbon or crush the concrete first (ElSafty and others report both, and AASHTO3 crushed with no sign of the carbon letting go). Others with similar wraps let go. No test we found shows how to get it every time.
 - **It depends on the inputs.** Give the same girder the Missouri sheet (2.2 times stiffer per layer) and 78 MPa (11.3 ksi) concrete, and three layers over four cut strands go from 86 to 112 percent of undamaged strength.
-- Strengths are nominal. Florida also asks for a 0.85 factor on carbon strength for weather and for wraps no farther apart than the member depth.
+- Strengths are nominal except in the design-load columns. Florida, like ACI, asks for a 0.85 factor on carbon strength for weather and for wraps no farther apart than the member depth.
 
 **Give before failure (KNOWN).** Tests disagree. Deflection at peak load against the undamaged girder was 23 to 39 percent for eight ElSafty girders and 89 and 77 percent for G07 and G08. Plan for less warning.
 
@@ -185,7 +185,7 @@ All rows are **KNOWN** (published by others, few tests each) unless marked.
 
 **Field failures (KNOWN).**
 - Castlewood Canyon arch, Colorado (second-hand): voids found went from 3 to 28 in eight years.
-- Foulk Road, Delaware, after about 26 years: pull-off strength ran from zero to 409 psi on girders from the same job, and carbon coupons were 44 percent below their specified strength. Those pulls failed inside the carbon sheet, which the report puts down to poor wetting or weathering. On a third girder, with another product, the glue let go of the concrete at 138 to 637 psi. There was no reading from day one. The carbon did not stop the concrete from decaying.
+- Foulk Road, Delaware, after about 26 years: pull-off strength ran from zero to 409 psi on girders from the same job, and carbon coupons were 44 percent below their specified strength. Those pulls failed inside the carbon sheet, which the report puts down to poor wetting or weathering. On a third girder, repaired later with another product on a date nobody recorded, the glue let go of the concrete at 138 to 637 psi. There was no reading from day one on any of them. The carbon did not stop the concrete from decaying.
 
 **Checking the bond with the carbon itself.** Hong and Harichandran (2005) used carbon sheet on concrete as an electrode; capacitance tracked the debonded length. **CONJECTURE:** the same could work on steel, with the glue as the insulator. For a 50 mm plate, 1 mm glue and an assumed permittivity of 4, 100 mm of open bond would remove up to 0.18 nF of 1.8 nF per meter. Water may hide it. One plate with known debonds, measured dry and wet, would settle it. We found no such test on steel in the searches listed in SOURCES.md; an aluminum to carbon joint has been checked this way.
 
