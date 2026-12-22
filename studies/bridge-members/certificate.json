@@ -1,0 +1,1581 @@
+{
+ "carbon_gain": {
+  "debond_gain_ratio": {
+   "max": 1.4815063,
+   "mean": 0.98062878,
+   "min": 0.7270706,
+   "n": 10,
+   "sd": 0.24524362
+  },
+  "full_gain_ratio": {
+   "max": 1.7056079,
+   "mean": 1.2691013,
+   "min": 0.92824664,
+   "n": 10,
+   "sd": 0.31573837
+  },
+  "rows": [
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 0.80628332,
+    "full_gain_ratio": 0.92824664,
+    "gain_measured_kip": 28.26,
+    "id": "PS-3"
+   },
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 0.99630811,
+    "full_gain_ratio": 1.1470157,
+    "gain_measured_kip": 22.87,
+    "id": "PS-4"
+   },
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 1.3371811,
+    "full_gain_ratio": 1.5394513,
+    "gain_measured_kip": 17.04,
+    "id": "PS-5"
+   },
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 0.79245665,
+    "full_gain_ratio": 1.0455944,
+    "gain_measured_kip": 39.03,
+    "id": "PS-6"
+   },
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 0.7270706,
+    "full_gain_ratio": 0.95932182,
+    "gain_measured_kip": 42.54,
+    "id": "PS-7"
+   },
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 0.8296562,
+    "full_gain_ratio": 1.0946768,
+    "gain_measured_kip": 37.28,
+    "id": "PS-8"
+   },
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 1.4815063,
+    "full_gain_ratio": 1.7056079,
+    "gain_measured_kip": 15.38,
+    "id": "PS-9"
+   },
+   {
+    "bare_calculated_kip": 54.923028,
+    "bare_measured_kip": 61.88,
+    "debond_gain_ratio": 0.88316149,
+    "full_gain_ratio": 1.0167539,
+    "gain_measured_kip": 25.8,
+    "id": "PS-10"
+   },
+   {
+    "bare_calculated_kip": 140.008,
+    "bare_measured_kip": 131.43333,
+    "debond_gain_ratio": 0.99393671,
+    "full_gain_ratio": 1.5721662,
+    "gain_measured_kip": 63.466667,
+    "id": "G07"
+   },
+   {
+    "bare_calculated_kip": 115.43722,
+    "bare_measured_kip": 103.0,
+    "debond_gain_ratio": 0.9587273,
+    "full_gain_ratio": 1.6821781,
+    "gain_measured_kip": 81.1,
+    "id": "G08"
+   }
+  ]
+ },
+ "carbon_strain_check": [
+  {
+   "calculated_full_section": 0.0067538209,
+   "debonding_limit": 0.0051961264,
+   "id": "AASHTO2",
+   "measured": 0.00462,
+   "ratio": 1.461866
+  },
+  {
+   "calculated_full_section": 0.0071494256,
+   "debonding_limit": 0.0051191425,
+   "id": "AASHTO3",
+   "measured": 0.00576,
+   "ratio": 1.2412197
+  }
+ ],
+ "empa_plate": {
+  "carbon_area_mm2": 140.0,
+  "carbon_stress_MPa": 791.42857,
+  "prestress_on_steel_MPa": 73.866667,
+  "runs": [
+   {
+    "arrest_in_test": true,
+    "delta_K": 104.19694,
+    "delta_K_CNR_closure": 69.843157,
+    "delta_K_without_carbon": 393.03121,
+    "range_MPa": 75,
+    "smax_MPa": 93.75,
+    "tension_range_MPa": 19.883333
+   },
+   {
+    "arrest_in_test": true,
+    "delta_K": 209.00526,
+    "delta_K_CNR_closure": 139.43731,
+    "delta_K_without_carbon": 476.87787,
+    "range_MPa": 91,
+    "smax_MPa": 113.75,
+    "tension_range_MPa": 39.883333
+   },
+   {
+    "arrest_in_test": false,
+    "delta_K": 300.71254,
+    "delta_K_CNR_closure": 199.79018,
+    "delta_K_without_carbon": 550.24369,
+    "range_MPa": 105,
+    "smax_MPa": 131.25,
+    "tension_range_MPa": 57.383333
+   }
+  ]
+ },
+ "example_girder": {
+  "curve": [
+   {
+    "bare": {
+     "M_kipft": 1861.3486,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029878688,
+     "cut": 0,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0023864913
+    },
+    "bare_margin_one_girder": 1.9097545,
+    "bare_margin_several_girders": 1.622574,
+    "cut": 0,
+    "loss_percent": 0.0,
+    "to_factored_load": {
+     "M_kipft": 1861.3486,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029878688,
+     "cut": 0,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0023864913
+    },
+    "to_full_strength": {
+     "M_kipft": 1861.3486,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029878688,
+     "cut": 0,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0023864913
+    },
+    "to_full_strength_held_down": {
+     "M_kipft": 1861.3486,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029878688,
+     "cut": 0,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0023864913
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 1727.2311,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029799069,
+     "cut": 1,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0022673484
+    },
+    "bare_margin_one_girder": 1.7721491,
+    "bare_margin_several_girders": 1.5056612,
+    "cut": 1,
+    "loss_percent": 6.25,
+    "to_factored_load": {
+     "M_kipft": 1727.2311,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029799069,
+     "cut": 1,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0022673484
+    },
+    "to_full_strength": {
+     "M_kipft": 1880.8997,
+     "carbon_area_mm2": 412.9024,
+     "carbon_strain": 0.0077173977,
+     "curvature_per_m": 0.0076896273,
+     "cut": 1,
+     "limit_strain": 0.0077173977,
+     "mode": "carbon debonding limit",
+     "plies": 1,
+     "strand_strain": 0.012931263,
+     "top_strain": 0.0010305229
+    },
+    "to_full_strength_held_down": {
+     "M_kipft": 1973.8386,
+     "carbon_area_mm2": 412.9024,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.009920285,
+     "cut": 1,
+     "limit_strain": 0.0077173977,
+     "mode": "carbon rupture",
+     "plies": 1,
+     "strand_strain": 0.015100547,
+     "top_strain": 0.0012125744
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 1592.4619,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029724968,
+     "cut": 2,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0021540212
+    },
+    "bare_margin_one_girder": 1.6338752,
+    "bare_margin_several_girders": 1.3881803,
+    "cut": 2,
+    "loss_percent": 12.5,
+    "to_factored_load": {
+     "M_kipft": 1751.1795,
+     "carbon_area_mm2": 412.9024,
+     "carbon_strain": 0.0077173977,
+     "curvature_per_m": 0.0076918476,
+     "cut": 2,
+     "limit_strain": 0.0077173977,
+     "mode": "carbon debonding limit",
+     "plies": 1,
+     "strand_strain": 0.012933169,
+     "top_strain": 0.00099573915
+    },
+    "to_full_strength": {
+     "M_kipft": 1870.1179,
+     "carbon_area_mm2": 1651.6096,
+     "carbon_strain": 0.0038586989,
+     "curvature_per_m": 0.0039521605,
+     "cut": 2,
+     "limit_strain": 0.0038586989,
+     "mode": "carbon debonding limit",
+     "plies": 4,
+     "strand_strain": 0.0092644467,
+     "top_strain": 0.00072245782
+    },
+    "to_full_strength_held_down": {
+     "M_kipft": 2144.9155,
+     "carbon_area_mm2": 825.8048,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.010002813,
+     "cut": 2,
+     "limit_strain": 0.0054570243,
+     "mode": "carbon rupture",
+     "plies": 2,
+     "strand_strain": 0.015098375,
+     "top_strain": 0.0012665224
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 1457.0176,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029649263,
+     "cut": 3,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0020390033
+    },
+    "bare_margin_one_girder": 1.4949085,
+    "bare_margin_several_girders": 1.2701108,
+    "cut": 3,
+    "loss_percent": 18.75,
+    "to_factored_load": {
+     "M_kipft": 1748.9216,
+     "carbon_area_mm2": 1651.6096,
+     "carbon_strain": 0.0038586988,
+     "curvature_per_m": 0.0039665839,
+     "cut": 3,
+     "limit_strain": 0.0038586989,
+     "mode": "carbon debonding limit",
+     "plies": 4,
+     "strand_strain": 0.0092657338,
+     "top_strain": 0.00070115722
+    },
+    "to_full_strength": {
+     "M_kipft": 1874.543,
+     "carbon_area_mm2": 4541.9264,
+     "carbon_strain": 0.0023268829,
+     "curvature_per_m": 0.0024662987,
+     "cut": 3,
+     "limit_strain": 0.002326883,
+     "mode": "carbon debonding limit",
+     "plies": 11,
+     "strand_strain": 0.0078101323,
+     "top_strain": 0.0005753081
+    },
+    "to_full_strength_held_down": {
+     "M_kipft": 2014.1297,
+     "carbon_area_mm2": 825.8048,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.0099996905,
+     "cut": 3,
+     "limit_strain": 0.0054570243,
+     "mode": "carbon rupture",
+     "plies": 2,
+     "strand_strain": 0.015100553,
+     "top_strain": 0.0012258357
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 1321.0867,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029580565,
+     "cut": 4,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0019313718
+    },
+    "bare_margin_one_girder": 1.3554427,
+    "bare_margin_several_girders": 1.1516172,
+    "cut": 4,
+    "loss_percent": 25.0,
+    "to_factored_load": {
+     "M_kipft": 1728.8686,
+     "carbon_area_mm2": 3716.1216,
+     "carbon_strain": 0.0025724659,
+     "curvature_per_m": 0.0027236106,
+     "cut": 4,
+     "limit_strain": 0.0025724659,
+     "mode": "carbon debonding limit",
+     "plies": 9,
+     "strand_strain": 0.0080446636,
+     "top_strain": 0.00057679206
+    },
+    "to_full_strength": null,
+    "to_full_strength_held_down": {
+     "M_kipft": 1883.1073,
+     "carbon_area_mm2": 825.8048,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.0099966374,
+     "cut": 4,
+     "limit_strain": 0.0054570243,
+     "mode": "carbon rupture",
+     "plies": 2,
+     "strand_strain": 0.015102728,
+     "top_strain": 0.0011852253
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 1184.5204,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029506989,
+     "cut": 5,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0018185979
+    },
+    "bare_margin_one_girder": 1.2153249,
+    "bare_margin_several_girders": 1.0325697,
+    "cut": 5,
+    "loss_percent": 31.25,
+    "to_factored_load": null,
+    "to_full_strength": null,
+    "to_full_strength_held_down": {
+     "M_kipft": 2054.4135,
+     "carbon_area_mm2": 1238.7072,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.010079153,
+     "cut": 5,
+     "limit_strain": 0.0044556416,
+     "mode": "carbon rupture",
+     "plies": 3,
+     "strand_strain": 0.015100556,
+     "top_strain": 0.0012391598
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 1047.658,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029439674,
+     "cut": 6,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0017124235
+    },
+    "bare_margin_one_girder": 1.0749032,
+    "bare_margin_several_girders": 0.91326402,
+    "cut": 6,
+    "loss_percent": 37.5,
+    "to_factored_load": null,
+    "to_full_strength": null,
+    "to_full_strength_held_down": {
+     "M_kipft": 1923.4586,
+     "carbon_area_mm2": 1238.7072,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.010076138,
+     "cut": 6,
+     "limit_strain": 0.0044556416,
+     "mode": "carbon rupture",
+     "plies": 3,
+     "strand_strain": 0.015102729,
+     "top_strain": 0.0011985917
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 910.16727,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.029364638,
+     "cut": 7,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0015981115
+    },
+    "bare_margin_one_girder": 0.9338369,
+    "bare_margin_several_girders": 0.79341063,
+    "cut": 7,
+    "loss_percent": 43.75,
+    "to_factored_load": null,
+    "to_full_strength": null,
+    "to_full_strength_held_down": {
+     "M_kipft": 2094.6897,
+     "carbon_area_mm2": 1651.6096,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.010158674,
+     "cut": 7,
+     "limit_strain": 0.0038586989,
+     "mode": "carbon rupture",
+     "plies": 4,
+     "strand_strain": 0.015100556,
+     "top_strain": 0.0012525483
+    }
+   },
+   {
+    "bare": {
+     "M_kipft": 773.09946,
+     "carbon_area_mm2": 0.0,
+     "carbon_strain": null,
+     "curvature_per_m": 0.030818542,
+     "cut": 8,
+     "limit_strain": null,
+     "mode": "strand rupture",
+     "plies": 0,
+     "strand_strain": 0.035,
+     "top_strain": 0.0015344735
+    },
+    "bare_margin_one_girder": 0.79320454,
+    "bare_margin_several_girders": 0.67392594,
+    "cut": 8,
+    "loss_percent": 50.0,
+    "to_factored_load": null,
+    "to_full_strength": null,
+    "to_full_strength_held_down": {
+     "M_kipft": 1963.771,
+     "carbon_area_mm2": 1651.6096,
+     "carbon_strain": 0.01,
+     "curvature_per_m": 0.010155512,
+     "cut": 8,
+     "limit_strain": 0.0038586989,
+     "mode": "carbon rupture",
+     "plies": 4,
+     "strand_strain": 0.014591437,
+     "top_strain": 0.0012118185
+    }
+   }
+  ],
+  "demand_kipft": {
+   "bare_check_1.1D_0.75L": 877.18802,
+   "bare_check_1.1D_1.0L": 1032.4421,
+   "dead": 374.02344,
+   "live": 621.01632,
+   "strength_I": 1554.3079
+  },
+  "four_cut_moment_by_plies_kipft": [
+   1321.0867,
+   1490.7032,
+   1552.0897,
+   1593.3434,
+   1627.2797,
+   1656.4283,
+   1677.9405,
+   1692.6833,
+   1710.0141,
+   1728.8686,
+   1748.615,
+   1768.8606,
+   1789.3537
+  ],
+  "four_cut_three_layers_share_of_undamaged": {
+   "example_inputs": 0.85601559,
+   "layer_stiffness_ratio": 2.1576674,
+   "missouri_sheet_and_concrete": 1.1151401
+  },
+  "inputs": {
+   "carbon": {
+    "E_ksi": 13890.0,
+    "rupture_strain": 0.01,
+    "t_in": 0.04,
+    "width_in": 16.0
+   },
+   "deck_thickness_in": 7.5,
+   "deck_width_in": 72.0,
+   "effective_stress_ksi": 160.0,
+   "extra_dead_klf": 0.25,
+   "fc_deck_ksi": 4.0,
+   "fc_girder_ksi": 5.0,
+   "girder": "AASHTO Type II, 50 ft (15.24 m) span, girders 6 ft (1.83 m) apart",
+   "impact": 1.33,
+   "lane_share": 0.6,
+   "span_ft": 50.0,
+   "strand_area_in2": 0.153,
+   "strand_rows_in": [
+    [
+     2,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     34,
+     2
+    ]
+   ],
+   "strand_rupture_strain": 0.035
+  },
+  "most_cut_for_factored_load_with_3_layers": 2,
+  "most_cut_for_full_strength_with_3_layers": 1,
+  "nchrp307_bonded_limit_half_inch_strands": 3.36,
+  "proposed_test_4_cut_3_plies": {
+   "debond_limited": {
+    "M_kipft": 1593.3434,
+    "carbon_area_mm2": 1238.7072,
+    "carbon_strain": 0.0044556416,
+    "curvature_per_m": 0.00455934,
+    "cut": 4,
+    "limit_strain": 0.0044556416,
+    "mode": "carbon debonding limit",
+    "plies": 3,
+    "strand_strain": 0.0098345843,
+    "top_strain": 0.00072191378
+   },
+   "held_down": {
+    "M_kipft": 2185.133,
+    "carbon_area_mm2": 1238.7072,
+    "carbon_strain": 0.01,
+    "curvature_per_m": 0.010082283,
+    "cut": 4,
+    "limit_strain": 0.0044556416,
+    "mode": "carbon rupture",
+    "plies": 3,
+    "strand_strain": 0.015098377,
+    "top_strain": 0.0012798554
+   }
+  },
+  "undamaged": {
+   "M_kipft": 1861.3486,
+   "carbon_area_mm2": 0.0,
+   "carbon_strain": null,
+   "curvature_per_m": 0.029878688,
+   "cut": 0,
+   "limit_strain": null,
+   "mode": "strand rupture",
+   "plies": 0,
+   "strand_strain": 0.035,
+   "top_strain": 0.0023864913
+  },
+  "undamaged_curvature_ductility": 6.4785672
+ },
+ "flange_example": {
+  "K_for_20mm_crack_at_prestress_0_35_70_90": [
+   358.91572,
+   358.91572,
+   358.91572,
+   199.39762
+  ],
+  "area_mm2": 36400,
+  "bound_any_length": {
+   "carbon_area_mm2": 1726.6594,
+   "force_kN": 1726.6594,
+   "plates_100_by_1.4_mm": 13,
+   "prestress_MPa": 115.0
+  },
+  "carbon_strain_at_working_stress": 0.0060606061,
+  "centroid_mm": 595.52198,
+  "inertia_mm4": 9976413400.0,
+  "inputs": {
+   "alpha_carbon": -8.5e-07,
+   "alpha_steel": 1.14e-05,
+   "bottom_flange_mm": [
+    400,
+    30
+   ],
+   "carbon_E_MPa": 165000.0,
+   "dead_load_stress_MPa": 70.0,
+   "live_range_MPa": 45.0,
+   "offset_mm": 60.0,
+   "top_flange_mm": [
+    400,
+    25
+   ],
+   "web_mm": [
+    1200,
+    12
+   ],
+   "what": "hypothetical riveted or welded plate girder, not a real bridge",
+   "working_stress_MPa": 1000.0
+  },
+  "rows": [
+   {
+    "K_th_100": {
+     "carbon_area_mm2": 1127.7073,
+     "force_kN": 1127.7073,
+     "prestress_MPa": 75.108233
+    },
+    "K_th_200": {
+     "carbon_area_mm2": 0.0,
+     "force_kN": 0.0,
+     "prestress_MPa": 0.0
+    },
+    "half_crack_mm": 2
+   },
+   {
+    "K_th_100": {
+     "carbon_area_mm2": 1347.9715,
+     "force_kN": 1347.9715,
+     "prestress_MPa": 89.778403
+    },
+    "K_th_200": {
+     "carbon_area_mm2": 0.0,
+     "force_kN": 0.0,
+     "prestress_MPa": 0.0
+    },
+    "half_crack_mm": 5
+   },
+   {
+    "K_th_100": {
+     "carbon_area_mm2": 1459.1966,
+     "force_kN": 1459.1966,
+     "prestress_MPa": 97.186279
+    },
+    "K_th_200": {
+     "carbon_area_mm2": 1191.7337,
+     "force_kN": 1191.7337,
+     "prestress_MPa": 79.372559
+    },
+    "half_crack_mm": 10
+   },
+   {
+    "K_th_100": {
+     "carbon_area_mm2": 1538.4121,
+     "force_kN": 1538.4121,
+     "prestress_MPa": 102.46224
+    },
+    "K_th_200": {
+     "carbon_area_mm2": 1350.1647,
+     "force_kN": 1350.1647,
+     "prestress_MPa": 89.924476
+    },
+    "half_crack_mm": 20
+   },
+   {
+    "K_th_100": {
+     "carbon_area_mm2": 1596.0402,
+     "force_kN": 1596.0402,
+     "prestress_MPa": 106.30042
+    },
+    "K_th_200": {
+     "carbon_area_mm2": 1465.421,
+     "force_kN": 1465.421,
+     "prestress_MPa": 97.600842
+    },
+    "half_crack_mm": 40
+   },
+   {
+    "K_th_100": {
+     "carbon_area_mm2": 1641.4735,
+     "force_kN": 1641.4735,
+     "prestress_MPa": 109.3264
+    },
+    "K_th_200": {
+     "carbon_area_mm2": 1556.2876,
+     "force_kN": 1556.2876,
+     "prestress_MPa": 103.6528
+    },
+    "half_crack_mm": 80
+   },
+   {
+    "K_th_100": {
+     "carbon_area_mm2": 1667.3733,
+     "force_kN": 1667.3733,
+     "prestress_MPa": 111.05139
+    },
+    "K_th_200": {
+     "carbon_area_mm2": 1608.0873,
+     "force_kN": 1608.0873,
+     "prestress_MPa": 107.10279
+    },
+    "half_crack_mm": 120
+   }
+  ],
+  "smax_MPa": 115.0,
+  "smin_MPa": 70.0,
+  "thermal_change_MPa_for_minus_30C": -60.6375
+ },
+ "girder_sensitivity": {
+  "AASHTO2 carbon stiffness as printed (0.096 in per layer)": {
+   "debond_ratio": 0.99121699,
+   "full_ratio": 1.1383176
+  },
+  "AASHTO2 crushing strain 0.0035": {
+   "debond_ratio": 0.94242417,
+   "full_ratio": 1.0334248
+  },
+  "AASHTO2 soffit carbon only": {
+   "debond_ratio": 0.89723532,
+   "full_ratio": 0.99713103
+  },
+  "AASHTO3 carbon stiffness as printed (0.096 in per layer)": {
+   "debond_ratio": 0.9696736,
+   "full_ratio": 1.1716685
+  },
+  "AASHTO3 soffit carbon only": {
+   "debond_ratio": 0.88310249,
+   "full_ratio": 1.0194167
+  },
+  "CAIT-3 crushing strain 0.0035": {
+   "debond_ratio": 0.98563861,
+   "full_ratio": 1.0369486
+  },
+  "G02 crushing strain 0.0035": {
+   "debond_ratio": 0.88530137,
+   "full_ratio": 0.88530137
+  },
+  "G02 effective stress 145 ksi": {
+   "debond_ratio": 0.89330527,
+   "full_ratio": 0.89330527
+  },
+  "G07 effective stress 145 ksi": {
+   "debond_ratio": 1.0358704,
+   "full_ratio": 1.2279476
+  },
+  "PS-1 crushing strain 0.0035": {
+   "debond_ratio": 0.88216119,
+   "full_ratio": 0.88216119
+  },
+  "PS-1 deck 7 ksi": {
+   "debond_ratio": 0.86748652,
+   "full_ratio": 0.86748652
+  },
+  "PS-3 deck 7 ksi": {
+   "debond_ratio": 0.85507639,
+   "full_ratio": 0.89244806
+  },
+  "PS-7 deck 7 ksi": {
+   "debond_ratio": 0.81559277,
+   "full_ratio": 0.90766036
+  }
+ },
+ "girder_summary": {
+  "debond_ratio": {
+   "bare": {
+    "max": 0.94779792,
+    "mean": 0.90808993,
+    "min": 0.88757318,
+    "n": 6,
+    "sd": 0.027427112
+   },
+   "repaired": {
+    "max": 1.0493754,
+    "mean": 0.93421669,
+    "min": 0.82218552,
+    "n": 13,
+    "sd": 0.074871025
+   }
+  },
+  "full_ratio": {
+   "bare": {
+    "max": 0.94779792,
+    "mean": 0.90808993,
+    "min": 0.88757318,
+    "n": 6,
+    "sd": 0.027427112
+   },
+   "repaired": {
+    "max": 1.3680709,
+    "mean": 1.0296235,
+    "min": 0.90032481,
+    "n": 13,
+    "sd": 0.13284863
+   }
+  }
+ },
+ "girder_tests": [
+  {
+   "debond_carbon_strain": 0.0051961264,
+   "debond_limited": 126.37908,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.94242417,
+   "failure_in_test": "concrete crushing",
+   "full_carbon_strain": 0.0067538209,
+   "full_mode": "concrete crushing",
+   "full_ratio": 1.0221693,
+   "full_section": 137.07291,
+   "full_strand_strain": 0.011256788,
+   "group": "repaired",
+   "id": "AASHTO2",
+   "measured": 134.1,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.0051191425,
+   "debond_limited": 135.2532,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.93085482,
+   "failure_in_test": "concrete crushing, no debonding",
+   "full_carbon_strain": 0.0071494256,
+   "full_mode": "concrete crushing",
+   "full_ratio": 1.0472761,
+   "full_section": 152.16922,
+   "full_strand_strain": 0.012447294,
+   "group": "repaired",
+   "id": "AASHTO3",
+   "measured": 145.3,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": null,
+   "debond_limited": 67.416894,
+   "debond_mode": "concrete crushing",
+   "debond_ratio": 0.88858435,
+   "failure_in_test": "ductile flexure",
+   "full_carbon_strain": null,
+   "full_mode": "concrete crushing",
+   "full_ratio": 0.88858435,
+   "full_section": 67.416894,
+   "full_strand_strain": 0.03155728,
+   "group": "bare",
+   "id": "PS-1",
+   "measured": 75.87,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": null,
+   "debond_limited": 54.923028,
+   "debond_mode": "concrete crushing",
+   "debond_ratio": 0.88757318,
+   "failure_in_test": "ductile flexure",
+   "full_carbon_strain": null,
+   "full_mode": "concrete crushing",
+   "full_ratio": 0.88757318,
+   "full_section": 54.923028,
+   "full_strand_strain": 0.035755748,
+   "group": "bare",
+   "id": "PS-2",
+   "measured": 61.88,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.00765,
+   "debond_limited": 77.708595,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.86208781,
+   "failure_in_test": "debonding or carbon rupture",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 0.90032481,
+   "full_section": 81.155279,
+   "full_strand_strain": 0.013463482,
+   "group": "repaired",
+   "id": "PS-3",
+   "measured": 90.14,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.00765,
+   "debond_limited": 77.708595,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.91691557,
+   "failure_in_test": "debonding or carbon rupture",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 0.95758441,
+   "full_section": 81.155279,
+   "full_strand_strain": 0.013463482,
+   "group": "repaired",
+   "id": "PS-4",
+   "measured": 84.75,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.00765,
+   "debond_limited": 77.708595,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.98465021,
+   "failure_in_test": "debonding or carbon rupture",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 1.0283233,
+   "full_section": 81.155279,
+   "full_strand_strain": 0.013463482,
+   "group": "repaired",
+   "id": "PS-5",
+   "measured": 78.92,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.0068077389,
+   "debond_limited": 85.852612,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.85078398,
+   "failure_in_test": "debonding",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 0.94869268,
+   "full_section": 95.732579,
+   "full_strand_strain": 0.013449926,
+   "group": "repaired",
+   "id": "PS-6",
+   "measured": 100.91,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.0068077389,
+   "debond_limited": 85.852612,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.82218552,
+   "failure_in_test": "debonding or carbon rupture",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 0.91680309,
+   "full_section": 95.732579,
+   "full_strand_strain": 0.013449926,
+   "group": "repaired",
+   "id": "PS-7",
+   "measured": 104.42,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.0068077389,
+   "debond_limited": 85.852612,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.86579883,
+   "failure_in_test": "debonding or carbon rupture",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 0.96543545,
+   "full_section": 95.732579,
+   "full_strand_strain": 0.013449926,
+   "group": "repaired",
+   "id": "PS-8",
+   "measured": 99.16,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.00765,
+   "debond_limited": 77.708595,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 1.0058063,
+   "failure_in_test": "debonding or carbon rupture",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 1.0504178,
+   "full_section": 81.155279,
+   "full_strand_strain": 0.013463482,
+   "group": "repaired",
+   "id": "PS-9",
+   "measured": 77.26,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.00765,
+   "debond_limited": 77.708595,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.88627503,
+   "failure_in_test": "debonding or carbon rupture",
+   "full_carbon_strain": 0.0085,
+   "full_mode": "carbon rupture",
+   "full_ratio": 0.92558484,
+   "full_section": 81.155279,
+   "full_strand_strain": 0.013463482,
+   "group": "repaired",
+   "id": "PS-10",
+   "measured": 87.68,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": null,
+   "debond_limited": 3281.9809,
+   "debond_mode": "concrete crushing",
+   "debond_ratio": 1.0183,
+   "failure_in_test": "did not fail: load frame limit, so a lower bound",
+   "full_carbon_strain": null,
+   "full_mode": "concrete crushing",
+   "full_ratio": 1.0183,
+   "full_section": 3281.9809,
+   "full_strand_strain": 0.013246193,
+   "group": "lower_bound",
+   "id": "CAIT-1",
+   "measured": 3223,
+   "unit": "kip ft, total moment"
+  },
+  {
+   "debond_carbon_strain": 0.0047678781,
+   "debond_limited": 3489.1607,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 0.98563861,
+   "failure_in_test": "stopped with compression failure starting",
+   "full_carbon_strain": 0.0055310833,
+   "full_mode": "concrete crushing",
+   "full_ratio": 1.0241085,
+   "full_section": 3625.344,
+   "full_strand_strain": 0.01010166,
+   "group": "repaired",
+   "id": "CAIT-3",
+   "measured": 3540,
+   "unit": "kip ft, total moment"
+  },
+  {
+   "debond_carbon_strain": null,
+   "debond_limited": 141.52971,
+   "debond_mode": "concrete crushing",
+   "debond_ratio": 0.89406007,
+   "failure_in_test": "flexure at a draped strand hold-down",
+   "full_carbon_strain": null,
+   "full_mode": "concrete crushing",
+   "full_ratio": 0.89406007,
+   "full_section": 141.52971,
+   "full_strand_strain": 0.01985623,
+   "group": "bare",
+   "id": "G02",
+   "measured": 158.3,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": null,
+   "debond_limited": 180.08161,
+   "debond_mode": "concrete crushing",
+   "debond_ratio": 0.94779792,
+   "failure_in_test": "flexure at a draped strand hold-down",
+   "full_carbon_strain": null,
+   "full_mode": "concrete crushing",
+   "full_ratio": 0.94779792,
+   "full_section": 180.08161,
+   "full_strand_strain": 0.014439198,
+   "group": "bare",
+   "id": "G14",
+   "measured": 190,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": null,
+   "debond_limited": 105.25455,
+   "debond_mode": "concrete crushing",
+   "debond_ratio": 0.89198772,
+   "failure_in_test": "flexure",
+   "full_carbon_strain": null,
+   "full_mode": "concrete crushing",
+   "full_ratio": 0.89198772,
+   "full_section": 105.25455,
+   "full_strand_strain": 0.025733057,
+   "group": "bare",
+   "id": "G03",
+   "measured": 118,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": null,
+   "debond_limited": 68.513154,
+   "debond_mode": "concrete crushing",
+   "debond_ratio": 0.93853635,
+   "failure_in_test": "flexure",
+   "full_carbon_strain": null,
+   "full_mode": "concrete crushing",
+   "full_ratio": 0.93853635,
+   "full_section": 68.513154,
+   "full_strand_strain": 0.037271471,
+   "group": "bare",
+   "id": "G04",
+   "measured": 73,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.005575038,
+   "debond_limited": 203.08985,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 1.0420208,
+   "failure_in_test": "U-wrap rupture, then debonding",
+   "full_carbon_strain": 0.0082876336,
+   "full_mode": "concrete crushing",
+   "full_ratio": 1.2303137,
+   "full_section": 239.78815,
+   "full_strand_strain": 0.01340732,
+   "group": "repaired",
+   "id": "G07",
+   "measured": 194.9,
+   "unit": "kip, load"
+  },
+  {
+   "debond_carbon_strain": 0.0045519994,
+   "debond_limited": 193.19,
+   "debond_mode": "carbon debonding limit",
+   "debond_ratio": 1.0493754,
+   "failure_in_test": "U-wrap rupture, then debonding",
+   "full_carbon_strain": 0.0074876038,
+   "full_mode": "concrete crushing",
+   "full_ratio": 1.3680709,
+   "full_section": 251.86186,
+   "full_strand_strain": 0.012658877,
+   "group": "repaired",
+   "id": "G08",
+   "measured": 184.1,
+   "unit": "kip, load"
+  }
+ ],
+ "member_map": {
+  "corner_held_repair_over_undamaged": 1.0788011,
+  "dapped_over_steel_control": [
+   0.76882662,
+   0.98336252,
+   1.1843257
+  ],
+  "elsafty_deflection_at_peak_over_undamaged": [
+   0.22766571,
+   0.39481268
+  ],
+  "embedded_bars_gain_percent": [
+   52.808989,
+   29.707113
+  ],
+  "modot_deflection_at_peak_over_undamaged": {
+   "G07": 0.88509317,
+   "G08": 0.77018634
+  },
+  "near_surface_gain_percent": [
+   25.280899,
+   3.7656904,
+   2.0920502
+  ]
+ },
+ "note": "Written by model.py --write. Calculated values, not test results.",
+ "steel_bond": {
+  "electrode_estimate": {
+   "assumed_relative_permittivity": 4.0,
+   "pF_lost_if_100mm_opens_fully": 177.08376,
+   "pF_per_m_bonded": 1770.8376
+  },
+  "energy": [
+   {
+    "165_GPa": {
+     "share_if_load_reverses": 0.18296993,
+     "share_tension_only_member": 0.081563382,
+     "thermal_only": 0.02773155,
+     "with_compression_load": 0.062209777,
+     "with_tension_load": 0.0069951431
+    },
+    "440_GPa": {
+     "share_if_load_reverses": 0.48791982,
+     "share_tension_only_member": 0.21750235,
+     "thermal_only": 0.0739508,
+     "with_compression_load": 0.16589274,
+     "with_tension_load": 0.018653715
+    },
+    "Gf_II_lowest": 0.34,
+    "T_C": -20
+   },
+   {
+    "165_GPa": {
+     "share_if_load_reverses": 0.062744219,
+     "share_tension_only_member": 0.015756563,
+     "thermal_only": 0.0069328875,
+     "with_compression_load": 0.027607456,
+     "with_tension_load": 1.3913593e-07
+    },
+    "440_GPa": {
+     "share_if_load_reverses": 0.16731792,
+     "share_tension_only_member": 0.0420175,
+     "thermal_only": 0.0184877,
+     "with_compression_load": 0.073619883,
+     "with_tension_load": 3.7102915e-07
+    },
+    "Gf_II_lowest": 0.44,
+    "T_C": 0
+   },
+   {
+    "165_GPa": {
+     "share_if_load_reverses": 0.0076762185,
+     "share_tension_only_member": 0.0076762185,
+     "thermal_only": 0.0017332219,
+     "with_compression_load": 0.0017023028,
+     "with_tension_load": 0.015505961
+    },
+    "440_GPa": {
+     "share_if_load_reverses": 0.020469916,
+     "share_tension_only_member": 0.020469916,
+     "thermal_only": 0.004621925,
+     "with_compression_load": 0.0045394741,
+     "with_tension_load": 0.04134923
+    },
+    "Gf_II_lowest": 2.02,
+    "T_C": 30
+   },
+   {
+    "165_GPa": {
+     "share_if_load_reverses": 0.0120131,
+     "share_tension_only_member": 0.0120131,
+     "thermal_only": 0.010832637,
+     "with_compression_load": 0.00044897372,
+     "with_tension_load": 0.03495812
+    },
+    "440_GPa": {
+     "share_if_load_reverses": 0.032034932,
+     "share_tension_only_member": 0.032034932,
+     "thermal_only": 0.028887031,
+     "with_compression_load": 0.0011972633,
+     "with_tension_load": 0.093221653
+    },
+    "Gf_II_lowest": 2.91,
+    "T_C": 45
+   }
+  ],
+  "galvanic": {
+   "deicing_salt": {
+    "0.25mm_over_steel_alone": 2.3529412,
+    "bare_over_0.25mm": 23.45,
+    "bare_over_steel_alone": 55.176471
+   },
+   "seawater": {
+    "0.25mm_over_steel_alone": 4.6153846,
+    "bare_over_0.25mm": 20.944444,
+    "bare_over_steel_alone": 96.666667
+   }
+  },
+  "ghafoori_life_ratio_159_GPa_second_hand": 3.8058036,
+  "glue_G_MPa": 944.44444,
+  "guo_load_check": {
+   "energy_over_first_debond": {
+    "mean": 0.93941522,
+    "sd": 0.12897299
+   },
+   "energy_over_largest_load": {
+    "mean": 0.78029928,
+    "sd": 0.27939231
+   },
+   "rows": [
+    {
+     "T_C": -20,
+     "energy_over_first_debond": 1.1435027,
+     "energy_over_largest_load": 0.50054905,
+     "first_debond_ratio": 0.35877863,
+     "largest_load_ratio": 0.81962865,
+     "peak_stress_ratio": 0.39984968,
+     "sqrt_energy_ratio": 0.41026434,
+     "stress_over_first_debond": 1.1144746,
+     "stress_over_largest_load": 0.48784249,
+     "t_mm": 1.2
+    },
+    {
+     "T_C": -20,
+     "energy_over_first_debond": 0.7980866,
+     "energy_over_largest_load": 0.58885058,
+     "first_debond_ratio": 0.57692308,
+     "largest_load_ratio": 0.7819209,
+     "peak_stress_ratio": 0.65056916,
+     "sqrt_energy_ratio": 0.46043458,
+     "stress_over_first_debond": 1.1276532,
+     "stress_over_largest_load": 0.83201403,
+     "t_mm": 1.4
+    },
+    {
+     "T_C": 0,
+     "energy_over_first_debond": 0.92917187,
+     "energy_over_largest_load": 0.54984721,
+     "first_debond_ratio": 0.50229008,
+     "largest_load_ratio": 0.84880637,
+     "peak_stress_ratio": 0.46373544,
+     "sqrt_energy_ratio": 0.46671381,
+     "stress_over_first_debond": 0.92324228,
+     "stress_over_largest_load": 0.54633831,
+     "t_mm": 1.2
+    },
+    {
+     "T_C": 45,
+     "energy_over_first_debond": 0.86577458,
+     "energy_over_largest_load": 1.1115438,
+     "first_debond_ratio": 1.2461538,
+     "largest_load_ratio": 0.97062147,
+     "peak_stress_ratio": 0.78233874,
+     "sqrt_energy_ratio": 1.0788883,
+     "stress_over_first_debond": 0.62780269,
+     "stress_over_largest_load": 0.80601837,
+     "t_mm": 1.4
+    },
+    {
+     "T_C": 60,
+     "energy_over_first_debond": 0.86111364,
+     "energy_over_largest_load": 1.1137522,
+     "first_debond_ratio": 1.3138462,
+     "largest_load_ratio": 1.0158192,
+     "peak_stress_ratio": 0.4722318,
+     "sqrt_energy_ratio": 1.1313708,
+     "stress_over_first_debond": 0.35942702,
+     "stress_over_largest_load": 0.4648778,
+     "t_mm": 1.4
+    },
+    {
+     "T_C": 80,
+     "energy_over_first_debond": 1.0388419,
+     "energy_over_largest_load": 0.81725281,
+     "first_debond_ratio": 0.7480916,
+     "largest_load_ratio": 0.95092838,
+     "peak_stress_ratio": 0.2638106,
+     "sqrt_energy_ratio": 0.77714889,
+     "stress_over_first_debond": 0.35264478,
+     "stress_over_largest_load": 0.27742425,
+     "t_mm": 1.2
+    }
+   ],
+   "stress_over_first_debond": {
+    "mean": 0.7508741,
+    "sd": 0.35520209
+   },
+   "stress_over_largest_load": {
+    "mean": 0.56908588,
+    "sd": 0.21368762
+   }
+  },
+  "inputs": {
+   "alpha_carbon": -8.5e-07,
+   "alpha_steel": 1.14e-05,
+   "bonded_at_C": 20.0,
+   "glue_E_MPa": 2550.0,
+   "glue_mm": 1.0,
+   "glue_nu": 0.35,
+   "live_steel_stress_MPa": 50.0,
+   "plate_mm": [
+    50.0,
+    1.4
+   ],
+   "steel_E_MPa": 205000.0,
+   "what": "one plate end; glue thickness and Poisson ratio are assumed"
+  },
+  "shear": [
+   {
+    "live_shear_50MPa": -3.6025527,
+    "plate_E_MPa": 165000.0,
+    "thermal_peel_30C": -2.4952508,
+    "thermal_principal_30C": 4.3220551,
+    "thermal_shear_30C_example_girder": 5.4185196,
+    "thermal_shear_30C_stiff_steel": 5.4281463
+   },
+   {
+    "live_shear_50MPa": -5.8829439,
+    "plate_E_MPa": 440000.0,
+    "thermal_peel_30C": -3.2438307,
+    "thermal_principal_30C": 7.3893739,
+    "thermal_shear_30C_example_girder": 8.8223897,
+    "thermal_shear_30C_stiff_steel": 8.8641257
+   }
+  ],
+  "stiffness_effect_400mm_wide_on_example_girder": [
+   {
+    "plate_E_MPa": 165000.0,
+    "soffit_live_stress_drop_percent_1_layers": 2.774196,
+    "soffit_live_stress_drop_percent_4_layers": 10.297421
+   },
+   {
+    "plate_E_MPa": 210000.0,
+    "soffit_live_stress_drop_percent_1_layers": 3.5043142,
+    "soffit_live_stress_drop_percent_4_layers": 12.748761
+   },
+   {
+    "plate_E_MPa": 440000.0,
+    "soffit_live_stress_drop_percent_1_layers": 7.0713079,
+    "soffit_live_stress_drop_percent_4_layers": 23.44684
+   }
+  ]
+ },
+ "wang_patches": [
+  {
+   "arrest_in_test": false,
+   "global_model_K": 432.06535,
+   "id": "Reference",
+   "mean_compression_MPa": 0.0,
+   "range_MPa": 90,
+   "ratio": 0.9529452,
+   "their_local_K": 453.4
+  },
+  {
+   "arrest_in_test": false,
+   "global_model_K": 439.55184,
+   "id": "S-100",
+   "mean_compression_MPa": 15.36,
+   "range_MPa": 90,
+   "ratio": 1.5352841,
+   "their_local_K": 286.3
+  },
+  {
+   "arrest_in_test": false,
+   "global_model_K": 423.19774,
+   "id": "S-300",
+   "mean_compression_MPa": 17.98,
+   "range_MPa": 90,
+   "ratio": 1.1752228,
+   "their_local_K": 360.1
+  },
+  {
+   "arrest_in_test": true,
+   "global_model_K": 430.25251,
+   "id": "SC-100",
+   "mean_compression_MPa": 23.65,
+   "range_MPa": 90,
+   "ratio": 2.2269799,
+   "their_local_K": 193.2
+  },
+  {
+   "arrest_in_test": false,
+   "global_model_K": 508.45823,
+   "id": "SC-100 step 2",
+   "mean_compression_MPa": 23.65,
+   "range_MPa": 105,
+   "ratio": 1.8852734,
+   "their_local_K": 269.7
+  },
+  {
+   "arrest_in_test": false,
+   "global_model_K": 433.32023,
+   "id": "SC-200",
+   "mean_compression_MPa": 21.59,
+   "range_MPa": 90,
+   "ratio": 1.4673899,
+   "their_local_K": 295.3
+  },
+  {
+   "arrest_in_test": false,
+   "global_model_K": 435.68126,
+   "id": "SC-300",
+   "mean_compression_MPa": 23.04,
+   "range_MPa": 90,
+   "ratio": 1.3417963,
+   "their_local_K": 324.7
+  },
+  {
+   "arrest_in_test": false,
+   "global_model_K": 426.63556,
+   "id": "SC-500",
+   "mean_compression_MPa": 25.39,
+   "range_MPa": 90,
+   "ratio": 1.2518649,
+   "their_local_K": 340.8
+  }
+ ],
+ "wrap_spacing": [
+  {
+   "carbon_layers": 2,
+   "clear_spacing_in": 36,
+   "id": "PS-3",
+   "measured_kip": 90.14
+  },
+  {
+   "carbon_layers": 2,
+   "clear_spacing_in": 20,
+   "id": "PS-4",
+   "measured_kip": 84.75
+  },
+  {
+   "carbon_layers": 2,
+   "clear_spacing_in": 12,
+   "id": "PS-5",
+   "measured_kip": 78.92
+  },
+  {
+   "carbon_layers": 3,
+   "clear_spacing_in": 36,
+   "id": "PS-6",
+   "measured_kip": 100.91
+  },
+  {
+   "carbon_layers": 3,
+   "clear_spacing_in": 20,
+   "id": "PS-7",
+   "measured_kip": 104.42
+  },
+  {
+   "carbon_layers": 3,
+   "clear_spacing_in": 12,
+   "id": "PS-8",
+   "measured_kip": 99.16
+  },
+  {
+   "carbon_layers": 2,
+   "clear_spacing_in": 0,
+   "id": "PS-9",
+   "measured_kip": 77.26
+  },
+  {
+   "carbon_layers": 2,
+   "clear_spacing_in": 0,
+   "id": "PS-10",
+   "measured_kip": 87.68
+  }
+ ]
+}

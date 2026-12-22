@@ -1,0 +1,936 @@
+{
+ "units": "mm, N, MPa; tension and energy per mm of width",
+ "status": "study of a mechanism, not a design rule",
+ "radius_m_by_rise_mm_per_m": {
+  "5": 25.0025,
+  "10": 12.505,
+  "15": 8.34083,
+  "20": 6.26,
+  "30": 4.18167,
+  "40": 3.145,
+  "50": 2.525
+ },
+ "fracture_energy_model_code_n_per_mm": {
+  "35.8": 0.139002,
+  "41.3": 0.142624,
+  "48.0": 0.146537,
+  "57.0": 0.15114,
+  "60.0": 0.152542
+ },
+ "usual_check": {
+  "plate_20mm_per_m_tension_n_per_mm": 1362.32,
+  "radial_pull_mpa": 0.217623,
+  "concrete_tensile_strength_mpa": 3.5,
+  "pull_over_strength": 0.0621781,
+  "arch_overprediction_min_max": [
+   2.29,
+   21.95
+  ]
+ },
+ "critical_pocket_mm_by_case": {
+  "Eshwar beam 4, plate, 5 m hollow, lost load": {
+   "radius_mm": 25002.5,
+   "tension_n_per_mm": 993.3,
+   "radial_pull_mpa": 0.039728,
+   "by_toughness": {
+    "0.06": 549.622,
+    "0.10": 709.559,
+    "0.15": 869.028,
+    "0.60": 1738.06
+   }
+  },
+  "Eshwar beam 5, 3-ply sheet, 5 m hollow, lost load": {
+   "radius_mm": 25002.5,
+   "tension_n_per_mm": 1351.42,
+   "radial_pull_mpa": 0.0540515,
+   "by_toughness": {
+    "0.06": 471.203,
+    "0.10": 608.321,
+    "0.15": 745.038,
+    "0.60": 1490.08
+   }
+  },
+  "Eshwar beam 6, spiked, strain route": {
+   "radius_mm": 25002.5,
+   "tension_n_per_mm": 2200.55,
+   "radial_pull_mpa": 0.0880131,
+   "by_toughness": {
+    "0.06": 369.265,
+    "0.10": 476.72,
+    "0.15": 583.86,
+    "0.60": 1167.72
+   }
+  },
+  "Eshwar beam 6, spiked, statics route": {
+   "radius_mm": 25002.5,
+   "tension_n_per_mm": 1241.22,
+   "radial_pull_mpa": 0.0496437,
+   "by_toughness": {
+    "0.06": 491.677,
+    "0.10": 634.753,
+    "0.15": 777.41,
+    "0.60": 1554.82
+   }
+  },
+  "Al-Ghrery plate 5 mm/m, 2 m hollow, no loss": {
+   "radius_mm": 25002.5,
+   "tension_n_per_mm": 2012.93,
+   "radial_pull_mpa": 0.0805093,
+   "by_toughness": {
+    "0.06": 386.091,
+    "0.10": 498.441,
+    "0.15": 610.463,
+    "0.60": 1220.93
+   }
+  },
+  "Al-Ghrery plate 10 mm/m, 2 m hollow, small loss": {
+   "radius_mm": 12505.0,
+   "tension_n_per_mm": 1812.89,
+   "radial_pull_mpa": 0.144973,
+   "by_toughness": {
+    "0.06": 203.479,
+    "0.10": 262.69,
+    "0.15": 321.728,
+    "0.60": 643.456
+   }
+  },
+  "Al-Ghrery plate 20 mm/m, 2 m hollow, clear loss": {
+   "radius_mm": 6260.0,
+   "tension_n_per_mm": 1362.32,
+   "radial_pull_mpa": 0.217623,
+   "by_toughness": {
+    "0.06": 117.505,
+    "0.10": 151.698,
+    "0.15": 185.791,
+    "0.60": 371.582
+   }
+  },
+  "Al-Ghrery sheet 5 mm/m, 2 m hollow, no loss": {
+   "radius_mm": 25002.5,
+   "tension_n_per_mm": 703.648,
+   "radial_pull_mpa": 0.0281431,
+   "by_toughness": {
+    "0.06": 653.02,
+    "0.10": 843.045,
+    "0.15": 1032.52,
+    "0.60": 2065.03
+   }
+  },
+  "Al-Ghrery sheet 20 mm/m, 2 m hollow": {
+   "radius_mm": 6260.0,
+   "tension_n_per_mm": 542.09,
+   "radial_pull_mpa": 0.0865958,
+   "by_toughness": {
+    "0.06": 186.277,
+    "0.10": 240.483,
+    "0.15": 294.53,
+    "0.60": 589.06
+   }
+  },
+  "Saud and Habra 1-ply sheet 50 mm/m at rated rupture strain": {
+   "radius_mm": 2525.0,
+   "tension_n_per_mm": 652.97,
+   "radial_pull_mpa": 0.258602,
+   "by_toughness": {
+    "0.06": 68.4598,
+    "0.10": 88.3812,
+    "0.15": 108.244,
+    "0.60": 216.489
+   }
+  }
+ },
+ "sag_ratio": {
+  "code_limits": {
+   "ACI 440.2R-17 10.2.4, 5 mm in 1.0 m": 0.005,
+   "CD 371 before, 5 mm in 1 m": 0.005,
+   "CD 371 after, 3 mm in 1 m": 0.003,
+   "fib 14 thick prefab, 10 mm in 2 m": 0.005,
+   "fib 14 thick prefab, 4 mm in 0.3 m": 0.0133333
+  },
+  "critical_at_N_500_G_0.10": 0.005,
+  "critical_at_N_1000_G_0.10": 0.00353553,
+  "critical_at_N_2000_G_0.10": 0.0025,
+  "critical_at_N_1000_G_0.60": 0.00866025
+ },
+ "curvature_loss_fit": {
+  "none": {
+   "concrete_factor_plate": 1.0,
+   "concrete_factor_sheet": 1.0,
+   "start_pocket_mm": 98.3673,
+   "rms_ue": 552.493,
+   "start_pocket_mm_flat_also_fitted": 103.294,
+   "start_pocket_95pct_range_mm": [
+    78.0,
+    124.0
+   ],
+   "f_ratio_against_no_curvature": 26.7671,
+   "plate_20_fitted": 0.744745,
+   "plate_20_no_curvature": 1.0,
+   "plate_20_measured": 0.703144,
+   "sheet_predicted": {
+    "5": 0.993811,
+    "10": 0.975488,
+    "15": 0.945767,
+    "20": 0.905852
+   },
+   "sheet_measured": {
+    "5": 1.09642,
+    "10": 1.08704,
+    "15": 0.925815,
+    "20": 0.844679
+   },
+   "sheet_20_no_curvature": 1.0,
+   "sheet_rms_model": 0.0823282,
+   "sheet_rms_no_curvature": 0.107819
+  },
+  "square root of strength": {
+   "concrete_factor_plate": 0.917663,
+   "concrete_factor_sheet": 0.917663,
+   "start_pocket_mm": 87.9524,
+   "rms_ue": 499.35,
+   "start_pocket_mm_flat_also_fitted": 92.4907,
+   "start_pocket_95pct_range_mm": [
+    64.0,
+    114.0
+   ],
+   "f_ratio_against_no_curvature": 19.1769,
+   "plate_20_fitted": 0.724161,
+   "plate_20_no_curvature": 0.917663,
+   "plate_20_measured": 0.703144,
+   "sheet_predicted": {
+    "5": 0.995049,
+    "10": 0.980355,
+    "15": 0.956394,
+    "20": 0.847876
+   },
+   "sheet_measured": {
+    "5": 1.09642,
+    "10": 1.08704,
+    "15": 0.925815,
+    "20": 0.844679
+   },
+   "sheet_20_no_curvature": 0.917663,
+   "sheet_rms_model": 0.0751703,
+   "sheet_rms_no_curvature": 0.0832196
+  },
+  "ratio of the paper's own flat FE beams": {
+   "concrete_factor_plate": 0.87439,
+   "concrete_factor_sheet": 0.825412,
+   "start_pocket_mm": 81.8371,
+   "rms_ue": 484.494,
+   "start_pocket_mm_flat_also_fitted": 86.017,
+   "start_pocket_95pct_range_mm": [
+    55.0,
+    109.0
+   ],
+   "f_ratio_against_no_curvature": 14.3648,
+   "plate_20_fitted": 0.711962,
+   "plate_20_no_curvature": 0.87439,
+   "plate_20_measured": 0.703144,
+   "sheet_predicted": {
+    "5": 0.995712,
+    "10": 0.982969,
+    "15": 0.962132,
+    "20": 0.770767
+   },
+   "sheet_measured": {
+    "5": 1.09642,
+    "10": 1.08704,
+    "15": 0.925815,
+    "20": 0.844679
+   },
+   "sheet_20_no_curvature": 0.825412,
+   "sheet_rms_model": 0.0832977,
+   "sheet_rms_no_curvature": 0.0754099
+  }
+ },
+ "plates_without_the_48_mpa_beams": {
+  "tests": 8,
+  "start_pocket_mm": 83.9708,
+  "f_ratio_against_no_curvature": 3.63553,
+  "f_ratio_needed_for_95pct": 5.987
+ },
+ "curvature_loss_fit_with_sagging": {
+  "concrete_correction": "square root of strength",
+  "start_pocket_mm": 115.479,
+  "rms_ue": 474.747,
+  "sheet_20_predicted": 0.845455
+ },
+ "hollow_left_at_failure": {
+  "Al-Ghrery plate 5 mm/m": {
+   "hollow_depth_mm": 20.006,
+   "midspan_sag_mm": [
+    22.3,
+    23.6
+   ],
+   "fraction_left": [
+    0.102185,
+    0.0498455
+   ],
+   "beam_curvature_over_hollow_curvature_midspan": 1.04746
+  },
+  "Al-Ghrery plate 10 mm/m": {
+   "hollow_depth_mm": 40.0481,
+   "midspan_sag_mm": [
+    22.2,
+    19.0
+   ],
+   "fraction_left": [
+    0.553508,
+    0.617868
+   ],
+   "beam_curvature_over_hollow_curvature_midspan": 0.471823
+  },
+  "Al-Ghrery plate 15 mm/m": {
+   "hollow_depth_mm": 60.163,
+   "midspan_sag_mm": [
+    16.8
+   ],
+   "fraction_left": [
+    0.775083
+   ],
+   "beam_curvature_over_hollow_curvature_midspan": 0.302496
+  },
+  "Al-Ghrery plate 20 mm/m": {
+   "hollow_depth_mm": 80.3884,
+   "midspan_sag_mm": [
+    16.2
+   ],
+   "fraction_left": [
+    0.837683
+   ],
+   "beam_curvature_over_hollow_curvature_midspan": 0.177492
+  },
+  "Eshwar beam 4 plate 5 mm/m": {
+   "hollow_depth_mm": 125.301,
+   "midspan_sag_mm": [
+    21
+   ],
+   "fraction_left": [
+    0.855195
+   ],
+   "beam_curvature_over_hollow_curvature_midspan": 0.335971,
+   "critical_pocket_mm_midspan_G_0.10": 1068.57
+  }
+ },
+ "beam_bending_radius_m": {
+  "260 mm deep at 8700 ue": 23.908,
+  "1500 mm deep at 4000 ue": 300.0,
+  "share_of_a_25_m_hollow_1500_deep": 0.0833333
+ },
+ "sliding": {
+  "tension_step_n_per_mm_plate_1.4_G_0.10": 214.942,
+  "pocket_end_angle_deg_N_1000_G_0.10": 0.810285
+ },
+ "against_their_finite_elements": {
+  "by_rise": {
+   "5": {
+    "plate_model": 0.985457,
+    "plate_finite_element": 0.926829
+   },
+   "10": {
+    "plate_model": 0.943149,
+    "plate_finite_element": 0.918293
+   },
+   "20": {
+    "plate_model": 0.793248,
+    "plate_finite_element": 0.896341
+   },
+   "30": {
+    "plate_model": 0.605119,
+    "plate_finite_element": 0.860976
+   },
+   "40": {
+    "plate_model": 0.436928,
+    "plate_finite_element": 0.845732
+   },
+   "50": {
+    "plate_model": 0.313811,
+    "plate_finite_element": 0.790244
+   }
+  },
+  "start_pocket_that_fits_them_best_mm": 41
+ },
+ "against_curved_masonry": {
+  "assumed_flat_tension_n_per_mm": 191.915,
+  "model_ratio_R1500_to_R3000": 0.74186,
+  "measured_ratio_R1500_to_R3000": 0.956867,
+  "mortar_mesh_measured_ratio_R1500_to_R3000": 0.706027
+ },
+ "against_convex_tests": {
+  "1 ply": {
+   "model_sign_flipped": 2.65503,
+   "measured": 1.06631
+  },
+  "2 ply": {
+   "model_sign_flipped": 2.99593,
+   "measured": 1.62656
+  }
+ },
+ "eshwar_needs": {
+  "loss_the_fitted_pocket_gives_at_R_25m": 0.00800725,
+  "plate_load_ratio": 0.70516,
+  "plate_load_loss": 0.29484,
+  "sheet_load_ratio": 0.829096,
+  "start_pocket_needed_for_plate_mm": 585.664
+ },
+ "prior_art_check": {
+  "eq5_flat_load_n_per_mm": 181.659,
+  "their_table_1_flat_n_per_mm": 181.7
+ },
+ "anchors_eshwar_beam_6": {
+  "strain route": {
+   "strip_force_kn": 220.055,
+   "critical_pocket_mm_G_0.10": 476.72,
+   "critical_pocket_mm_model_code": 562.049,
+   "pull_per_spike_kn": 4.40066
+  },
+  "statics route": {
+   "strip_force_kn": 124.122,
+   "critical_pocket_mm_G_0.10": 634.753,
+   "critical_pocket_mm_model_code": 748.369,
+   "pull_per_spike_kn": 2.48218
+  },
+  "pull_out_test_kn": 36,
+  "spacing_mm": 500,
+  "spacing_over_critical_pocket_min_max": [
+   0.66812,
+   1.04883
+  ]
+ },
+ "table_factor_if_G_is_0.06": 0.774597,
+ "spacing_table_mm": {
+  "R_3_m": {
+   "N_500": 120.0,
+   "N_1000": 84.8528,
+   "N_2000": 60.0
+  },
+  "R_6.25_m": {
+   "N_500": 250.0,
+   "N_1000": 176.777,
+   "N_2000": 125.0
+  },
+  "R_12.5_m": {
+   "N_500": 500.0,
+   "N_1000": 353.553,
+   "N_2000": 250.0
+  },
+  "R_25_m": {
+   "N_500": 1000.0,
+   "N_1000": 707.107,
+   "N_2000": 500.0
+  },
+  "R_50_m": {
+   "N_500": 2000.0,
+   "N_1000": 1414.21,
+   "N_2000": 1000.0
+  }
+ },
+ "numerical_table_row_R_3_m_mm": {
+  "N_500": 121.237,
+  "N_1000": 78.6272,
+  "N_2000": 47.8138
+ },
+ "numerical_sweep": {
+  "cases": 32,
+  "rows": [
+   {
+    "radius_mm": 2500.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 65.4654,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 1054.4,
+    "numerical_n_per_mm": 691.712,
+    "numerical_over_closed_form": 0.98816,
+    "numerical_over_with_bending": 0.656025
+   },
+   {
+    "radius_mm": 2500.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 44.7214,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 2250.62,
+    "numerical_n_per_mm": 1211.88,
+    "numerical_over_closed_form": 0.807919,
+    "numerical_over_with_bending": 0.538464
+   },
+   {
+    "radius_mm": 2500.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 103.51,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 926.041,
+    "numerical_n_per_mm": 649.288,
+    "numerical_over_closed_form": 0.927554,
+    "numerical_over_with_bending": 0.701143
+   },
+   {
+    "radius_mm": 2500.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 70.7107,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1961.98,
+    "numerical_n_per_mm": 1149.78,
+    "numerical_over_closed_form": 0.766523,
+    "numerical_over_with_bending": 0.586032
+   },
+   {
+    "radius_mm": 2500.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 65.4654,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 746.831,
+    "numerical_n_per_mm": 596.416,
+    "numerical_over_closed_form": 0.852023,
+    "numerical_over_with_bending": 0.798596
+   },
+   {
+    "radius_mm": 2500.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 44.7214,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1597.21,
+    "numerical_n_per_mm": 1096.2,
+    "numerical_over_closed_form": 0.730799,
+    "numerical_over_with_bending": 0.686321
+   },
+   {
+    "radius_mm": 2500.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 103.51,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 732.966,
+    "numerical_n_per_mm": 598.385,
+    "numerical_over_closed_form": 0.854836,
+    "numerical_over_with_bending": 0.816389
+   },
+   {
+    "radius_mm": 2500.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 70.7107,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1562.77,
+    "numerical_n_per_mm": 1095.94,
+    "numerical_over_closed_form": 0.730624,
+    "numerical_over_with_bending": 0.701278
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 163.663,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 836.639,
+    "numerical_n_per_mm": 697.181,
+    "numerical_over_closed_form": 0.995973,
+    "numerical_over_with_bending": 0.833312
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 111.803,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1783.74,
+    "numerical_n_per_mm": 1352.33,
+    "numerical_over_closed_form": 0.901551,
+    "numerical_over_with_bending": 0.758139
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 258.775,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 795.286,
+    "numerical_n_per_mm": 683.827,
+    "numerical_over_closed_form": 0.976896,
+    "numerical_over_with_bending": 0.85985
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 176.777,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1681.4,
+    "numerical_n_per_mm": 1326.09,
+    "numerical_over_closed_form": 0.884062,
+    "numerical_over_with_bending": 0.788684
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 163.663,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 719.696,
+    "numerical_n_per_mm": 654.317,
+    "numerical_over_closed_form": 0.934739,
+    "numerical_over_with_bending": 0.909158
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 111.803,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1539.05,
+    "numerical_n_per_mm": 1299.86,
+    "numerical_over_closed_form": 0.866576,
+    "numerical_over_with_bending": 0.844587
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 258.775,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 715.948,
+    "numerical_n_per_mm": 657.536,
+    "numerical_over_closed_form": 0.939337,
+    "numerical_over_with_bending": 0.918414
+   },
+   {
+    "radius_mm": 6250.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 176.777,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1526.28,
+    "numerical_n_per_mm": 1301.07,
+    "numerical_over_closed_form": 0.867381,
+    "numerical_over_with_bending": 0.852444
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 654.654,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 737.228,
+    "numerical_n_per_mm": 704.642,
+    "numerical_over_closed_form": 1.00663,
+    "numerical_over_with_bending": 0.955799
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 447.214,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1570.6,
+    "numerical_n_per_mm": 1461.55,
+    "numerical_over_closed_form": 0.97437,
+    "numerical_over_with_bending": 0.930573
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 1035.1,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 733.711,
+    "numerical_n_per_mm": 707.901,
+    "numerical_over_closed_form": 1.01129,
+    "numerical_over_with_bending": 0.964822
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 707.107,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1549.26,
+    "numerical_n_per_mm": 1455.86,
+    "numerical_over_closed_form": 0.970571,
+    "numerical_over_with_bending": 0.939713
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 654.654,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 706.317,
+    "numerical_n_per_mm": 690.162,
+    "numerical_over_closed_form": 0.985946,
+    "numerical_over_with_bending": 0.977128
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 447.214,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1510.38,
+    "numerical_n_per_mm": 1443.07,
+    "numerical_over_closed_form": 0.962049,
+    "numerical_over_with_bending": 0.955438
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 1035.1,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 707.514,
+    "numerical_n_per_mm": 693.272,
+    "numerical_over_closed_form": 0.990388,
+    "numerical_over_with_bending": 0.97987
+   },
+   {
+    "radius_mm": 25000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 707.107,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1508.2,
+    "numerical_n_per_mm": 1445.34,
+    "numerical_over_closed_form": 0.963561,
+    "numerical_over_with_bending": 0.95832
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 1309.31,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 721.276,
+    "numerical_n_per_mm": 706.766,
+    "numerical_over_closed_form": 1.00967,
+    "numerical_over_with_bending": 0.979883
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 894.427,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1536.39,
+    "numerical_n_per_mm": 1481.86,
+    "numerical_over_closed_form": 0.987904,
+    "numerical_over_with_bending": 0.964503
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 2070.2,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 723.695,
+    "numerical_n_per_mm": 712.505,
+    "numerical_over_closed_form": 1.01786,
+    "numerical_over_with_bending": 0.984537
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "plate 1.4 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 1414.21,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1527.76,
+    "numerical_n_per_mm": 1482.65,
+    "numerical_over_closed_form": 0.988436,
+    "numerical_over_with_bending": 0.970475
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 1309.31,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 704.1,
+    "numerical_n_per_mm": 696.581,
+    "numerical_over_closed_form": 0.995116,
+    "numerical_over_with_bending": 0.989322
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.06,
+    "pocket_mm": 894.427,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1505.63,
+    "numerical_n_per_mm": 1471.56,
+    "numerical_over_closed_form": 0.981043,
+    "numerical_over_with_bending": 0.977378
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 2070.2,
+    "closed_form_n_per_mm": 700.0,
+    "with_bending_and_slack_n_per_mm": 706.113,
+    "numerical_n_per_mm": 699.812,
+    "numerical_over_closed_form": 0.999731,
+    "numerical_over_with_bending": 0.991076
+   },
+   {
+    "radius_mm": 50000.0,
+    "strip": "sheet 0.337 mm",
+    "toughness_n_per_mm": 0.15,
+    "pocket_mm": 1414.21,
+    "closed_form_n_per_mm": 1500.0,
+    "with_bending_and_slack_n_per_mm": 1505.2,
+    "numerical_n_per_mm": 1473.94,
+    "numerical_over_closed_form": 0.982626,
+    "numerical_over_with_bending": 0.979231
+   }
+  ],
+  "ratio_min": 0.730624,
+  "ratio_max": 1.01786,
+  "ratio_min_R_25m_up": 0.962049,
+  "ratio_max_R_25m_up": 1.01786
+ },
+ "numerical_limits": {
+  "stiff_strong_bond_over_with_bending": {
+   "3 MPa": 0.948699,
+   "10 MPa": 0.979061,
+   "30 MPa": 0.98595,
+   "100 MPa": 0.998525
+  },
+  "mesh_halved_change": 0.000409081,
+  "pre_curved_strip_change": 1.59872e-14
+ },
+ "short_pockets_R_25m_plate": {
+  "400": {
+   "numerical_n_per_mm": 2896.2,
+   "pocket_formula_n_per_mm": 3125.0,
+   "stress_check_n_per_mm": 75000.0
+  },
+  "200": {
+   "numerical_n_per_mm": 9527.6,
+   "pocket_formula_n_per_mm": 12500.0,
+   "stress_check_n_per_mm": 75000.0
+  },
+  "100": {
+   "numerical_n_per_mm": 23542.1,
+   "pocket_formula_n_per_mm": 50000.0,
+   "stress_check_n_per_mm": 75000.0
+  },
+  "60": {
+   "numerical_n_per_mm": 36529.7,
+   "pocket_formula_n_per_mm": 138889.0,
+   "stress_check_n_per_mm": 75000.0
+  },
+  "40": {
+   "numerical_n_per_mm": 46176.4,
+   "pocket_formula_n_per_mm": 312500.0,
+   "stress_check_n_per_mm": 75000.0
+  },
+  "20": {
+   "numerical_n_per_mm": 58671.6,
+   "pocket_formula_n_per_mm": 1250000.0,
+   "stress_check_n_per_mm": 75000.0
+  },
+  "10": {
+   "numerical_n_per_mm": 66354.1,
+   "pocket_formula_n_per_mm": 5000000.0,
+   "stress_check_n_per_mm": 75000.0
+  }
+ },
+ "slack_check_R_2.5m_sheet": {
+  "pocket_mm": 300.0,
+  "numerical_n_per_mm": 95.0399,
+  "simple_n_per_mm": 55.5556,
+  "with_bending_and_slack_n_per_mm": 97.7058
+ },
+ "no_run_strain_ue": {
+  "plate 1.4 mm": 693.542,
+  "sheet 0.337 mm": 1184.49
+ },
+ "installation_100x1.2_strip": {
+  "bend_strain_percent": {
+   "R_1_m": 0.06,
+   "R_3_m": 0.02
+  },
+  "springback_min_radius_mm_G_0.10": {
+   "1.2 mm": 344.674,
+   "1.4 mm": 434.339
+  },
+  "hanging_weight_pa": 48.2652,
+  "thrust_to_carry_weight_R_3m_n": 14.4796,
+  "end_moment_to_hold_R_3m_nm": 0.792,
+  "thrust_R_3m": {
+   "30 N": {
+    "net_pressure_kpa": 0.0517348,
+    "bump_length_mm": 2529.12,
+    "bump_height_mm": 214.413,
+    "end_gap_mm": 585.807
+   },
+   "100 N": {
+    "net_pressure_kpa": 0.285068,
+    "bump_length_mm": 1385.25,
+    "bump_height_mm": 106.331,
+    "end_gap_mm": 320.86
+   },
+   "300 N": {
+    "net_pressure_kpa": 0.951735,
+    "bump_length_mm": 799.776,
+    "bump_height_mm": 39.4442,
+    "end_gap_mm": 185.249
+   },
+   "950 N": {
+    "net_pressure_kpa": 3.1184,
+    "bump_length_mm": 449.436,
+    "bump_height_mm": 12.8883,
+    "end_gap_mm": 104.101
+   }
+  }
+ },
+ "options_50kN_R_10m": {
+  "plate 50 x 1.4 mm": 282.843,
+  "strip 100 x 0.7 mm": 400.0,
+  "strip 200 x 0.35 mm": 565.685,
+  "bond that absorbs 4 times the energy": 565.685,
+  "stitches at half the critical pocket": {
+   "spacing_mm": 141.421,
+   "pull_if_bay_lets_go_kn": 0.707107
+  },
+  "flat fill in 500 mm facets": {
+   "fill_depth_mm": 3.12549,
+   "pull_at_each_corner_kn": 2.5
+  }
+ },
+ "saddle_R5m_R5m": {
+  "straight_line_angle_deg": 45.0,
+  "twist_edge_strain_100mm_ue": 50.0,
+  "steering_radius_for_1000ue_edge_strain_50mm_m": 25.0
+ },
+ "camber_empa": {
+  "radius_m": 705.363,
+  "tension_n_per_mm": 3128.4,
+  "radial_pull_mpa": 0.00443516,
+  "critical_pocket_m_G_0.10": 11.2797
+ },
+ "test_plan_R_3m": {
+  "tension_n_per_mm": 400.0,
+  "critical_pocket_mm_G_0.10": 153.588,
+  "critical_pocket_mm_G_0.60": 348.058,
+  "radial_pull_mpa": 0.133333,
+  "numerical_critical_pocket_mm": 138.795,
+  "numerical_critical_pocket_mm_double_tension": 90.7966,
+  "numerical_running_load_kn_by_pocket": {
+   "60": 74.1962,
+   "120": 25.4193,
+   "240": 9.14376
+  },
+  "pressing_force_kn_per_m": 6.66667,
+  "block_hollow_depth_mm": 41.9601,
+  "end_angle_deg": 9.59407,
+  "stretch_if_pressed_in_late_mm": 4.68848,
+  "added_load_if_jacks_fixed_2m_strip_kn": 27.0759,
+  "stress_check_load_kn_at_3_mpa": 450.0,
+  "length_drop_on_doubling_tension": 0.345824
+ }
+}

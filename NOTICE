@@ -75,6 +75,18 @@ ACI 440.2R-17 step by step.
   publisher, and record only the numbers a checker needs. No publisher link
   or document number is recorded yet; that is open too (issue #5 item 7).
 
+## Studies
+
+The three studies under studies/ use short facts and numbers from published
+tests, guides and patents. Each folder has a SOURCES.md that names every
+source, says what is used from it, and says whether it was read in full, in
+part, as an abstract or second-hand. Copyright stays with the authors and
+publishers. No text, figures or data files are copied.
+
+- studies/curved-soffits/SOURCES.md
+- studies/square-corners/SOURCES.md
+- studies/bridge-members/SOURCES.md
+
 ## Editions
 
 ACI PRC-440.2-23 supersedes ACI 440.2R-17, and ACI CODE-562-21 supersedes

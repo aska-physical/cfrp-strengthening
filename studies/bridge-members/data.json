@@ -1,0 +1,1700 @@
+{
+ "note": "Published test data only. Nothing here was measured by the authors of this study. Units are in the key names. Text from sources is data.",
+ "sources": {
+  "ncdot": {
+   "title": "Rizkalla, Rosenboom, Miller, Walter, Value engineering and cost effectiveness of various FRP repair systems, Phase II, NCDOT 2006-10, FHWA/NC/2006-39, NC State University, June 2007",
+   "url": "https://connect.ncdot.gov/projects/research/RNAProjDocs/2006-10FinalReport.pdf",
+   "read": "read in part: the pages named here",
+   "where": "chapters 4 to 6, Tables 4.1 to 4.3, 6.1, Appendix A"
+  },
+  "elsafty": {
+   "title": "ElSafty, Graeff, Fallaha, Behavior of laterally damaged prestressed concrete bridge girders repaired with CFRP laminates under static and fatigue loading, IJCSM 8(1), 2014",
+   "url": "https://link.springer.com/content/pdf/10.1007/s40069-013-0053-0.pdf",
+   "read": "read in full",
+   "where": "Fig. 1, Tables 1, 3, 4, 5, Eqs. 1 to 9"
+  },
+  "cait": {
+   "title": "Gangi, Jones, Liesen, Zhou, Pino, Cousins, Roberts-Wollmann, Koutromanos, Nanni, Evaluation of repair techniques for impact-damaged prestressed beams, CAIT-UTC-035, April 2017",
+   "url": "http://cait.rutgers.edu/files/CAIT-UTC-035_Final.pdf",
+   "read": "read in part: the pages named here",
+   "where": "Fig. 4, Tables 1, 16, 19; the https address gave a robot check, the http address served the file"
+  },
+  "liesen": {
+   "title": "Liesen, Repair of impact-damaged prestressed bridge girders using strand splices and fiber-reinforced polymer, MS thesis, Virginia Tech, May 2015",
+   "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/1237ef04-a343-473b-80c0-fc454bbac348/content",
+   "read": "read in part: the pages named here",
+   "where": "Tables 4, 28, 32 to 39"
+  },
+  "modot": {
+   "title": "AbdelMalek, Ashun, Elshazli, Abdulazeez, Gheni, Ibrahim, ElGawady, Assessment and repair of prestressed bridge girders subjected to over-height truck impacts, MoDOT cmr 25-013 (TR202011, TPF-5(462)), full final report, September 2025",
+   "url": "https://mospace.umsystem.edu/items/5ff17d84-ad55-4102-9adb-793f9f891c47",
+   "read": "read in part: the pages named here",
+   "where": "chapters 5 to 7, Appendices E and F"
+  },
+  "nchrp307": {
+   "title": "Harries, Kasan, Miller, Brinkman, Updated research for collision damage and repair of prestressed concrete beams, NCHRP 20-07 Task 307, 2012",
+   "url": "https://onlinepubs.trb.org/onlinepubs/nchrp/docs/NCHRP20-07(307)_FR.pdf",
+   "read": "second-hand: the original did not open; the table is copied in the Liesen thesis, Table 4",
+   "where": "largest strand loss each method can restore"
+  },
+  "fdot": {
+   "title": "FDOT Structures Manual, Volume 4, FRP guidelines, January 2016 and January 2018",
+   "url": "https://www.fdot.gov/docs/default-source/structures/structuresmanual/currentrelease/vol4frpg.pdf",
+   "read": "read in part: section 4.2, both editions; the later edition is the one at this address when opened",
+   "where": "4.2 A (three layers), 4.2 C (two bare-girder checks), 4.2 D (0.85), 4.2 J (wraps)"
+  },
+  "empa": {
+   "title": "Hosseini, Ghafoori, Motavalli, Nussbaumer, Zhao, Koller, Fatigue strengthening of cracked steel plates using prestressed unbonded CFRP reinforcements, SMAR 2017",
+   "url": "https://plus.empa.ch/smar-conferences-data/SMAR_2017_Proceedings/papers/66.pdf",
+   "read": "read in full",
+   "where": "sections 2 to 4"
+  },
+  "empa_clamp": {
+   "title": "Hosseini and others, A novel mechanical clamp for strengthening of steel members using prestressed CFRP plates, SMAR 2017",
+   "url": "https://plus.empa.ch/smar-conferences-data/SMAR_2017_Proceedings/papers/67.pdf",
+   "read": "abstract",
+   "where": "abstract only"
+  },
+  "wang": {
+   "title": "Wang, Su, Jiang, Li, Motavalli, Ghafoori, Self-prestressing bonded patches using Fe-SMA and CFRP for lifetime extension of fatigue-cracked steel details, Construction and Building Materials 443, 137690, 2024",
+   "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/111775/1/1-s2.0-S0950061824028320-main.pdf",
+   "read": "read in part: test and stress intensity sections",
+   "where": "Tables 2, 4, 5, Eqs. 3 to 5"
+  },
+  "cnr": {
+   "title": "CNR-DT 202/2005, Guidelines for strengthening metallic structures with FRP",
+   "url": "https://www.cnr.it/en/node/2638",
+   "read": "read in part: sections 6 and 7",
+   "where": "Eqs. 4.1 to 4.22, 5.2 to 5.10"
+  },
+  "guo": {
+   "title": "Guo, Gao, Liu, Dai, Intermediate crack-induced debonding in CFRP-retrofitted notched steel beams at different service temperatures, Composite Structures, 2022, doi 10.1016/j.compstruct.2022.116388 (accepted version)",
+   "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/96300/1/Guo_Intermediate_Crack-induced_Debonding.pdf",
+   "read": "read in part: materials, results, bond law",
+   "where": "section 2.2, Tables 2, 3, 6"
+  },
+  "tavak": {
+   "title": "Tavakkolizadeh and Saadatmanesh, Galvanic corrosion of carbon and steel in aggressive environments, J. Composites for Construction, 2001",
+   "url": "https://typeset.io/pdf/galvanic-corrosion-of-carbon-and-steel-in-aggressive-3xqolsvqe5.pdf",
+   "read": "read in part: results and conclusions",
+   "where": "Table 3 and text pp. 207 to 208"
+  },
+  "ghafoori2016": {
+   "title": "Ghafoori and Motavalli, A strengthening theory to prevent fatigue crack initiation in old metallic bridges, IABMAS 2016",
+   "url": "https://infoscience.epfl.ch/record/225388/files/IABMAS2016_Brazil.pdf",
+   "read": "did not open for this study: numbers are second-hand from earlier research notes",
+   "where": "beam fatigue lives with 159, 220 and 440 GPa plates"
+  },
+  "ucd": {
+   "title": "Grayson-Wallace, Aljasar, Vasquez, Kunnath, Cheng, Bolander, Assessment and shear strengthening of existing cast-in-place and precast concrete bridge girders, CA 25-3303, UC Davis for Caltrans, January 2025",
+   "url": "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/final-reports/65a0732-final-report-ucd-shear-strengthening-1-a11y.pdf",
+   "read": "read in part: abstract and sections 5.2 and 6",
+   "where": "peak shears"
+  },
+  "foulk": {
+   "title": "Baniya, Milev, Henry, Tatar, Durability assessment of externally bonded FRP composite repairs in bridges, University of Delaware for the Region 3 University Transportation Center, November 30, 2022",
+   "url": "https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/c/89826/files/2023/02/Durability-Assessment-of-Externally-Bonded-Fiber-Reinforced-Polymer-FRP-Composite-Rep-irs-in-Bridges.pdf",
+   "read": "read in part: abstract, literature review p. 9, chapter 4, conclusions",
+   "where": "Foulk Road Table 12; Castlewood Canyon summary p. 9"
+  },
+  "castlewood": {
+   "title": "Atadero, Allen, Mata, FRP on the Castlewood Canyon Bridge, Colorado State University for CDOT, 2013",
+   "url": "https://rosap.ntl.bts.gov/view/dot/26179/dot_26179_DS1.pdf",
+   "read": "second-hand: did not open; numbers are as summarized in the 2022 University of Delaware report, which cites Allen et al. 2011",
+   "where": "voids and pull-off tests"
+  },
+  "dapped": {
+   "title": "Huang and Nanni, Dapped-end strengthening of precast prestressed concrete double tee beams with FRP composites, CIES 99-15",
+   "url": "https://www.quakewrap.com/frp%20papers/DappedEndStrengtheningofPrecastPrestressedConcreteDoubleTeeBeamswithFRPComposites.pdf",
+   "read": "read in part: abstract and results tables",
+   "where": "failure loads per stem"
+  },
+  "utah": {
+   "title": "Pantelides and others, In-situ tests of three bents at South Temple Bridge on Interstate 15, UT-03.32, 2003",
+   "url": "https://engineering.purdue.edu/~frosch/ftp/Talbott/11%20-%20References/files/UT-03%5B2%5D%5B1%5D.32.pdf",
+   "read": "read in part: abstract and summary",
+   "where": "ductility goal"
+  },
+  "bdm169": {
+   "title": "Caltrans Bridge Design Memo 16.9, Near surface mounted CFRP bridge deck overhang strengthening, June 2026",
+   "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/bridgedesignmemos/16-17/202611bdm_1609-a11y.pdf",
+   "read": "read in part: scope, service limits, detailing",
+   "where": "sections 16.9.1 and 16.9.3"
+  },
+  "pitt": {
+   "title": "Harries, Mash, Rogers, Corrosion repair strategies for steel girder ends, FHWA-PA-2022-006-PITT WO 002, 2022",
+   "url": "https://www.engineering.pitt.edu/contentassets/7a63b7df69024d609b293c52095902e0/final-report-fhwa-pa-2022-006-pitt-wo-002.pdf",
+   "read": "read in part: abstract and executive summary",
+   "where": "repair comparison"
+  },
+  "ynu": {
+   "title": "Noor, Tamura, Katsuchi, Wang, Study on the assessment of fatigue durability of corroded steel girder ends repaired with CFRP",
+   "url": "https://ynu.repo.nii.ac.jp/record/2000182/files/Manuscript_Submitted-Final.pdf",
+   "read": "abstract",
+   "where": "abstract only"
+  },
+  "izadi": {
+   "title": "Izadi, Motavalli, Ghafoori, Smart SMA-based system for fatigue strengthening of cracked metallic bridge connections, SMAR 2019",
+   "url": "https://plus.empa.ch/smar-conferences-data/SMAR_2019_Proceedings/Inhalt/th.3.b.2.pdf",
+   "read": "abstract",
+   "where": "abstract only"
+  },
+  "ku": {
+   "title": "Bun, Bonet, Matamoros, Bennett, Li, Rolfe, Improving infrastructure sustainability II: repairing existing fatigue cracks in steel bridges using CFRP materials, KU-11-5, SM Report 110, September 2015",
+   "url": "https://kuscholarworks.ku.edu/entities/publication/ec5a048a-2afd-495f-83b5-80a42e2f4f86",
+   "read": "read in part: summary and trial results",
+   "where": "composite blocks at web gaps"
+  },
+  "hong": {
+   "title": "Hong and Harichandran, Sensors to monitor CFRP/concrete bond in beams using electrochemical impedance spectroscopy, J. Composites for Construction 9(6), 2005",
+   "url": "https://digitalcommons.newhaven.edu/civilengineering-facpubs/18",
+   "read": "abstract",
+   "where": "abstract only"
+  },
+  "ep299": {
+   "title": "EP 2997197, Motavalli and Ghafoori, S&P Clever Reinforcement, Method for pre-stressing a steel structure, priority May 14, 2013",
+   "url": "https://patents.google.com/patent/EP2997197A1/en",
+   "read": "read in part: machine-translated claims 1 to 4",
+   "where": "claim 1: anchored ends, then a lifting element pushes the band away from the steel"
+  },
+  "fdot_bc354": {
+   "title": "Green, Boyd, CFRP repair of impact-damaged bridge girders, Volume I, FDOT BC354-55, summary of final report, January 2005",
+   "url": "https://www.fdot.gov/docs/default-source/content-docs/structures/structuresresearchcenter/final-reports/BC354_55_sum1.pdf",
+   "read": "read in full: the two-page summary; the full report did not open",
+   "where": "Findings and conclusions"
+  },
+  "empa_journal": {
+   "title": "Hosseini, Ghafoori, Motavalli, Nussbaumer, Zhao, Koller, Prestressed unbonded reinforcement system with multiple CFRP plates for fatigue strengthening of steel members, Polymers 10, 264, 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415018/",
+   "read": "read in part: through a page reader",
+   "where": "same plate test as the conference paper: threshold of 100 used to choose the prestress; 75 and 91 MPa stopped, 105 MPa grew"
+  },
+  "empa_mode1": {
+   "title": "Hosseini, Ghafoori, Motavalli, Nussbaumer, Zhao, Mode I fatigue crack arrest in tensile steel members using prestressed CFRP plates, Composite Structures 178, 119 to 134, 2017",
+   "url": "https://infoscience.epfl.ch/record/230174",
+   "read": "abstract",
+   "where": "abstract only: gives a model for the prestress needed to stop a crack"
+  },
+  "al_cfrp_eis": {
+   "title": "Change in electrochemical impedance spectrum of Al/CFRP adhesive lap joint by high temperature, high humidity-cold cycle test, Materials Transactions 63(8), 2022",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/63/8/63_MT-C2022002/_html/-char/ja",
+   "read": "abstract",
+   "where": "impedance and dielectric loss of an aluminum to carbon joint changed after a corrosion test"
+  },
+  "pzt_steel": {
+   "title": "Debonding damage detection in CFRP plate-strengthened steel beam using electromechanical impedance technique, Sensors 19(10), 2296, 2019",
+   "url": "https://www.mdpi.com/1424-8220/19/10/2296",
+   "read": "abstract",
+   "where": "piezoelectric patches, not the carbon, are the sensors"
+  }
+ },
+ "girder_series": {
+  "ncdot2": {
+   "source": "ncdot",
+   "parts_in": [
+    [
+     0,
+     6,
+     18,
+     18,
+     "girder"
+    ],
+    [
+     6,
+     12,
+     18,
+     6,
+     "girder"
+    ],
+    [
+     12,
+     27,
+     6,
+     6,
+     "girder"
+    ],
+    [
+     27,
+     30,
+     6,
+     12,
+     "girder"
+    ],
+    [
+     30,
+     36,
+     12,
+     12,
+     "girder"
+    ]
+   ],
+   "deck_in": [
+    16.5,
+    6
+   ],
+   "fc_girder_ksi": 6.8,
+   "fc_deck_ksi": 5.1,
+   "strand_rows_in": [
+    [
+     2,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     33.5,
+     2
+    ]
+   ],
+   "strand_area_in2": 0.108,
+   "strand_law": {
+    "kind": "ramberg_osgood",
+    "E_ksi": 28900,
+    "A": 0.025,
+    "B": 139,
+    "C": 6,
+    "fpu_ksi": 255
+   },
+   "effective_strand_strain": 0.004966,
+   "strand_rupture_strain": 0.0562,
+   "where": "Fig. 4.3 p. 45, Table 4.1 p. 56, Table 4.2 p. 59, Table 4.3 p. 60; effective force 15.5 kip per strand; area 0.108 in2 is the value that reproduces that force from 0.7 x 250 ksi and an 18.2 percent loss",
+   "conflicts": "Span 53.06 ft in the text; the setup drawing reads 53 ft 0 3/4 in, which agrees. Top strand height 33.5 in (Fig. 4.3) or 32.5 in (Fig. 4.15). The listed eccentricity does not match the drawn rows. The printed Ramberg-Osgood constants reach 243 ksi at 5.62 percent strain, below the tested 255 ksi."
+  },
+  "ncdot3": {
+   "source": "ncdot",
+   "parts_in": [
+    [
+     0,
+     6,
+     18,
+     18,
+     "girder"
+    ],
+    [
+     6,
+     12,
+     18,
+     6,
+     "girder"
+    ],
+    [
+     12,
+     27,
+     6,
+     6,
+     "girder"
+    ],
+    [
+     27,
+     30,
+     6,
+     12,
+     "girder"
+    ],
+    [
+     30,
+     36,
+     12,
+     12,
+     "girder"
+    ]
+   ],
+   "deck_in": [
+    13.5,
+    6
+   ],
+   "fc_girder_ksi": 6.6,
+   "fc_deck_ksi": 7.1,
+   "strand_rows_in": [
+    [
+     2,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     34,
+     2
+    ]
+   ],
+   "strand_area_in2": 0.167,
+   "strand_law": {
+    "kind": "ramberg_osgood",
+    "E_ksi": 28500,
+    "A": 0.015,
+    "B": 108,
+    "C": 10,
+    "fpu_ksi": 279
+   },
+   "effective_strand_strain": 0.005778,
+   "strand_rupture_strain": 0.051,
+   "where": "Fig. 4.7 p. 48, Tables 4.1 to 4.3, Appendix A p. 195; effective force 27.5 kip per strand; area 0.167 in2 from Appendix A",
+   "conflicts": "Strand rows differ between Fig. 4.7 and Fig. 4.15 (top row 34 or 31 in)."
+  },
+  "elsafty": {
+   "source": "elsafty",
+   "parts_in": [
+    [
+     0.0,
+     3.0,
+     9.0,
+     9.0,
+     "girder"
+    ],
+    [
+     3.0,
+     6.0,
+     9.0,
+     3.0,
+     "girder"
+    ],
+    [
+     6.0,
+     13.5,
+     3.0,
+     3.0,
+     "girder"
+    ],
+    [
+     13.5,
+     15.0,
+     3.0,
+     6.0,
+     "girder"
+    ],
+    [
+     15.0,
+     18.0,
+     6.0,
+     6.0,
+     "girder"
+    ]
+   ],
+   "deck_in": [
+    14,
+    4
+   ],
+   "fc_girder_ksi": 10,
+   "fc_deck_ksi": 10,
+   "strand_rows_in": [
+    [
+     2.25,
+     4
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "strand_area_in2": 0.115,
+   "strand_law": {
+    "kind": "pci270"
+   },
+   "effective_strand_strain": 0.006,
+   "strand_rupture_strain": 0.05,
+   "bars_in": [
+    [
+     1.563,
+     0.22,
+     60
+    ],
+    [
+     15.875,
+     0.2,
+     60
+    ],
+    [
+     19.5,
+     0.4,
+     60
+    ]
+   ],
+   "where": "Fig. 1 p. 45, Table 1, Fig. 7, Table 3; strand formula is the paper's Eq. 7 with 28,500 in place of the printed 28,000",
+   "conflicts": "Eq. 7 prints 28,000 ksi for the first branch, which leaves a 4.2 ksi step at a strain of 0.0086; 28,500 closes it and is used here. Losses are not stated: 0.0060 is implied by the strains the paper prints. Deck strength is not stated separately; about 7 ksi is implied by the paper's own neutral axis depths. The strand area conversion 96.9 mm2 in the paper is wrong; 0.115 in2 is 74.2 mm2. Strand rupture strain 0.05 is assumed and never governs. The cut strand is taken as a bottom-row strand."
+  },
+  "cait": {
+   "source": "cait",
+   "parts_in": [
+    [
+     0,
+     7,
+     22,
+     22,
+     "girder"
+    ],
+    [
+     7,
+     14.5,
+     22,
+     7,
+     "girder"
+    ],
+    [
+     14.5,
+     33.5,
+     7,
+     7,
+     "girder"
+    ],
+    [
+     33.5,
+     38,
+     7,
+     16,
+     "girder"
+    ],
+    [
+     38,
+     45,
+     16,
+     16,
+     "girder"
+    ]
+   ],
+   "deck_in": [
+    11,
+    8.75
+   ],
+   "fc_girder_ksi": 6.65,
+   "fc_deck_ksi": 6.02,
+   "strand_rows_in": [
+    [
+     2,
+     10
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     43,
+     2
+    ]
+   ],
+   "strand_area_in2": 0.08,
+   "strand_law": {
+    "kind": "bilinear",
+    "points": [
+     [
+      0.008963,
+      242
+     ],
+     [
+      0.015,
+      246
+     ],
+     [
+      0.06,
+      262
+     ]
+    ]
+   },
+   "effective_strand_strain": 0.004889,
+   "strand_rupture_strain": 0.06,
+   "where": "Fig. 4 p. 8, Tables 16 and 19, thesis Tables 32 to 38",
+   "conflicts": "Deck thickness 8.75 in nominal, drawn as 8.75 to 10 in. The report's strand centroid (7.15 in) is lower than these rows give (7.56 in); the height of the two upper strands is read as 43 in."
+  },
+  "modot": {
+   "source": "modot",
+   "parts_in": [
+    [
+     0,
+     5,
+     17,
+     17,
+     "girder"
+    ],
+    [
+     5,
+     11,
+     17,
+     6,
+     "girder"
+    ],
+    [
+     11,
+     27,
+     6,
+     6,
+     "girder"
+    ],
+    [
+     27,
+     28,
+     6,
+     13,
+     "girder"
+    ],
+    [
+     28,
+     32,
+     13,
+     13,
+     "girder"
+    ]
+   ],
+   "fc_girder_ksi": 10.56,
+   "fc_deck_ksi": 10.56,
+   "strand_rows_in": [
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "strand_area_in2": 0.153,
+   "strand_law": {
+    "kind": "pci270"
+   },
+   "effective_strand_strain": 0.005839,
+   "strand_rupture_strain": 0.05,
+   "bars_in": [
+    [
+     30,
+     0.62,
+     60
+    ]
+   ],
+   "where": "Fig. 1-2 p. 5, Table 5-1, sections 5.2 and 6.3, Appendix F (effective stress 166.4 ksi is the report's design estimate, not a measurement)",
+   "conflicts": "Row heights 2 and 4 in are read from the drawing. Cut rows are read from Figs. 5-5, 5-7, 6-21 and 6-25; the text says three cut strands for G08 where the figure and the 33 percent loss say four. Coupon moduli in Table 4-6 are not usable; the maker's dry fiber values are used. Strands averaged 274.8 ksi in the report's own tests; the nominal 270 ksi curve is used. G02 had minor impact damage before its strength test."
+  }
+ },
+ "girder_tests": [
+  {
+   "id": "AASHTO2",
+   "series": "ncdot2",
+   "span_ft": 53.06,
+   "loading": "midspan",
+   "measure": "load_kip",
+   "measured": 134.1,
+   "cut_rows_in": [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 13890,
+     "t_in": 0.04,
+     "rupture_strain": 0.01
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      16
+     ],
+     [
+      9,
+      2,
+      6
+     ],
+     [
+      15,
+      2,
+      4
+     ],
+     [
+      19.5,
+      2,
+      4
+     ],
+     [
+      24,
+      2,
+      4
+     ]
+    ]
+   },
+   "carbon_soffit_only": {
+    "laminate": {
+     "E_ksi": 13890,
+     "t_in": 0.04,
+     "rupture_strain": 0.01
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      16
+     ]
+    ]
+   },
+   "carbon_as_printed": {
+    "laminate": {
+     "E_ksi": 9730,
+     "t_in": 0.096,
+     "rupture_strain": 0.0108
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      16
+     ],
+     [
+      9,
+      2,
+      6
+     ],
+     [
+      15,
+      2,
+      4
+     ],
+     [
+      19.5,
+      2,
+      4
+     ],
+     [
+      24,
+      2,
+      4
+     ]
+    ]
+   },
+   "failure": "concrete crushing",
+   "group": "repaired"
+  },
+  {
+   "id": "AASHTO3",
+   "series": "ncdot3",
+   "span_ft": 49.0,
+   "loading": "midspan",
+   "measure": "load_kip",
+   "measured": 145.3,
+   "cut_rows_in": [
+    [
+     2,
+     3
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 13890,
+     "t_in": 0.04,
+     "rupture_strain": 0.01
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      16
+     ],
+     [
+      9,
+      2,
+      6
+     ],
+     [
+      15,
+      2,
+      4
+     ],
+     [
+      19.5,
+      2,
+      4
+     ],
+     [
+      24,
+      2,
+      4
+     ]
+    ]
+   },
+   "carbon_soffit_only": {
+    "laminate": {
+     "E_ksi": 13890,
+     "t_in": 0.04,
+     "rupture_strain": 0.01
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      16
+     ]
+    ]
+   },
+   "carbon_as_printed": {
+    "laminate": {
+     "E_ksi": 9730,
+     "t_in": 0.096,
+     "rupture_strain": 0.0108
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      16
+     ],
+     [
+      9,
+      2,
+      6
+     ],
+     [
+      15,
+      2,
+      4
+     ],
+     [
+      19.5,
+      2,
+      4
+     ],
+     [
+      24,
+      2,
+      4
+     ]
+    ]
+   },
+   "failure": "concrete crushing, no debonding",
+   "group": "repaired"
+  },
+  {
+   "id": "PS-1",
+   "measured": 75.87,
+   "failure": "ductile flexure",
+   "group": "bare",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip"
+  },
+  {
+   "id": "PS-2",
+   "measured": 61.88,
+   "failure": "ductile flexure",
+   "group": "bare",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "PS-3",
+   "measured": 90.14,
+   "failure": "debonding or carbon rupture",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      2,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PS-4",
+   "measured": 84.75,
+   "failure": "debonding or carbon rupture",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      2,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PS-5",
+   "measured": 78.92,
+   "failure": "debonding or carbon rupture",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      2,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PS-6",
+   "measured": 100.91,
+   "failure": "debonding",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PS-7",
+   "measured": 104.42,
+   "failure": "debonding or carbon rupture",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PS-8",
+   "measured": 99.16,
+   "failure": "debonding or carbon rupture",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PS-9",
+   "measured": 77.26,
+   "failure": "debonding or carbon rupture",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      2,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PS-10",
+   "measured": 87.68,
+   "failure": "debonding or carbon rupture",
+   "group": "repaired",
+   "series": "elsafty",
+   "span_ft": 19.0,
+   "shear_span_ft": 7.416667,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2.25,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 11900,
+     "t_in": 0.04,
+     "rupture_strain": 0.0085
+    },
+    "layers_in": [
+     [
+      0,
+      2,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "CAIT-1",
+   "series": "cait",
+   "override": {
+    "deck_in": [
+     16,
+     8.75
+    ]
+   },
+   "span_ft": 35,
+   "loading": "frame",
+   "measure": "total_moment_kipft",
+   "measured": 3223,
+   "failure": "did not fail: load frame limit, so a lower bound",
+   "group": "lower_bound"
+  },
+  {
+   "id": "CAIT-3",
+   "series": "cait",
+   "span_ft": 48,
+   "loading": "frame",
+   "measure": "total_moment_kipft",
+   "measured": 3540,
+   "cut_rows_in": [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 12100,
+     "t_in": 0.08,
+     "rupture_strain": 0.0112
+    },
+    "layers_in": [
+     [
+      0,
+      2,
+      22
+     ]
+    ]
+   },
+   "failure": "stopped with compression failure starting",
+   "group": "repaired"
+  },
+  {
+   "id": "G02",
+   "measured": 158.3,
+   "failure": "flexure at a draped strand hold-down",
+   "group": "bare",
+   "gravity_sign": 1,
+   "override": {
+    "fc_girder_ksi": 10.56
+   },
+   "series": "modot",
+   "span_ft": 44.0,
+   "shear_span_ft": 14.5,
+   "loading": "two_point",
+   "measure": "load_kip"
+  },
+  {
+   "id": "G14",
+   "measured": 190,
+   "failure": "flexure at a draped strand hold-down",
+   "group": "bare",
+   "gravity_sign": 1,
+   "override": {
+    "fc_girder_ksi": 10.54,
+    "strand_rows_in": [
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   "series": "modot",
+   "span_ft": 44.0,
+   "shear_span_ft": 14.5,
+   "loading": "two_point",
+   "measure": "load_kip"
+  },
+  {
+   "id": "G03",
+   "measured": 118,
+   "failure": "flexure",
+   "group": "bare",
+   "gravity_sign": 1,
+   "override": {
+    "fc_girder_ksi": 10.56
+   },
+   "series": "modot",
+   "span_ft": 44.0,
+   "shear_span_ft": 14.5,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "G04",
+   "measured": 73,
+   "failure": "flexure",
+   "group": "bare",
+   "gravity_sign": 1,
+   "override": {
+    "fc_girder_ksi": 11.02
+   },
+   "series": "modot",
+   "span_ft": 44.0,
+   "shear_span_ft": 14.5,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "G07",
+   "measured": 194.9,
+   "failure": "U-wrap rupture, then debonding",
+   "group": "repaired",
+   "gravity_sign": -1,
+   "override": {
+    "fc_girder_ksi": 11.26
+   },
+   "series": "modot",
+   "span_ft": 44.0,
+   "shear_span_ft": 14.5,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 37000,
+     "t_in": 0.0324,
+     "rupture_strain": 0.0181
+    },
+    "layers_in": [
+     [
+      0,
+      2,
+      16
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G08",
+   "measured": 184.1,
+   "failure": "U-wrap rupture, then debonding",
+   "group": "repaired",
+   "gravity_sign": -1,
+   "override": {
+    "fc_girder_ksi": 11.26
+   },
+   "series": "modot",
+   "span_ft": 44.0,
+   "shear_span_ft": 14.5,
+   "loading": "two_point",
+   "measure": "load_kip",
+   "cut_rows_in": [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "carbon": {
+    "laminate": {
+     "E_ksi": 37000,
+     "t_in": 0.0324,
+     "rupture_strain": 0.0181
+    },
+    "layers_in": [
+     [
+      0,
+      3,
+      16
+     ]
+    ]
+   }
+  }
+ ],
+ "elsafty_paper_aci_prediction_kip": {
+  "PS-1": 81.9,
+  "PS-2": 66.5,
+  "PS-3": 79.7,
+  "PS-4": 79.7,
+  "PS-5": 79.7,
+  "PS-6": 85.6,
+  "PS-7": 85.6,
+  "PS-8": 85.6,
+  "PS-9": 79.7,
+  "PS-10": 79.7
+ },
+ "elsafty_max_deflection_in": {
+  "PS-1": 6.94,
+  "PS-2": 5.38,
+  "PS-3": 2.44,
+  "PS-4": 2.14,
+  "PS-5": 1.61,
+  "PS-6": 2.39,
+  "PS-7": 2.74,
+  "PS-8": 2.29,
+  "PS-9": 1.58,
+  "PS-10": 2.14
+ },
+ "nchrp307_max_strands_type_II": {
+  "source": "nchrp307",
+  "unit": "equivalent 3/8 in 250 ksi strands",
+  "bonded_carbon": 7,
+  "bonded_post_tensioned": 15,
+  "unbonded_post_tensioned": 12,
+  "near_surface": 8,
+  "typical_total": 30,
+  "factor_half_inch_270": 0.48
+ },
+ "empa_plate": {
+  "source": "empa",
+  "width_mm": 150,
+  "thickness_mm": 10,
+  "half_crack_mm": 8.6,
+  "prestress_force_kN": 110.8,
+  "R": 0.2,
+  "carbon_mm": [
+   4,
+   25,
+   1.4
+  ],
+  "carbon_E_GPa": 156,
+  "steel_E_GPa": 205,
+  "steel_fy_MPa": 421,
+  "steel_fu_MPa": 526,
+  "runs": [
+   {
+    "range_MPa": 75,
+    "arrest": true,
+    "cycles": 2500000.0
+   },
+   {
+    "range_MPa": 91,
+    "arrest": true,
+    "cycles": 2500000.0
+   },
+   {
+    "range_MPa": 105,
+    "arrest": false,
+    "cycles": 2509000.0
+   }
+  ],
+  "unstrengthened_life_cycles": 935000.0,
+  "authors_threshold_window": [
+   200,
+   285
+  ]
+ },
+ "wang_patches": {
+  "source": "wang",
+  "width_mm": 150,
+  "thickness_mm": 10,
+  "R": 0.2,
+  "strip_width_mm": 50,
+  "strip_thickness_mm": 1.5,
+  "faces": 2,
+  "closure_factor_U": 0.9,
+  "runs": [
+   {
+    "id": "Reference",
+    "half_crack_mm": 8.9,
+    "strip_prestress_MPa": 0,
+    "range_MPa": 90,
+    "arrest": false,
+    "their_K_eff": 453.4
+   },
+   {
+    "id": "S-100",
+    "half_crack_mm": 9.2,
+    "strip_prestress_MPa": 153.6,
+    "range_MPa": 90,
+    "arrest": false,
+    "their_K_eff": 286.3
+   },
+   {
+    "id": "S-300",
+    "half_crack_mm": 8.55,
+    "strip_prestress_MPa": 179.8,
+    "range_MPa": 90,
+    "arrest": false,
+    "their_K_eff": 360.1
+   },
+   {
+    "id": "SC-100",
+    "half_crack_mm": 9.05,
+    "strip_prestress_MPa": 236.5,
+    "range_MPa": 90,
+    "arrest": true,
+    "their_K_eff": 193.2
+   },
+   {
+    "id": "SC-100 step 2",
+    "half_crack_mm": 9.05,
+    "strip_prestress_MPa": 236.5,
+    "range_MPa": 105,
+    "arrest": false,
+    "their_K_eff": 269.7
+   },
+   {
+    "id": "SC-200",
+    "half_crack_mm": 8.95,
+    "strip_prestress_MPa": 215.9,
+    "range_MPa": 90,
+    "arrest": false,
+    "their_K_eff": 295.3
+   },
+   {
+    "id": "SC-300",
+    "half_crack_mm": 9.15,
+    "strip_prestress_MPa": 230.4,
+    "range_MPa": 90,
+    "arrest": false,
+    "their_K_eff": 324.7
+   },
+   {
+    "id": "SC-500",
+    "half_crack_mm": 9.25,
+    "strip_prestress_MPa": 253.9,
+    "range_MPa": 90,
+    "arrest": false,
+    "their_K_eff": 340.8
+   }
+  ]
+ },
+ "cnr_thresholds": {
+  "source": "cnr",
+  "R_0.7": 90,
+  "R_below_0.15": 190,
+  "design": 100,
+  "alpha_design": 1.68,
+  "unit": "N/mm^1.5",
+  "definition": "effective range with crack closure, Eqs. 5.3 and 5.4"
+ },
+ "guo_bond": {
+  "source": "guo",
+  "steel_alpha_per_C": 1.14e-05,
+  "carbon_alpha_per_C": {
+   "1.2": -9.1e-07,
+   "1.4": -8.48e-07
+  },
+  "carbon_E_GPa": {
+   "1.2": 171.3,
+   "1.4": 158.2
+  },
+  "adhesive_E_GPa": 2.55,
+  "cure": "room temperature",
+  "rows": [
+   {
+    "t_mm": 1.2,
+    "T_C": -20,
+    "Gf_II": 0.34,
+    "tau_max": 10.64,
+    "P_init_kN": 23.5,
+    "Gf_I_assumed": 0.0295,
+    "P_ult_kN": 61.8
+   },
+   {
+    "t_mm": 1.4,
+    "T_C": -20,
+    "Gf_II": 0.53,
+    "tau_max": 18.86,
+    "P_init_kN": 37.5,
+    "Gf_I_assumed": 0.0456,
+    "P_ult_kN": 69.2
+   },
+   {
+    "t_mm": 1.2,
+    "T_C": 0,
+    "Gf_II": 0.44,
+    "tau_max": 12.34,
+    "P_init_kN": 32.9,
+    "Gf_I_assumed": 0.0376,
+    "P_ult_kN": 64.0
+   },
+   {
+    "t_mm": 1.2,
+    "T_C": 30,
+    "Gf_II": 2.02,
+    "tau_max": 26.61,
+    "P_init_kN": 65.5,
+    "Gf_I_assumed": 0.194,
+    "P_ult_kN": 75.4
+   },
+   {
+    "t_mm": 1.4,
+    "T_C": 30,
+    "Gf_II": 2.5,
+    "tau_max": 28.99,
+    "P_init_kN": 65.0,
+    "Gf_I_assumed": 0.194,
+    "P_ult_kN": 88.5
+   },
+   {
+    "t_mm": 1.4,
+    "T_C": 45,
+    "Gf_II": 2.91,
+    "tau_max": 22.68,
+    "P_init_kN": 81.0,
+    "Gf_I_assumed": 0.249,
+    "P_ult_kN": 85.9
+   },
+   {
+    "t_mm": 1.4,
+    "T_C": 60,
+    "Gf_II": 3.2,
+    "tau_max": 13.69,
+    "P_init_kN": 85.4,
+    "Gf_I_assumed": 0.274,
+    "P_ult_kN": 89.9
+   },
+   {
+    "t_mm": 1.2,
+    "T_C": 80,
+    "Gf_II": 1.22,
+    "tau_max": 7.02,
+    "P_init_kN": 49.0,
+    "Gf_I_assumed": 0.105,
+    "P_ult_kN": 71.7
+   }
+  ],
+  "note": "Mode I values were scaled by the paper's authors for their finite element model, not measured. P_init is the load at first debonding, P_ult the largest load. Gf_II comes from strain gauges on the same beams, so it is not independent of the loads."
+ },
+ "galvanic_uA_per_cm2": {
+  "source": "tavak",
+  "seawater": {
+   "steel_alone": 3.9,
+   "bare_fiber": 377,
+   "epoxy_0.10mm": 85,
+   "epoxy_0.25mm": 18
+  },
+  "deicing_salt": {
+   "steel_alone": 8.5,
+   "bare_fiber": 469,
+   "epoxy_0.10mm": 93,
+   "epoxy_0.25mm": 20
+  }
+ },
+ "ghafoori2016_beams": {
+  "source": "ghafoori2016",
+  "second_hand": true,
+  "lives_cycles": {
+   "bare": 448000,
+   "159_GPa": 1705000,
+   "220_GPa": 2000000,
+   "440_GPa": 2000000
+  },
+  "note": "The last two are runouts."
+ },
+ "shear_tests_kip": {
+  "source": "ucd",
+  "phase1_control": 178,
+  "phase1_embedded": 272,
+  "phase1_near_surface": 223,
+  "phase2_control": 239,
+  "phase2_embedded": 310,
+  "phase2_near_surface_a": 248,
+  "phase2_near_surface_b": 244
+ },
+ "dapped_kip_per_stem": {
+  "source": "dapped",
+  "one_ply": [
+   35.12,
+   44.92
+  ],
+  "two_plies_anchored": 54.1,
+  "steel_control": 45.68
+ },
+ "foulk_pull_off_psi": {
+  "source": "foulk",
+  "G1": [
+   354,
+   409,
+   312
+  ],
+  "G4": [
+   25,
+   0
+  ],
+  "G23": [
+   138,
+   194,
+   637
+  ],
+  "carbon_coupons_below_specified_percent": 44
+ },
+ "castlewood": {
+  "source": "castlewood",
+  "voids": [
+   3,
+   28
+  ],
+  "void_growth_percent": 400,
+  "below_200_psi_percent": [
+   2.4,
+   33
+  ],
+  "years": 8
+ },
+ "elsafty_wraps": {
+  "source": "elsafty",
+  "where": "Figs. 5, 6 and 14 to 16; clear spacing between U-wraps in inches; 0 means the wraps cover the whole girder",
+  "clear_spacing_in": {
+   "PS-3": 36,
+   "PS-4": 20,
+   "PS-5": 12,
+   "PS-6": 36,
+   "PS-7": 20,
+   "PS-8": 12,
+   "PS-9": 0,
+   "PS-10": 0
+  },
+  "note": "The prose lists the three spacings in the other order. The two layout figures and the three load plots agree with each other and are used. PS-9 wraps were butted, PS-10 wraps lapped 1 in. One girder per layout."
+ },
+ "repair_fatigue_cycles": {
+  "source": "elsafty",
+  "where": "Table 4 and text",
+  "PS-11": 322000,
+  "PS-12": 296000,
+  "PS-13": 635000,
+  "load_range_kip": [
+   10,
+   35
+  ],
+  "intended_cycles": 2000000,
+  "note": "Repaired half-scale girders. The authors call the load range an overload and also point to wrap end anchorage. In NCDOT 2006-10 a repaired full-scale girder with one strand cut (AASHTO1) reached 2 million cycles."
+ },
+ "modot_max_deflection_in": {
+  "source": "modot",
+  "where": "strength summary tables in chapter 6",
+  "G02": 6.44,
+  "G07": 5.7,
+  "G08": 4.96
+ },
+ "bare_twins": {
+  "note": "Bare strength used to get the gain from carbon. ElSafty tested the same damage without carbon (PS-2). For Missouri the bare strength at 2 and 4 cut strands is read off straight lines between G02 (0 cut), G03 (3 cut) and G04 (6 cut); that interpolation is ours.",
+  "PS": "PS-2",
+  "G07_cut": 2,
+  "G08_cut": 4
+ },
+ "carbon_strain_at_failure": {
+  "source": "ncdot",
+  "where": "Table 6.1 and chapter 5",
+  "AASHTO2": 0.00462,
+  "AASHTO3": 0.00576,
+  "note": "Largest gauge reading in the soffit carbon. Gauges can miss the peak."
+ },
+ "fdot_repaired_girders": {
+  "source": "fdot_bc354",
+  "where": "Findings, items 1 to 4",
+  "percent_of_undamaged_strength": {
+   "Girder 3, sheet peeled at the end": 91,
+   "Girder 4, carbon with polyurethane adhesive": 92,
+   "Girder 5, sprayed glass": 95,
+   "Girder 6, anchored, slipped at the anchor": 107
+  },
+  "note": "Summary sheet only. Section, materials and loads are in Volume I, which did not open, so these girders are not in the model comparison."
+ },
+ "left_out_tests": {
+  "note": "Tests in the opened reports that are not in the comparison, and why.",
+  "MoDOT G06": "about 7 of 16 strands hurt by impact; force left in them not known",
+  "MoDOT splice and hybrid girders": "steel splices, not carbon alone",
+  "CAIT splice girders": "steel splices, not carbon alone",
+  "NCDOT AASHTO1": "fatigue first, then static",
+  "NCDOT AASHTO2C, AASHTO2R": "shear near a support",
+  "ElSafty PS-11 to PS-13": "fatigue",
+  "FDOT BC354-55": "full report did not open"
+ },
+ "corner_held_shear_repair_kip": {
+  "source": "ncdot",
+  "where": "AASHTO2C and AASHTO2R, chapter 5",
+  "undamaged_no_carbon": 413.7,
+  "four_cut_near_support_repaired": 446.3,
+  "note": "The repair had diagonal sheets, three soffit sheets and hold-down strips at the web to flange corner. There was no test without the strips, so their own effect is not known. The two girders failed in different ways."
+ }
+}
