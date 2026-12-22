@@ -1,0 +1,113 @@
+{
+ "note": "Published test data used by model.py. Nothing here was tested by the authors of this study. 'read' says how the source was read for this study: full (the pages used were opened), abstract, second-hand, or assumed (a round value chosen by us, not a source).",
+ "plies": {
+  "reference": {"name": "sheet A, 0.167 mm, 238 GPa", "t_mm": 0.167, "e_gpa": 238, "fu_mpa": 3634,
+   "source": "Wang, Lu, Zhu, Fu, Qian 2020, Composite Structures 242:112153", "url": "https://openaccess.city.ac.uk/23811/3/Manuscript-2020-1-10-FF-City-deposit%20.pdf", "where": "Table 3", "read": "full"},
+  "yang": {"name": "sheet B, 0.165 mm, 264 GPa", "t_mm": 0.165, "e_gpa": 264, "fu_mpa": 4323,
+   "source": "Yang, Wei, Nanni, Dharani 2004, J. Compos. Constr. 8(5):444-451", "url": "https://sensorprod.com/wp-content/uploads/2023/09/wp_sep-2004-09.pdf", "where": "Table 1", "read": "full"},
+  "yaqub": {"name": "sheet C, 0.113 mm, 240 GPa", "t_mm": 0.113, "e_gpa": 240, "fu_mpa": 4400,
+   "source": "Yaqub, Czaderski, Matthys 2024, Materials 17(13):3342", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11243653/", "where": "Table 3 and section 2.3 (maker's values)", "read": "full"}
+ },
+ "cured_sheet": [
+  {"name": "TxDOT laminate A", "t_mm": 0.279, "e_gpa": 102.0, "e_through_gpa": 5.0,
+   "source": "TxDOT 0-6306-1", "url": "https://library.ctr.utexas.edu/ctr-publications/0-6306-1.pdf", "where": "Table 3-8 (0.011 in, 14800 ksi)", "read": "full", "assumed": "through-thickness modulus 5 GPa"},
+  {"name": "TxDOT laminate B", "t_mm": 0.508, "e_gpa": 56.5, "e_through_gpa": 5.0,
+   "source": "TxDOT 0-6306-1", "url": "https://library.ctr.utexas.edu/ctr-publications/0-6306-1.pdf", "where": "Table 3-8 (0.02 in, 8200 ksi)", "read": "full", "assumed": "through-thickness modulus 5 GPa"}
+ ],
+ "yang_2004": {
+  "source": "Yang, Wei, Nanni, Dharani 2004, J. Compos. Constr. 8(5):444-451", "url": "https://sensorprod.com/wp-content/uploads/2023/09/wp_sep-2004-09.pdf", "where": "Tables 1 and 2", "read": "full",
+  "failure_place_source": "Yang dissertation, Paper 4, p. 64 (Table 2, viewed as an image), https://www.quakewrap.com/frp%20papers/TheEngineeringofConstructionSpecificationsforExternallyBondedFRPComposites.pdf",
+  "setup": "Strip 38.1 mm wide over aluminum corner inserts, polyethylene tape under the sheet so it could not bond. Three repeats per radius, five coupons. Stress on dry-fiber thickness.",
+  "t_mm": 0.165, "coupon_strain_pct": 1.64,
+  "radius_mm": [0, 6.35, 12.7, 19.05, 25.4, 38.1, 50.8],
+  "one_ply": {"coupon_mpa": 4323, "stress_mpa": [1513, 1822, 2135, 2336, 2429, 2501, 2999], "sd_mpa": [200, 302, 338, 147, 117, 72, 81], "flat_strain_pct": [0.65, 0.96, 1.05, 1.01, 1.00, 0.98, 1.10],
+   "failure_place": ["corner", "corner", "corner", "corner or flat", "flat", "flat", "flat"]},
+  "two_ply": {"coupon_mpa": 4315, "stress_mpa": [1388, 2266, 2263, 2911, 2767, 3086, 2970], "sd_mpa": [150, 19, 301, 100, 62, 27, 88], "flat_strain_pct": [0.50, 0.96, 0.92, 1.12, 1.18, 1.25, 1.25],
+   "failure_place": ["corner", "corner", "corner", "corner", "flat", "flat", "flat"]}
+ },
+ "teng_2009": {
+  "source": "Teng, Chen, Chen, Rosenboom, Lam 2009, J. Compos. Constr. 13(5):394-404 (accepted manuscript)", "url": "https://typeset.io/pdf/behavior-of-rc-beams-shear-strengthened-with-bonded-or-4i9bb3dq6t.pdf", "where": "Conclusion 4, Tables 1 and 3", "read": "full",
+  "setup": "Fully wrapped beams, one layer 0.11 mm x 20 mm strips, corners rounded to 25 mm. 'Unbonded' means film on the two sides only; corners, top and soffit stayed bonded. Strain is the peak at gauges on the sides, not at the corner. Beam UBF-R8 failed by concrete compression, not carbon rupture.",
+  "corner_mm": 25, "coupon_microstrain": 15000, "unbonded_below_coupon": 0.113, "bonded_below_coupon": 0.287,
+  "unbonded_peak_microstrain": [13500, 13900, 13800]
+ },
+ "txdot_0_6306": {
+  "source": "Kim, Quinn, Satrom, Garcia, Sun, Ghannoum, Jirsa 2011, TxDOT 0-6306-1", "url": "https://library.ctr.utexas.edu/ctr-publications/0-6306-1.pdf", "where": "Tables 3-8, 4-1, 4-18; tests 24-3-3 and 24-3-4; chapter 5.1; section 4.5", "read": "full (sections used)",
+  "setup": "Full-size T-beams, corners formed at 13 mm (0.5 in), carbon U-strips with fiber anchors. Test 24-3-4 had adhesive shelf liner under the whole sheet, so no bond. Its first try, test 24-3-3, also had no bond. Its anchors broke first and it gained only 12%. The report blames poor installation. It also had smaller anchors (1.5 times the strip fiber, not 2) and a tighter hole mouth (6 mm, not 13 mm).",
+  "corner_mm": 12.7, "maker_strain": 0.0105, "unbonded_peak_strain": 0.0126, "bonded_peak_strain": 0.0123,
+  "unbonded_gain": 0.44, "unbonded_first_try_gain": 0.12, "unbonded_first_try_peak_strain": 0.0087, "bonded_gain": 0.44, "no_anchor_gain": 0.04,
+  "warning": "Peak local gauge readings against the maker's value. The report says its own coupons scattered too much to use, so the true coupon strain is unknown.",
+  "strip_width_mm": 127.0, "strip_t_mm": 0.2794, "strip_fu_mpa": 1062, "mouth_radius_mm": 12.7, "hole_mm": 11.1,
+  "anchor_rules": "Hole 6 in deep, hole area 1.4 x anchor area, 0.5 in mouth radius, anchor fiber at least 2 x strip fiber, fan at least 6 in and 60 degrees, two patches. 'These details did not provide acceptable performance in the limited work done using multi-layer CFRP applications.' Holes at re-entrant corners: perpendicular to the surface or bisecting the angle.",
+  "i_girders_kn": {"control_I1": 1819, "I2_vertical_strips_stopped_below_top_flange": 1855, "I3_two_way_continuous": 2504, "I4_two_way_strips": 2478},
+  "i_girders_note": "kN values from Verhage 2020 Table 3.4 (second-hand); layouts and carbon amounts from the 2011 report"
+ },
+ "txdot_0_6783": {
+  "source": "TxDOT 0-6783-1", "url": "https://library.ctr.utexas.edu/ctr-publications/0-6783-1.pdf", "where": "Table 6-16, section 6.2 Series 4 (fan length), Figure 6-49", "read": "full (sections used)",
+  "fan_tests": "3 in strips, fans 61, 91 and 114 mm long: all six broke the strip, mean 164, 169 and 167 ksi. Strips were also bonded to concrete.",
+  "design_interface_limit_mpa": 3.45, "peak_bond_mpa": {"37_mpa_concrete": [3.1, 4.3], "79_mpa_concrete": [6.0, 6.3]}
+ },
+ "winistoerfer_1999": {
+  "source": "Winistoerfer 1999, PhD thesis, University of Warwick (work done at Empa)", "url": "http://wrap.warwick.ac.uk/109734", "where": "Tables 2.1, 2.3, 4.1, 4.2, 4.3, B3, B6.1 to B9", "read": "full (sections used)",
+  "fiber_e_gpa": 230, "e_through_gpa": 4.83, "e_through_note": "transverse modulus of tape IV-3, one specimen; used as measured, not tuned",
+  "tape_iv1": {"t_mm": 0.19, "fiber_fraction": 0.41, "reference_n": 1830},
+  "tape_iv3": {"t_mm": 0.14, "fiber_fraction": 0.56, "reference_n": 1860, "e_gpa": 121},
+  "tape_iv2_reference_n": 1790,
+  "single_ply_kn": {"mean_d30_kn": 1.46, "mean_d50_kn": 1.52, "mean_d150_kn": 1.46, "tape": "IV-2, one leg, 11, 10 and 12 repeats", "warning": "In Table B7.3 the 150 mm column repeats the 30 mm column almost value for value, which looks like a copying slip in the thesis. model.py uses only the 30 mm mean."},
+  "laminated": [[15, 5, 13.6], [15, 10, 26.1], [15, 15, 31.9], [25, 5, 14.4], [25, 10, 28.7], [25, 15, 39.0], [75, 5, 14.6], [75, 10, 31.4], [75, 15, 46.3]],
+  "laminated_columns": "pin radius mm, plies, mean break load kN (two legs); tape IV-1, 4 to 6 repeats",
+  "separate_clamped_n": [[3, 7945], [5, 12554], [7, 21107], [10, 29705], [15, 41540], [20, 54639]],
+  "separate_welded_n": [[3, 6873], [5, 12606], [7, 18462], [10, 29602], [15, 37342], [20, 50807]],
+  "separate_columns": "plies, mean break load N (two legs); tape IV-3 on 30 mm pins, 3 to 6 repeats",
+  "friction_cfrp_cfrp": 0.25, "friction_teflon": 0.10, "friction_note": "Table B3, tape II only; the thesis says to view these with caution",
+  "inner_strain_excess_10_plies": 0.09
+ },
+ "empa_patent": {
+  "source": "US 6,209,279 B1, Meier and Winistoerfer, Empa", "url": "https://patents.google.com/patent/US6209279B1/en", "where": "description, concrete example before FIG. 14", "read": "full",
+  "single_laminate_kn": 23.3, "eight_layers_kn": 46.2, "thickness_mm": 2.0, "width_mm": 10.0, "radius_mm": 10.0, "layers": 8,
+  "assumed_e_along_gpa": 130.0, "assumed_e_through_gpa": 9.0, "assumed": "The patent gives no moduli. Typical carbon and epoxy values assumed by us. It states 2 mm for the single laminate but gives no total thickness for the eight-layer loop. We assume the same 2 mm. If that loop held more carbon, the 1.98 ratio is not a fair one. One value is given for each, with no number of repeats."
+ },
+ "nose_materials": [
+  {"name": "reactive powder concrete pad", "e_mpa": 41000, "strength_mpa": 117.2, "read": "full", "source": "Wang et al. 2020, Table 4", "url": "https://openaccess.city.ac.uk/23811/3/Manuscript-2020-1-10-FF-City-deposit%20.pdf"},
+  {"name": "repair mortar", "e_mpa": 25000, "strength_mpa": 45, "read": "assumed"},
+  {"name": "epoxy with chopped carbon or mineral filler", "e_mpa": 6000, "strength_mpa": 70, "read": "assumed"},
+  {"name": "3D printed polymer, short term", "e_mpa": 2500, "strength_mpa": 50, "read": "assumed"},
+  {"name": "3D printed polymer, long term (one third)", "e_mpa": 830, "strength_mpa": 50, "read": "assumed"},
+  {"name": "polystyrene used on column faces by Caltrans", "e_mpa": 12.8, "strength_mpa": 0.345, "read": "full", "source": "Gencturk and Zheng 2025, Caltrans report (1,860 psi and 50 psi)", "url": "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/final-reports/task3474-65a674-to74-final-report-a11y.pdf", "note": "It was a triangular prism on each long face, not a corner piece. Mean gain +2.7% from two columns (-5.0% and +10.4%), against +11.7% for a direct wrap."}
+ ],
+ "wang_2020": {
+  "source": "Wang, Lu, Zhu, Fu, Qian 2020", "url": "https://openaccess.city.ac.uk/23811/3/Manuscript-2020-1-10-FF-City-deposit%20.pdf", "where": "Table 6", "read": "full",
+  "control_kn": 890, "pads_0p3_kn": 1360, "ground_0p3_kn": 1363, "pads_0p4_kn": 1510, "ground_0p4_kn": 1490,
+  "setup": "200 mm square columns under axial load, 25 mm radius both ways, pads 30 mm thick over every face, prestressed strips in mechanical anchors. One column per case."
+ },
+ "rope": {"name": "carbon rope", "fiber_mm2": 28.0, "d_mm": 10.0, "e_gpa": 240, "fu_mpa": 3840,
+  "source": "Chalioris, Kosmidou, Papadopoulos 2018, Fibers 6(3):52", "url": "https://www.mdpi.com/2079-6439/6/3/52", "where": "section 2 (28 mm2, 1.6%, 240 GPa before impregnation, 15 mm holes)", "read": "full", "note": "3840 MPa is 240 GPa x 1.6%"},
+ "corner_bar_example": {"cover_mm": 40.0, "stirrup_mm": 10.0, "bar_mm": 20.0, "hole_mm": 14.0, "gap_mm": 10.0, "read": "assumed", "note": "example geometry; cover is to the stirrup"},
+ "breakout_example": {"fc_cyl_mpa": 28.0, "depth_mm": 152.0, "read": "assumed", "note": "28 MPa (4,000 psi) is an example. 152 mm (6 in) is the Texas DOT hole depth. The rule is ACI 318-19 17.6.2, clause read. It was written for metal and adhesive anchors on a flat surface."},
+ "yardim_2023": {
+  "source": "Yardim, Yilmaz, Corradi, Thanoon 2023, Materials 16(21):6973", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649182/", "where": "Tables 2 and 5, Figure 3", "read": "full (sections used)",
+  "setup": "Small square columns, 15 mm corners, one wrap. Fan anchors in 42 degree blind holes in one face, 70 mm deep, the fan lapping around the outside corner onto the next face.",
+  "gain_over_plain_wrap_pct": {"150_mm": 16.17, "200_mm": 17.5}
+ },
+ "mofidi_chaallal_2011": {
+  "source": "Mofidi and Chaallal 2011, SMAR", "url": "https://plus.empa.ch/smar-conferences-data/SMAR_2011_Proceedings/papers/258.pdf", "where": "Table 3", "read": "full",
+  "gain_pct": {"embedded_bars": [122, 13, 45], "u_jacket": [48, 8, 14], "near_surface_bars": [61, 4, 29]},
+  "note": "U-jackets had no anchors. Two embedded-bar beams reached their bending limit, so theirs are lower bounds."
+ },
+ "chalioris_2018_kn": {"source": "Chalioris et al. 2018", "url": "https://www.mdpi.com/2079-6439/6/3/52", "where": "Table 1", "read": "full", "rect_plain": 140.4, "rect_rope": 182.2, "tee_plain": 194.0, "tee_rope": 221.4},
+ "yaqub_2024": {
+  "source": "Yaqub, Czaderski, Matthys 2024, Materials 17(13):3342", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11243653/", "where": "Table 4, Figures 1 and 2, sections 3.1, 4.1", "read": "full",
+  "setup": "I-section slices, 300 mm wide block, 150 mm strips on both sides, two layers, no steel across the crack. Flange slope 70 up in 100 across, so the sheet turns 55 degrees. One specimen per case, reused from a first round.",
+  "t_mm": 0.113, "e_gpa": 240, "strip_mm": 150.0, "block_mm": 300.0, "fc_reported_mpa": 63.0, "fc_note": "average of three 150 mm cubes (section 2.4, Table 2). model.py uses 0.8 of it as the cylinder strength",
+  "loads_kn": {"I_none": 86.0, "I_spikes": 116.6, "fill_none": 95.5, "fill_bolted": 123.7, "fill_spikes": 131.3, "aerated_none": 96.4, "aerated_bolted": 105.0, "aerated_spikes": 123.3},
+  "first_round_one_layer_kn": {"I_none": 100, "aerated_none": 77, "fill_none": 108, "note": "with a steel stirrup; the sheet broke over the crack"},
+  "full_scale_gain": {"corner_spikes": 0.12, "fill_and_top_spikes": 0.40, "read": "second-hand, quoted in the 2024 paper; primary doi 10.1002/suco.202200439 refused access (HTTP 403)"}
+ },
+ "sources_that_did_not_open": [
+  "Karam and Tabbara 2004, Magazine of Concrete Research 56(8):461-464, strength of carbon wrapped around a slab corner (abstract record only)",
+  "Yaqub, Czaderski, Matthys 2023, Structural Concrete, doi 10.1002/suco.202200439 (403)",
+  "NCHRP Report 678 and its Appendix A (refused access)",
+  "Zhang and Smith 2012, Composites Part B 43(8):3516-3527 (abstract record only)",
+  "Hiotakis 2004 thesis (read through Grelle and Sneed 2013 and patents US 7,246,473 and CA 2,463,363)"
+ ]
+}

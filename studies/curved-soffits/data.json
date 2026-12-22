@@ -1,0 +1,567 @@
+{
+ "note": "Published data used by model.py. We tested nothing. 'read' says how each source was read: full (the whole paper or the parts named), abstract, or second-hand.",
+ "eshwar_2003": {
+  "source": "Eshwar, Ibell, Nanni, CFRP Strengthening of Concrete Bridges with Curved Soffits, 2003",
+  "url": "https://www.quakewrap.com/frp%20papers/CFRPStrengtheningofConcreteBridgeswithCurvedSoffits.pdf",
+  "where": "Tables 1, 2, 3, 5; Figs 3, 5, 8, 9; pull-out text",
+  "read": "full",
+  "span_mm": 5500,
+  "width_mm": 100,
+  "length_mm": 5000,
+  "beam_mm": [
+   6000,
+   200,
+   400
+  ],
+  "sheet": {
+   "plies": 3,
+   "modulus_mpa_dry_fiber": 234500,
+   "note": "Table 3 prints 34 (234.5) under kN/mm2 (Msi): the units are swapped. Product named SikaWrap Hex 103C. Ply thickness is not in the paper; see sika_hex_103c."
+  },
+  "plate": {
+   "modulus_mpa": 165000,
+   "note": "Plate thickness is not in the paper. 1.4 mm is assumed here; 1.2 mm would lower tension by 14 percent."
+  },
+  "spike_spacing_mm": 500,
+  "spike_count": 11,
+  "spike_diameter_mm": 10,
+  "spike_depth_mm": 76,
+  "spike_pullout_kn": {
+   "25": 22,
+   "51": 29,
+   "76": 36,
+   "102": 31
+  },
+  "beams": {
+   "1": {
+    "soffit": "flat",
+    "carbon": "none",
+    "fc_mpa": 41.3,
+    "load_kn": 45.4
+   },
+   "2": {
+    "soffit": "flat",
+    "carbon": "plate",
+    "fc_mpa": 41.3,
+    "load_kn": 81.4,
+    "strain_ue": 4500
+   },
+   "3": {
+    "soffit": "flat",
+    "carbon": "3-ply sheet",
+    "fc_mpa": 41.3,
+    "load_kn": 70.8
+   },
+   "4": {
+    "soffit": "hollow 5 mm/m over 5 m",
+    "carbon": "plate",
+    "fc_mpa": 35.8,
+    "load_kn": 57.4,
+    "strain_ue_read": 4300,
+    "midspan_sag_mm_read": 21
+   },
+   "5": {
+    "soffit": "hollow 5 mm/m over 5 m",
+    "carbon": "3-ply sheet",
+    "fc_mpa": 35.8,
+    "load_kn": 58.7,
+    "strain_ue_read": 5650
+   },
+   "6": {
+    "soffit": "hollow 5 mm/m over 5 m",
+    "carbon": "3-ply sheet and spikes",
+    "fc_mpa": 35.8,
+    "load_kn": 78.8,
+    "strain_ue": 9200
+   }
+  },
+  "strain_ue_read_note": "strain_ue_read values were read by eye from Figs 9(a) and 9(b), good to about 300 microstrain. strain_ue values are printed in the text. midspan_sag_mm_read is by eye from Fig. 8(a), good to about 2 mm.",
+  "caution": "In Fig. 9(a) the hollow plated beam 4 reaches about the same midspan strain as the flat plated beam 2, although its load is 30 percent lower. So the load loss is not simply a strain loss. The text says beam 5 had the lowest strain; its own figure does not show that.",
+  "depth_note": "The curved beams are 400 mm deep at midspan, as the flat ones, and 530 mm near the supports."
+ },
+ "sika_hex_103c": {
+  "source": "SikaWrap Hex-103 C product data sheet, US edition",
+  "url": "https://usa.sika.com/content/dam/dms/us01/v/sikawrap_hex-103c.pdf",
+  "where": "dry fiber properties",
+  "read": "full",
+  "dry_fiber_thickness_mm": 0.34,
+  "dry_fiber_modulus_mpa": 234500,
+  "note": "Current sheet. The 2003 batch is assumed the same because the printed modulus matches."
+ },
+ "eshwar_2005": {
+  "source": "Eshwar, Ibell, Nanni, Effectiveness of CFRP Strengthening on Curved Soffit RC Beams, Advances in Structural Engineering 8(1), 55-68, 2005",
+  "url": "https://scholarsmine.mst.edu/civarc_enveng_facwork/202",
+  "read": "abstract",
+  "beams": 10,
+  "curvature_per_mm": 4e-05,
+  "hollow_lengths_m": [
+   1,
+   3,
+   5
+  ],
+  "result": "1 m: 'failed at similar loads when compared with control specimens containing flat soffits'. 3 and 5 m: 'reduction in strength was observed because of premature peeling'.",
+  "not_opened": "Loads per beam. The project report (UTC R73, transportation.mst.edu) appears in web searches but its host was not reachable from where this study was made, and the 2004 thesis was not opened."
+ },
+ "al_ghrery_2026": {
+  "source": "Al-Ghrery, Kalfat, Al-Mahaidi, Oukaili, Strength Prediction of Concavely Curved Soffit RC Beams Strengthened with CFRP, Buildings 2026, 16(3), 684 (reports the authors' 2022 tests)",
+  "url": "https://www.mdpi.com/2075-5309/16/3/684",
+  "where": "Tables 1, 2, 5, 6, A1, A2; Fig. 6; section 3.1",
+  "read": "full",
+  "span_mm": 2300,
+  "hollow_length_mm": 2000,
+  "plate": {
+   "modulus_mpa": 165000,
+   "thickness_mm": 1.4,
+   "width_mm": 50,
+   "strain_ue": {
+    "0": [
+     9254,
+     7975,
+     7933
+    ],
+    "5": [
+     9245,
+     8183
+    ],
+    "10": [
+     7848
+    ],
+    "15": [
+     7864,
+     7223
+    ],
+    "20": [
+     6032,
+     5763
+    ]
+   },
+   "mean_load_kn": {
+    "0": 101.5,
+    "5": 105.5,
+    "10": 97,
+    "15": 100,
+    "20": 89
+   }
+  },
+  "sheet": {
+   "modulus_mpa": 235000,
+   "thickness_mm": 0.337,
+   "width_mm": 100,
+   "strain_ue": {
+    "0": [
+     9430,
+     7136,
+     7745
+    ],
+    "5": [
+     9223,
+     8547
+    ],
+    "10": [
+     9157,
+     8461
+    ],
+    "15": [
+     7841,
+     7164
+    ],
+    "20": [
+     7000,
+     6690
+    ]
+   },
+   "mean_load_kn": {
+    "0": 97.5,
+    "5": 99,
+    "10": 95.5,
+    "15": 95,
+    "20": 87
+   }
+  },
+  "concrete_mpa": {
+   "0": 57,
+   "5": 57,
+   "10": 57,
+   "15": 57,
+   "20": 48
+  },
+  "concrete_ft_mpa": {
+   "57": 4.3,
+   "48": 3.5
+  },
+  "concrete_gf_n_per_mm": {
+   "57": 0.1076,
+   "48": 0.0864
+  },
+  "fe_plate_strain_ue": {
+   "57": {
+    "0": 8200.0,
+    "5": 7600.0,
+    "10": 7530.0,
+    "15": 7300.0,
+    "20": 7350.0,
+    "25": 7100.0,
+    "30": 7060.0,
+    "35": 7080.0,
+    "40": 6935.0,
+    "45": 6170.0,
+    "50": 6480.0
+   },
+   "48": {
+    "0": 7170.0,
+    "5": 6670.0,
+    "10": 6560.0,
+    "15": 6580.0,
+    "20": 6430.0,
+    "25": 6105.0,
+    "30": 6060.0,
+    "35": 5880.0,
+    "40": 5570.0,
+    "45": 5670.0,
+    "50": 5320.0
+   },
+   "35": {
+    "0": 6177.0,
+    "5": 5795.0,
+    "10": 5570.0,
+    "15": 5370.0,
+    "20": 5525.0,
+    "25": 5210.0,
+    "30": 5225.0,
+    "35": 4780.0,
+    "40": 4281.0,
+    "45": 4480.0,
+    "50": 3779.0
+   },
+   "25": {
+    "0": 6390.0,
+    "5": 6000.0,
+    "10": 5630.0,
+    "15": 5450.0,
+    "20": 5160.0,
+    "25": 5090.0,
+    "30": 4820.0,
+    "35": 4590.0,
+    "40": 4510.0,
+    "45": 4170.0,
+    "50": 4370.0
+   }
+  },
+  "fe_sheet_strain_ue": {
+   "57": {
+    "0": 10310.0,
+    "5": 9430.0,
+    "10": 9886.0,
+    "15": 9050.0,
+    "20": 8720.0,
+    "25": 9120.0,
+    "30": 8600.0,
+    "35": 8879.0,
+    "40": 8790.0,
+    "45": 8950.0,
+    "50": 8295.0
+   },
+   "48": {
+    "0": 8510.0,
+    "5": 8470.0,
+    "10": 8050.0,
+    "15": 7800.0,
+    "20": 7680.0,
+    "25": 8050.0,
+    "30": 7680.0,
+    "35": 7850.0,
+    "40": 7650.0,
+    "45": 7130.0,
+    "50": 7330.0
+   },
+   "35": {
+    "0": 7972.0,
+    "5": 7940.0,
+    "10": 7630.0,
+    "15": 7330.0,
+    "20": 7240.0,
+    "25": 7100.0,
+    "30": 6440.0,
+    "35": 6580.0,
+    "40": 6820.0,
+    "45": 6380.0,
+    "50": 6386.0
+   },
+   "25": {
+    "0": 7310.0,
+    "5": 7415.0,
+    "10": 7200.0,
+    "15": 6620.0,
+    "20": 6310.0,
+    "25": 6400.0,
+    "30": 5880.0,
+    "35": 6070.0,
+    "40": 5820.0,
+    "45": 6220.0,
+    "50": 5250.0
+   }
+  },
+  "conflicts_in_the_paper": [
+   "The introduction says all beams averaged 56.5 MPa. Tables 1, 5 and 6 give 48 MPa to the 20 mm/m beams, and Table A2 says 47.",
+   "The introduction gives the sheet as 50 mm wide with 240 GPa; Tables 1 and A2 say 100 mm and 235 GPa.",
+   "The paper says its finite element model 'was unable to accurately capture the strains in the FRP'; strains were derived from the peak load.",
+   "In Fig. 6(d) one curve of the 15 mm/m plate series is labeled as a sheet beam (CS-15-1). It is not used here."
+  ],
+  "midspan_depth_mm": 260,
+  "plate_midspan_sag_mm_read": {
+   "5": [
+    22.3,
+    23.6
+   ],
+   "10": [
+    22.2,
+    19.0
+   ],
+   "15": [
+    16.8
+   ],
+   "20": [
+    16.2
+   ]
+  },
+  "plate_midspan_sag_note": "Midspan displacement at peak load, read by eye off Fig. 6(b) to (e), good to about 0.5 mm. Support settlement, if any, is included."
+ },
+ "rotunno_2018": {
+  "source": "Rotunno, Fagone, Bertolesi, Grande, Milani, Single lap shear tests of masonry curved pillars externally strengthened by CFRP strips, Composite Structures 200, 434-448, 2018",
+  "url": "https://flore.unifi.it/retrieve/handle/2158/1134183/673827/Composite%20structures%20n%20200%20a%202018.pdf",
+  "where": "Table 3 and the peak load tables",
+  "read": "full (text and tables)",
+  "modulus_mpa": 240000,
+  "thickness_mm": 0.165,
+  "width_mm": 100,
+  "tests_per_series": 5,
+  "brick_pull_off_mpa": 1.15,
+  "mean_peak_kn": {
+   "concave_1500": 15.928,
+   "concave_3000": 16.646,
+   "convex_3000": 21.737,
+   "convex_1500": 25.895
+  }
+ },
+ "rotunno_2023": {
+  "source": "Rotunno et al., FRCM-to-masonry bonding behaviour in the case of curved surfaces: Experimental investigation, Composite Structures 313, 116913, 2023",
+  "url": "https://re.public.polimi.it/retrieve/8401e4c3-2faa-451b-980b-85f2fc056401/2023_COST2.pdf",
+  "where": "Table 9",
+  "read": "the results tables and text",
+  "material": "PBO mesh in mortar, not epoxy-bonded carbon",
+  "mean_peak_kn": {
+   "flat": 5.202,
+   "concave_3000": 5.293,
+   "concave_1500": 3.737
+  }
+ },
+ "yu_2017": {
+  "source": "Yu, Bai, Dai, Gao, Finite Element Modeling for Debonding of FRP-to-Concrete Interfaces Subjected to Mixed-Mode Loading, Polymers 9(9), 438, 2017",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6418658/",
+  "read": "abstract, section 3 and conclusions",
+  "peel_angle_where_opening_takes_over_deg": 4,
+  "assumed_opening_energy_n_per_mm": 0.1,
+  "note": "A finite element result for a strip pulled from one end, not a test."
+ },
+ "convex_2023": {
+  "source": "Experimental Study on Bond Behavior between CFRP and Concrete with a Convex-Circular Arc Interface, Buildings 2023, 13, 3077",
+  "url": "https://www.mdpi.com/2075-5309/13/12/3077",
+  "where": "Table 3",
+  "read": "full",
+  "modulus_mpa": 245000,
+  "ply_thickness_mm": 0.167,
+  "width_mm": 50,
+  "bond_160_mm_kn": {
+   "1": {
+    "flat": 7.54,
+    "1800": 7.86,
+    "800": 8.04
+   },
+   "2": {
+    "flat": 8.81,
+    "1800": 10.31,
+    "800": 14.33
+   }
+  },
+  "bond_120_mm_kn": {
+   "1": {
+    "flat": 6.76,
+    "1800": 7.22,
+    "800": 7.94
+   },
+   "2": {
+    "flat": 8.56,
+    "1800": 10.97,
+    "800": 11.26
+   }
+  }
+ },
+ "panizza_2010": {
+  "source": "Panizza, FRP strengthening of masonry arches, PhD thesis, University of Padova, XXII cycle",
+  "url": "https://research.unipd.it/retrieve/e14fb26f-de0c-3de1-e053-1705fe0ac030/PhD_Thesis_MP_Main.pdf",
+  "where": "Table 7.10, column FD (pull N/R set equal to pull-off strength)",
+  "read": "chapter 7",
+  "predicted_over_measured": {
+   "Basilio 2x50": 9.33,
+   "Briccoli Bati 12.5": 6.35,
+   "Briccoli Bati 25": 8.67,
+   "Briccoli Bati 50": 13.6,
+   "Castori": 21.95,
+   "Padova 2x70": 2.29
+  },
+  "minimum_inside_radius_m": [
+   0.73,
+   1.08
+  ]
+ },
+ "saud_habra_2025": {
+  "source": "Saud, Habra, Behavior of lightweight reinforced concrete concavely-curved soffit beams strengthened with CFRP, Civil and Environmental Engineering 21(1), 91-108, 2025",
+  "url": "https://reference-global.com/download/article/10.2478/cee-2025-0009.pdf",
+  "where": "Tables 1, 6, 7",
+  "read": "full",
+  "modulus_mpa": 230000,
+  "ply_thickness_mm": 0.167,
+  "elongation_at_break": 0.017,
+  "load_kn": {
+   "no carbon": {
+    "0": 69.42,
+    "30": 67.38,
+    "40": 64.9,
+    "50": 60.98
+   },
+   "1 ply": {
+    "0": 81.12,
+    "30": 79.02,
+    "40": 74.98,
+    "50": 73.09
+   },
+   "2 plies": {
+    "0": 88.53,
+    "30": 85.23,
+    "40": 83.15,
+    "50": 81.2
+   },
+   "3 plies": {
+    "0": 86.54,
+    "50": 84.27
+   }
+  },
+  "failure_50_mm_per_m": {
+   "1 ply": "rupture of the carbon and concrete crushing",
+   "2 plies": "debonding",
+   "3 plies": "debonding"
+  },
+  "caution": "Bare hollow beams lost up to 12 percent too, so load ratios overstate what the bond lost. No strains at failure are given."
+ },
+ "de_lorenzis_zavarise_2009": {
+  "source": "De Lorenzis, Zavarise, Full-range debonding analysis between a thin plate and a curved quasi-brittle substrate, MuRiCo3, Venice, 242-249, 2009",
+  "url": "https://iris.polito.it/retrieve/handle/11583/2700694/196016/19%20-%202009%20MuriCo%20De%20Lorenzis.pdf",
+  "where": "eqs 5 and 6, section 5, Table 1",
+  "read": "full",
+  "modulus_mpa": 250000,
+  "thickness_mm": 0.165,
+  "toughness_i_n_per_mm": 0.1,
+  "toughness_ii_n_per_mm": 0.4,
+  "table1_flat_n_per_mm": 181.7
+ },
+ "yamaguchi_1999": {
+  "source": "Yamaguchi, Kimpara, Kageyama, Evaluation of debonding energy release rate of externally bonded FRP sheets, ICCM-12, 1999",
+  "url": "https://zenodo.org/records/15419544",
+  "where": "eqs 2 and 3, Tables 2 and 3",
+  "read": "full",
+  "sheet_thickness_mm": 0.75,
+  "energy_kj_per_m2": {
+   "unsanded": [
+    0.59,
+    0.525
+   ],
+   "grit 20": [
+    0.635,
+    0.78
+   ],
+   "grit 100": [
+    0.88,
+    0.835
+   ],
+   "concrete": 0.76,
+   "mortar": 0.89
+  },
+  "note": "Pocket of unbonded sheet pushed off flat concrete by a rod. The authors' finite element model puts over 80 percent of the energy in mode II, so these are upper values for a mostly opening pocket."
+ },
+ "model_code_2010": {
+  "source": "fib Model Code 2010, G_F = 73 fcm^0.18 N/m",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7344630/",
+  "where": "quoted as an equation in Sucharda, Materials 2020, 13, 2788",
+  "read": "second-hand",
+  "note": "The Model Code itself was not opened."
+ },
+ "michels_2014": {
+  "source": "Michels et al., Prestressed CFRP strips for concrete bridge girder retrofitting: application and static loading test, author manuscript, Nov. 2014",
+  "url": "https://zenodo.org/record/2249734/files/Paper_Michels_et_al-REVISED-3.pdf",
+  "where": "lines 100-134 and 228-233 of the manuscript",
+  "read": "the sections used",
+  "girder_length_mm": 18400,
+  "camber_mm": 60,
+  "modulus_mpa": 165000,
+  "thickness_mm": 1.2,
+  "width_mm": 100,
+  "prestrain": 0.0058,
+  "failure_strain": 0.0158,
+  "note": "The camber was leveled with dry shotcrete before bonding, so the strip never ran on the hollow profile."
+ },
+ "rules": [
+  {
+   "source": "ACI 440.2R-17, 10.2.4",
+   "url": "https://www.concrete.org/Portals/0/Files/PDF/Previews/440.2R-17_preview.pdf",
+   "read": "clause read in a full copy; the public preview at the link does not show it",
+   "text": "If the extent of the curved portion of the soffit exceeds a length of 40 in. (1.0 m) with a rise of 0.2 in. (5 mm), the surface should be made flat before strengthening. Alternately, anchorage systems such as U-wraps, mechanical fasteners, fiber anchors, or NSM anchors should be installed",
+   "note": "The 2008 edition has the same trigger and cites Aiello et al. 2001 and Eshwar et al. 2003. Replaced by ACI 440.2-23, not seen."
+  },
+  {
+   "source": "CD 371 Revision 0, National Highways, 2020, clauses 2.6 to 2.9",
+   "url": "https://www.standardsforhighways.co.uk/tses/attachments/34bd12c5-5840-404f-8093-bd39639fe569",
+   "read": "full",
+   "text": "FRPs or steel plates shall not be bonded to a surface with a concave profile, unless justified through a rigorous analysis or experimental results. Clause 2.7: not where the gap under a 1 m straight edge exceeds 5 mm. Clause 2.8: after installation the gap shall be no more than 3 mm."
+  },
+  {
+   "source": "fib Bulletin 14, 2001, Table 8-2 and 8.3.3",
+   "url": "https://pol.sika.com/dms/getdocument.get/a8f3bbb9-4135-38cc-8dd4-7b0dda1ec8da/con-pub-eng-fib_biuletin.pdf",
+   "read": "the clauses used",
+   "text": "After application and curing, the FRP should be essentially straight (concave surface may result in FRP peeling)."
+  }
+ ],
+ "steering_raps_2026": {
+  "source": "Raps et al., Composite Structures 381, 120023, 2026, Tables 1 and 2",
+  "url": "https://elib.dlr.de/222312/1/1-s2.0-S0263822325011882-main.pdf",
+  "read": "tables and introduction",
+  "defect_free_radius_mm": {
+   "3.175 mm tape": [
+    500,
+    635
+   ],
+   "6.35 mm tape": [
+    1350,
+    1778
+   ],
+   "12.7 mm tape": [
+    8890,
+    8890
+   ]
+  }
+ },
+ "not_opened": [
+  "Yuan and Li, Peeling behavior and spalling resistance of CFRP sheets bonded to bent concrete surfaces, Acta Mechanica Sinica 26, 257-264, 2010, doi 10.1007/s10409-009-0319-6. Abstract known from a search result only. 21 bent and 7 flat specimens, sheet pushed off by a steel tube. It says fracture energy and sheet stiffness are the two material parameters needed and that the bend radius matters. Its theory was not read and could hold an earlier version of this pocket.",
+  "Aiello, Galati, La Tegola, bond analysis of curved concrete elements strengthened with FRP, FRPRCS-5, Cambridge, 2001. ACI 440.2R cites it for the hollow soffit clause. Al-Ghrery et al. 2026 say its specimens were plain concrete half-beams with no steel.",
+  "Porter, Effectiveness of FRP plate strengthening on curved soffits, MEng thesis, University of Bath, 2002, and Porter, Denton, Nanni, Ibell, FRPRCS-6, Singapore, 2003, 1147-1156. The most likely place for an earlier theory of hollow soffits, including the effect of beam deflection.",
+  "De Lorenzis and Zavarise, Engineering Fracture Mechanics, 2010, and International Journal of Non-Linear Mechanics 44, 358-370, 2009: abstracts only.",
+  "De Lorenzis, Teng, Zhang, International Journal of Solids and Structures 43, 7501-7517, 2006: abstract only.",
+  "Kendall, Journal of Physics D 8(13), 1449-1452, 1975: abstract only.",
+  "Jensen, The blister test for interface toughness measurement, Engineering Fracture Mechanics 40(3), 475-486, 1991: citation only.",
+  "Malena and de Felice, Composite Structures 112, 194-206, 2014: abstract only.",
+  "Rotunno et al., anchored curved pillars, Composites Part B 174, 107008, 2019: abstract only.",
+  "NCHRP Reports 514 and 609: site refused access. A search summary says valleys were worse than peaks of the same size.",
+  "Eshwar project report UTC R73 (host not reachable) and 2004 thesis (Missouri S&T, masters thesis 2496).",
+  "Hobbs, In-service buckling of heated pipelines, ASCE Journal of Transportation Engineering 110(2), 175-189, 1984: abstract only.",
+  "Concrete Society TR55, which holds the UK design background for hollow surfaces."
+ ]
+}

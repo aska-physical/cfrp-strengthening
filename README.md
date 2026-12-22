@@ -28,6 +28,7 @@ The test for our code is a published worked example. A calculation that cannot m
 
 - Track 1: flexure checks for one beam, tested against the Simpson Strong-Tie worked example. Result recorded. See tracks/README.md.
 - Later tracks are listed in tracks/README.md. They open one at a time.
+- Studies, outside the tracks: [hollow curves](studies/curved-soffits/), [square corners](studies/square-corners/) and [bridge members](studies/bridge-members/). Published tests and statics only. Nothing in them was physically tested by us.
 
 ## Who signs for this work
 
